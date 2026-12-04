@@ -4,12 +4,96 @@
   <id>https://rspaper.top/output/feed_mm.xml</id>
   <link href="https://rspaper.top/output/feed_mm.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-02T22:22:30Z</updated>
-  <subtitle>Latest multimodal papers (last 7 days) — 170 entries</subtitle>
+  <updated>2026-12-04T01:53:22Z</updated>
+  <subtitle>Latest multimodal papers (last 7 days) — 169 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching</title>
+    <link href="http://arxiv.org/abs/2612.04324v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.04324v1</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <author>
+      <name>Guangyuan Dong</name>
+    </author>
+    <author>
+      <name>Xuanbo Su</name>
+    </author>
+    <author>
+      <name>Yufei Luo</name>
+    </author>
+    <author>
+      <name>Haodong Jing</name>
+    </author>
+    <author>
+      <name>Jiaye Lin</name>
+    </author>
+    <author>
+      <name>Yuchao Hou</name>
+    </author>
+    <author>
+      <name>Rongchao Zhang</name>
+    </author>
+    <author>
+      <name>Jiaxin Liu</name>
+    </author>
+    <author>
+      <name>Jiayu Fang</name>
+    </author>
+    <author>
+      <name>Yangchen Zeng</name>
+    </author>
+    <author>
+      <name>Xiaojian Lin</name>
+    </author>
+    <author>
+      <name>Shuang Chen</name>
+    </author>
+    <author>
+      <name>Zhen Tian</name>
+    </author>
+    <author>
+      <name>Jiachen Luo</name>
+    </author>
+    <summary type="text">Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance and make it measurable. Our Coverage-Balance Estimator projects both modalities onto one shared dictionary of dynamic semantic atoms and combines a mass gap with a content gap. We instantiate the balance estimator using a lever-inspired formulation in which own-side salience supplies the arm and cross-modal support supplies the force, yielding a statistic that is provably symmetric, approximately scale-invariant, exactly invariant to token duplication, and equal to one only when the two coverage profiles coincide, a property that scalar capacity gaps lack. We then close the loop: a bounded guarded controller supplements the deficient modality from a train-only evidence bank, with proofs of finite termination, monotone descent, coverage-cap feasibility, mass conservation and candidate independence, so supplementation remains candidate-independent and preserves single-pass encoding. Blind human annotation validates the estimator (three-way macro-F1 0.72 vs 0.61 for the strongest learned alternative). CLoSS improves rSum by 6.2/6.1/8.7 on Flickr30K/MSCOCO-1K/MSCOCO-5K over a re-trained matched D2S-VSE baseline, consistent across all five seeds, adds 3.7 points on SugarCrepe, and by design leaves balanced pairs untouched.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 10 pages, 6 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multimedia" />
+    <category term="Artificial Intelligence; Information Retrieval" />
+  </entry>
+  <entry>
+    <title>MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos</title>
+    <link href="http://arxiv.org/abs/2612.03656v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.03656v1</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <author>
+      <name>Zihao Chen</name>
+    </author>
+    <author>
+      <name>Frédéric Li</name>
+    </author>
+    <author>
+      <name>Falco Lentzsch</name>
+    </author>
+    <author>
+      <name>Miho Ohsaki</name>
+    </author>
+    <author>
+      <name>Marcin Grzegorzek</name>
+    </author>
+    <author>
+      <name>Kimiaki Shirahama</name>
+    </author>
+    <summary type="text">Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of steps that may be demonstrated on screen, spoken in narration, or shown as on-screen text, each at a precise moment in time. Existing medical video benchmarks focus on answer localization or vision-only captioning, and lack both a precise, modality-aware definition of a procedural step and training data at scale. To bridge this gap, we present MedInstructBench, a vision-audio-language benchmark for dense procedural video captioning. We define an explicit omni-modal step protocol, covering atomic instructions, a step's onset at its first appearance in any modality, and strict temporal continuity. Under this protocol, we build a test set of 1,974 question-clip pairs from 737 videos through a human-anchored pipeline, in which up to three human annotations per clip are fused with automatic boundary signals by an LLM, checked by an LLM judge and verified by human annotators. We further build a training corpus of 10.4K question-clip pairs, named MedInstruct10K. To provide a robust evaluation for our benchmark, we define a comprehensive framework with evaluation metrics measuring temporal grounding, annotation granularity and captioning quality of the models. We evaluate baseline models based on the Qwen2.5-Omni family, leveraging our corpus for supervised fine-tuning followed by GRPO with temporal, semantic, and granularity rewards. Comparative experiments show the importance of a holistic evaluation of the models' generated outputs, and that state-of-the-art open-source omni LLMs are outperformed by our fine-tuned ones.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 29 pages (11 for the main manuscript + references, 18 for the Supplementary Materials) 13 figures (3 in the main manuscript, 10 in the Supplementary Materials)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="cs.CL; Machine Learning; Multimedia" />
+  </entry>
   <entry>
     <title>SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents</title>
     <link href="http://arxiv.org/abs/2612.02447v1" rel="alternate" type="text/html" />
@@ -5235,79 +5319,5 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multimedia" />
     <category term="Computer Vision; Machine Learning" />
-  </entry>
-  <entry>
-    <title>Lecture Capture as a Classroom Sensor: Automated Attendance and Participation from Existing Recordings in an MBA Course</title>
-    <link href="http://arxiv.org/abs/2611.36496v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.36496v1</id>
-    <published>2026-11-26T00:00:00Z</published>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <author>
-      <name>Abhinav Gupta</name>
-    </author>
-    <author>
-      <name>Tess Rubin</name>
-    </author>
-    <summary type="text">Business schools record nearly every class, yet attendance is still taken on paper and class participation is graded from memory. We ask how much of both can be recovered automatically from recordings that already exist. Using five two-hour sessions of one section (58 students) of a required MBA leadership course, captured by the school's Panopto lecture-capture system, we built an open pipeline that (i) finds when the moving room camera shows students, (ii) recognises faces against seating-chart photographs, (iii) transcribes speech with the class list as hints, (iv) separates the instructor's voice, and (v) names student voices by pairing the instructor's name calls with the voice that answers, then carrying those voiceprints across classes. Matching every face against all four sections of the course lets us count identification errors without hand labels. At 1080p, 0 of 1,393 named faces were certainly wrong; at the more common 576p, a 3-second presence rule held certain errors to 3 across five classes (approximately 2% estimated). Across the five classes 55 of 58 students were recognised at least once, but the camera showed the class only 11-33% of the time, so the system establishes who was present, not who was absent. Reading three frames per student shot found 79-86% of the students a full scan finds, in 44-61 s. Voiceprints seeded by name calls separated speakers well (median similarity 0.70 for the same student, 0.09 for different students) and named the right student in every held-out test (4 of 4 with a face check, 6 of 6 without); no visual cue (gaze, mouth motion, centrality, size) could pick the speaker among a median of 16 faces. The core steps take about 10 minutes per class on one laptop, most of it transcription. We also document data-quality problems in production lecture capture and the infrastructure that would close the remaining gaps.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 12 pages, 5 tables, 22 figures; code and data at github.com/abhinavgupta621/classroom-sensor&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Multimedia" />
-  </entry>
-  <entry>
-    <title>IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion</title>
-    <link href="http://arxiv.org/abs/2611.35956v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.35956v1</id>
-    <published>2026-11-26T00:00:00Z</published>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <author>
-      <name>Chia-Ming Lee</name>
-    </author>
-    <author>
-      <name>Ming-Ching Chang</name>
-    </author>
-    <author>
-      <name>Xin Li</name>
-    </author>
-    <author>
-      <name>Hong-Han Shuai</name>
-    </author>
-    <author>
-      <name>Yu-Lun Liu</name>
-    </author>
-    <author>
-      <name>Chih-Chung Hsu</name>
-    </author>
-    <summary type="text">Makeup design involves combining references, refining individual parts, and revisiting earlier choices. Diffusion-based makeup transfer produces realistic results, but its flattened outputs keep no explicit makeup, so subsequent revisions may require another generation pass that can alter identity and accepted regions. We introduce IrisMix, which couples explicit makeup layers for editing with diffusion rendering for appearance adaptation. One diffusion transformer with dual LoRAs first decomposes each reference into a bare face and reusable color and coverage layers by triangulation matting. After layers from one or more references are aligned and composed on the source face that receives the makeup, the same transformer renders the composite, correcting compositing artifacts and adapting the appearance to facial geometry and scene illumination. Because occluders are layers too, glasses can be lifted off before transfer and restored afterwards. The rendered result is an editable layer over the source face, so color, strength and selected regions can be adjusted without resampling. When a change needs another render, IrisMix recomposes cached layers on the source face instead of editing previous outputs. To train the decomposer and renderer, we construct LayerBeauty, which pairs portraits with explicit compositing layers: bare-first synthesis gives independent bare targets for everyday makeup, and makeup-first synthesis keeps intricate artistic designs. The decomposer beats layered and non-layered methods; composing its layers alone preserves identity best on three transfer benchmarks, and rendering further improves design fidelity. IrisMix decomposes and renders a full look in under 4 s, and over repeated edits it drifts far less in never-edited regions, enabling interactive and personalized makeup design.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Project page: https://ming053l.github.io/IrisMix/&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Multimedia" />
-  </entry>
-  <entry>
-    <title>Scaling Dataset Distillation to Large Vision-Language Models with Language-Label Mixing</title>
-    <link href="http://arxiv.org/abs/2611.35415v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.35415v1</id>
-    <published>2026-11-26T00:00:00Z</published>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <author>
-      <name>Bincheng Peng</name>
-    </author>
-    <author>
-      <name>Guang Li</name>
-    </author>
-    <author>
-      <name>Ping Liu</name>
-    </author>
-    <author>
-      <name>Takahiro Ogawa</name>
-    </author>
-    <author>
-      <name>Miki Haseyama</name>
-    </author>
-    <summary type="text">Dataset distillation for pre-trained models seeks a small synthetic set on which a lightweight head fitted on a frozen backbone matches a head fitted on the full training set. Existing methods use one-hot labels, which ignore how classes relate, and remain well below full-data accuracy at one image per class. We distill through large vision-language models (VLMs) such as Qwen3-VL and DeepSeek-VL2, whose language models supply class semantics but which provide neither a global image embedding nor a text embedding aligned with visual features. Our method, Language-Label Mixing Dataset Distillation (LLM-DD), pools the visual tokens at the input of the language model without executing the decoder, and supervises a closed-form ridge adapter with targets that mix language-derived class anchors with orthogonal label codes. We show that language guidance adds no cost to the closed-form solve, which depends on the language model only through a class-level kernel. On ImageNet-100 with one image per class, LLM-DD is within 2.41 points of full-data training, compared with 5.6 points for the strongest prior method. Compared with gradient matching on the encoder parameters of the same VLMs, it is more accurate, up to 21.5x faster, and transfers better to unseen encoders.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence; Machine Learning; Multimedia" />
   </entry>
 </feed>
