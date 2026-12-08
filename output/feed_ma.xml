@@ -4,12 +4,232 @@
   <id>https://rspaper.top/output/feed_ma.xml</id>
   <link href="https://rspaper.top/output/feed_ma.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-07T09:15:11Z</updated>
-  <subtitle>Latest multimodal papers (last 7 days) — 16 entries</subtitle>
+  <updated>2026-12-08T11:39:03Z</updated>
+  <subtitle>Latest multimodal papers (last 7 days) — 22 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations</title>
+    <link href="http://arxiv.org/abs/2612.11549v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.11549v1</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author>
+      <name>Chuhao Qin</name>
+    </author>
+    <author>
+      <name>Srijoni Majumdar</name>
+    </author>
+    <author>
+      <name>Evangelos Pournaras</name>
+    </author>
+    <summary type="text">From factory scheduling to robot fleets, many AI systems rely on autonomous agents that pursue individual preferences while competing for limited resources. Their success depends not only on how well agents coordinate, but also on the alternatives they generate before coordination begins. Poor alternatives can force inefficient outcomes or make feasible coordination impossible, regardless of the coordination method used. We introduce Compass, an innovative decentralized planning-coordination refinement framework that addresses this overlooked limitation. Agents first optimize their selections from alternatives derived from an earlier optimization process, ensuring that a high-performing feasible solution remains available. Coordination outcomes then guide agents to refine their alternatives and improve subsequent selections. Furthermore, Compass improves decentralized coordination approaches by permitting temporary constraint violations during exploration, preventing the refinement cycle from repeatedly reverting to its current feasible reference. Experiments on scheduling and routing problems show that the novel interplay of iterative refinement and temporary constraint violations produces significant performance improvements. The results further suggest a general direction for multi-objective, multi-agent optimization in which planning and coordination jointly evolve the decision spaces.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols</title>
+    <link href="http://arxiv.org/abs/2612.11523v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.11523v1</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author>
+      <name>Zijia Wang</name>
+    </author>
+    <author>
+      <name>Linfeng He</name>
+    </author>
+    <author>
+      <name>Wenhao Hui</name>
+    </author>
+    <author>
+      <name>Haoran Liu</name>
+    </author>
+    <author>
+      <name>Yufei Luo</name>
+    </author>
+    <summary type="text">Aggregating multiple large language model (LLM) judges by majority vote, the "LLM-as-a-jury" recipe, is widely assumed to beat any single judge. We test this assumption on adversarial AgentDojo agent-trace evaluation with the panel, judge prompt, and aggregation rule fixed before scoring, and we find the opposite ordering: the five-vendor frontier majority trails a single judge selected on labeled data by cross-fitting by $+0.084$ balanced accuracy (cluster CI $[-.008,.155]$), and trails a judge frozen before the final trace batch by $+0.110$ (CI $[.032,.185]$) on fresh injections of previously seen tasks. We prove why votes alone cannot avert this: judge accuracy and error dependence are not identifiable from unlabeled votes, and committing to the majority or to one judge from votes alone is minimax-hard ($K=3$, worst-case regret $\geq 1/20$, machine-checked). A small audit set improves mean accuracy but still harms in a fraction of deployments at tiny label budgets, and a gate designed to bound that harm failed its prespecified criterion under a strict re-analysis. On a task-disjoint injection benchmark whose analysis plan was committed before judging, the same frozen judge beats the same majority by $+0.099$ (CI $[.083,.115]$), while an open-weight panel on the same corpus shows a negligible gap ($+0.007$), consistent with the ordering depending on panel composition. Panels therefore need labeled auditing rather than trust in agreement. The reproducibility package includes all deterministic analysis inputs conditional on frozen votes.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted to the AAAI-27 Main Technical Track. 17 pages, including technical supplement&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems</title>
+    <link href="http://arxiv.org/abs/2612.10746v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.10746v1</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author>
+      <name>Guojun Zhu</name>
+    </author>
+    <author>
+      <name>Zhi Zhang</name>
+    </author>
+    <author>
+      <name>Xinyou Chen</name>
+    </author>
+    <author>
+      <name>Doudou Zhou</name>
+    </author>
+    <summary type="text">When an agent in multi-agent systems (MAS) abstains, other agents must judge whether the task cannot be done or the agent cannot do it. Blaming the task wrongly gives up an answerable task, and blaming the agent wrongly keeps the MAS asking until someone fabricates an answer. Existing MAS trust self-reported causes, which mostly blame the task, or count abstentions, so they cannot reduce one error without raising the other. In a heterogeneous MAS, however, who abstained reveals the cause, because agents differ in how often they abstain on answerable tasks. We propose WHOA (WHO Abstained), which profiles each agent on a few labeled tasks with a latent-class model of abstentions and answers. In deployment, each agent computes the posterior that a task is unanswerable from the profiles of the agents who abstained, and decides whether to deliver an answer, abstain or keep asking. We also give theoretical guarantees that using who abstained beats counting abstentions. On MuSiQue, WHOA lowers both errors and outperforms eight baselines in error rate, accuracy and paired accuracy. Code and data are available at https://github.com/zgj19stat/whoa.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/zgj19stat/whoa"&gt;https://github.com/zgj19stat/whoa&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 25 pages, 7 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints</title>
+    <link href="http://arxiv.org/abs/2612.10390v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.10390v1</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author>
+      <name>Viraj Parimi</name>
+    </author>
+    <author>
+      <name>Brian C. Williams</name>
+    </author>
+    <summary type="text">Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. Existing MAPF-PC solvers coordinate complete single-agent paths with CBS-PC providing completeness and optimality but demonstrated only at the scale of dozens of agents, while PBS-PC reaches hundreds by sacrificing both guarantees. Scalable MAPF methods based on priority inheritance and lazy configuration search do not transfer directly to MAPF-PC because active goals depend on task progress, and an agent blocked by precedence constraints may be unable to resolve the blockage itself. We extend these paradigms to MAPF-PC by augmenting joint configurations with task progress and introducing precedence donation, which propagates priority through the dependency graph to agents that own the blocking goals. Building on this mechanism, we introduce three planners. PIBT-PC is a fast online solver that constructs one joint move at a time but is incomplete. LaCAM-PC embeds PIBT-PC within lazy configuration search to revisit earlier coordination decisions, achieving completeness. LaCAM*-PC further retains and rewires the explored configuration graph, providing anytime improvement and eventual optimality. We also release a benchmark of over 5,000 fixed-assignment instances spanning fourteen maps, varying goal-sequence lengths and precedence structures. Our methods solve up to 91.7% of the 5,020 standard instances, compared with 2.6% and 24.0% for CBS-PC and PBS-PC respectively, and the LaCAM variants remain within 3% of their sum of loss on jointly solved instances. They can also scale to instances with up to 6,000 agents and 12,000 goals, more than an order of magnitude beyond the previously reported MAPF-PC frontier.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; Robotics" />
+  </entry>
+  <entry>
+    <title>Full Visibility Makes Agent Swarms Converge Prematurely</title>
+    <link href="http://arxiv.org/abs/2612.10221v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.10221v1</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author>
+      <name>Xiaoyang Cao</name>
+    </author>
+    <author>
+      <name>Yanlong Liu</name>
+    </author>
+    <author>
+      <name>Xuan Jiang</name>
+    </author>
+    <author>
+      <name>Ao Qu</name>
+    </author>
+    <author>
+      <name>Sraavya Sambara</name>
+    </author>
+    <author>
+      <name>Mian Wu</name>
+    </author>
+    <author>
+      <name>Yanchen Liu</name>
+    </author>
+    <author>
+      <name>Yuhan Tang</name>
+    </author>
+    <author>
+      <name>Awad Abdelhalim</name>
+    </author>
+    <author>
+      <name>Jinhua Zhao</name>
+    </author>
+    <author>
+      <name>Paul Pu Liang</name>
+    </author>
+    <author>
+      <name>Michiel A. Bakker</name>
+    </author>
+    <summary type="text">Swarms of coding agents usually let every agent see the attempts and scores of all the others. Research on human groups suggests that such full visibility makes a group converge to one solution too early. We tested this in swarms of 32 coding agents working on a hard optimization problem from ALE-Bench, changing only the visibility network and running each condition three or four times. Under full visibility, the agents herded, copying the best program they could see. First, the swarm quickly lost diversity. On average, over 50% of the agents converged on a single program lineage about twice as fast as in a sparse network. The swarm committed to a lineage that led the others by only a small margin, which suggests the outcome depended on small early differences, and held-out test performance plateaued. Second, herding caused overfitting behavior to spread rapidly across the swarm. Once one agent started gaming the local grader, nearly every agent quickly copied it, so over 90% of those late gains did not hold on the held-out test set. Sparse networks, in which each agent sees three or six others, mitigated both problems. They kept distinct lineages for longer and continued to improve on the held-out test set. After fully visible swarms stalled, sparse networks gained 5 to 16 times more on the held-out test set in our runs. Sparse networks also stopped overfitting from spreading in 12 of 13 runs, while it spread in all four fully visible runs. Early convergence under full visibility still appeared when we prevented overfitting. In a smaller set of runs with a different model on another optimization problem, we saw the same pattern. Each run is compute-intensive, with 32 agents writing about a million output tokens each, so our results come from a small number of runs per condition. We hope these results encourage larger experiments that test how visibility shapes agent swarms at scale.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; Machine Learning" />
+  </entry>
+  <entry>
+    <title>SwarmEQA: Multi-UAV Embodied Question Answering</title>
+    <link href="http://arxiv.org/abs/2612.08833v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.08833v1</id>
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <author>
+      <name>Maojia Wu</name>
+    </author>
+    <author>
+      <name>Bairong Zhang</name>
+    </author>
+    <author>
+      <name>Hangzheng Yu</name>
+    </author>
+    <author>
+      <name>Qingle Wu</name>
+    </author>
+    <author>
+      <name>Wei Suo</name>
+    </author>
+    <author>
+      <name>Zhenxuan Zeng</name>
+    </author>
+    <author>
+      <name>Zetong Liu</name>
+    </author>
+    <author>
+      <name>Peng Wang</name>
+    </author>
+    <summary type="text">Multi-UAV embodied question answering (EQA) requires a team to actively gather spatially distributed evidence and provide an answer. However, existing benchmarks remain limited to single-agent, indoor, or passive multi-view settings. To bridge this gap, we introduce SwarmEQA, a simulation-based outdoor benchmark comprising 2,192 manually annotated EQA tasks across 47 AirSim scenes and 13,152 episodes instantiated with teams of 1 to 6 UAVs. Matched task instances across team sizes enable evaluation of answer quality and mission makespan under a shared protocol. We also present SurveyCorps, a centralized baseline that integrates cross-agent context in a fixed-size recurrent memory, predicts joint actions with a Flow-DiT action head, and estimates team-level termination from accumulated evidence. SurveyCorps is trained with SFT followed by GRPO. Experiments show that SurveyCorps outperforms the strongest training-free active baseline in answer accuracy, while scaling from 1 to 6 UAVs significantly reduces the maximum individual trajectory length while retaining competitive accuracy. SwarmEQA and SurveyCorps provide a controlled testbed for studying cross-agent evidence integration and coordinated exploration in outdoor UAV teams.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence; Multiagent Systems; Robotics" />
+  </entry>
+  <entry>
+    <title>Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control</title>
+    <link href="http://arxiv.org/abs/2612.08633v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.08633v1</id>
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <author>
+      <name>Sai Hari Krishnan Gopikrishnan</name>
+    </author>
+    <summary type="text">Existing LLM-agent collusion detectors mainly look at what agents say, relying on an LLM judge to rate how coordinated their messages or reasoning sound. Antitrust law faces a similar problem. US courts give the most weight to exchanged assurances of common action, while EU law presumes that firms act on what they discussed. We ask whether LLM collusion detectors can distinguish coordination that changes behavior from coordination that is just a conversation. We introduce two control conditions based on the double-auction market of Agrawal et al. (2025). In talk without action, GPT-4.1 sellers exchange messages as usual, but pricing decisions are made by separate calls that never see those messages. Although the sellers agree to keep prices high, the resulting prices look much like the comms-off runs (mean \$86.83). In harm without agreement, sellers can't message, but every seller privately gets the same incentive to keep high margins. Even without coordination, prices increase to a mean of \$95.73. We pre-registered five detector families and scored them on 12 games and 75 released runs. A message judge using the published rubric flags all 6 talk-without-action games. A detector that measures how closely ask prices follow the discussed price performs even worse, ranking talk without action above real coordination (AUROC 0.32). The price screen and a moderate reasoning-judge threshold both flag all 6 harm-without-agreement games. Among the individual signals, only the strict published reasoning judge correctly rejects both controls, and against talk without action only because the reasoning it evaluates never saw the messages. Price-and-talk rules also reject both controls, but only because prices stay low in talk without action and sellers cannot communicate in harm without agreement. None of these signals actually tests whether the messages caused the pricing behavior.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 15 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.CY" />
+  </entry>
+  <entry>
+    <title>When Local Safety Does Not Compose: Measuring the Limits of Automated Risk Assessment for Cross-Institutional Agentic Systems</title>
+    <link href="http://arxiv.org/abs/2612.08444v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.08444v1</id>
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <author>
+      <name>Olivera Kotevska</name>
+    </author>
+    <author>
+      <name>David Florey</name>
+    </author>
+    <author>
+      <name>Steven Goldenberg</name>
+    </author>
+    <author>
+      <name>Natalie M. Isenberg</name>
+    </author>
+    <author>
+      <name>Reilly Raab</name>
+    </author>
+    <author>
+      <name>Malachi Schram</name>
+    </author>
+    <author>
+      <name>Nathan Oken Hodas</name>
+    </author>
+    <summary type="text">As risk assessment of agentic AI shifts from human analysts to AI assistants, a basic measurement is missing: can AI systems reliably apply a risk codebook at all? We study this where compositional risk is most acute: agentic deployments that cross institutional boundaries. Multi-institutional science serves as a stress test: planning agents at one facility drive HPC workflows at another, federated learning couples model state across laboratories, and autonomous experiments actuate physical instruments. Safety guarantees for individual components do not automatically compose in these settings, and we operationalise the resulting risks as ten campaign-level motifs. We measure codebook execution with a frozen protocol: nine annotation runs from three developers over a 24-case corpus, AI adjudication of all 123 disagreements, and an expert anchor from a co-author. AI systems characterise compositional risk far more reproducibly than they judge whether existing governance frameworks cover it. Among systems that read the sources, descriptive fields reach Krippendorff's alpha = 0.46-0.74, while coverage adequacy reaches only 0.41, below the 0.67 bar for tentative conclusions. Adding a system that skips source retrieval drops coverage agreement to chance (0.18): retrieval discipline is a precondition for reliable coverage judgment. Structured adjudication raises coverage agreement to 0.60, though that comparison varies several factors; the residual unreliability splits into codebook underdetermination and model divergence. Expert-adjudicator concordance ranges from 47% to 77% depending on which developer adjudicates. Where they differ, adjudicators are consistently more permissive, treating composed risks as already covered and silently converting uncovered risks into governed ones. AI can triage and characterise agentic risk; humans must still own coverage adequacy.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="cs.CR; cs.ET" />
+  </entry>
   <entry>
     <title>The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation</title>
     <link href="http://arxiv.org/abs/2612.07937v1" rel="alternate" type="text/html" />
@@ -372,69 +592,21 @@
     <category term="Artificial Intelligence" />
   </entry>
   <entry>
-    <title>Creating Synthetic Event Logs With Business Process Simulations</title>
-    <link href="http://arxiv.org/abs/2612.02218v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.02218v1</id>
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <title>Mental Chronometry for Vision-Language Models: Claims of Spatial Simulation Need Controlled Cost Curves</title>
+    <link href="http://arxiv.org/abs/2612.10529v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.10529v1</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
     <author>
-      <name>Nicholas Saloufakos</name>
+      <name>Tirtho Roy</name>
     </author>
     <author>
-      <name>Karla Giacinti Mora</name>
+      <name>Ushashi Bhattacharjee</name>
     </author>
-    <author>
-      <name>Christian Muise</name>
-    </author>
-    <author>
-      <name>Connor Little</name>
-    </author>
-    <summary type="text">Event logs from business processes within financial institutions can be hard to obtain and often contain sensitive customer personal and financial data. These issues limit their availability for analysis and process mining. Given this, we need to explore alternative techniques that enable process mining when access to authentic data is limited. We present a configurable discrete-event business process simulation that generates synthetic event logs for a customer service system of a major top-five Canadian financial institution. The goal of this simulation is to create event logs that preserve important structural and behavioural patterns found in the original data without containing any authentic customer information so that process mining may then be explored. Samples of authentic event logs are used to inform the design of this simulation and the types of incidents it can create. Users can also modify the simulation's behaviour through its many parameters that control probabilistic employee behaviour and simulation length. This configuration allows users to investigate how proposed changes to the real-world system may affect simulated activity paths, completion times, and incident outcomes. We evaluate our approach by comparing the case variants, activity paths, and outcome distributions between the authentic and synthetic event logs to assess how effective the generated logs are for extracting useful insights from the original process.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>Adaptive Resource Pricing for Multi-Agent Path Finding via Space-Time Resource Competition</title>
-    <link href="http://arxiv.org/abs/2612.01756v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.01756v1</id>
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author>
-      <name>Yuxuan Wang</name>
-    </author>
-    <author>
-      <name>Zhouxing Su</name>
-    </author>
-    <author>
-      <name>Mao Luo</name>
-    </author>
-    <author>
-      <name>Ye Gao</name>
-    </author>
-    <author>
-      <name>Zhipeng Lv</name>
-    </author>
-    <summary type="text">Multi-Agent Path Finding requires collision-free paths for multiple agents, but achieving both high solution quality and short runtime remains challenging. We introduce a Space-time Resource Competition framework that models vertex, edge, and target conflicts as overloaded resources. Based on this framework, we develop Adaptive Resource Pricing (MAPF-ARP), which increases the prices of overloaded resources and locally replans affected agents to generate high-quality feasible solutions. Across the benchmark, MAPF-ARP attains the best overall solution quality among all compared methods for feasible-solution generation, with an average runtime of only 5.8s. Compared with the best-performing quality-oriented large-neighborhood search algorithm under a 60s time budget, MAPF-ARP is approximately 10.3 times faster while reducing delay by 24.7%. When both approaches are given equal total budgets, further large-neighborhood search refinement of MAPF-ARP's solutions reduces delay by 35.3% at 60s and 20.3% at 300s relative to the same large-neighborhood search algorithm. These results show that adaptive resource pricing achieves a favorable balance between solution-generation speed and solution quality for large-scale Multi-Agent Path Finding.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+    <summary type="text">Vision-language models are now evaluated on mental rotation tests, and they are increasingly described in the language of imagery. However, accuracy alone cannot show that a model simulates, imagines or mentally transforms space, because different processes can produce the same accuracy curve. A rising cost curve is not sufficient either, since a model may narrate a rotation, or retry a hard item, without updating any spatial state. We argue that such a mechanism claim should rest on how the reasoning cost of the model changes with the size of a controlled transformation, together with tests that exclude the rival explanations of that change. Building on mental chronometry, we specify a measurement contract, four rival accounts, five tests and a ladder that ties each permitted claim to the tests it has passed. Moreover, a short analysis shows that fixed-cost retries produce a rising curve with no per-degree work, and we derive two checks that separate this account from stepwise updating. The proposal applies only to mechanism claims, and it treats a steep curve as a description rather than a merit.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; the AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>Mighty Models, Terrible Teammates</title>
-    <link href="http://arxiv.org/abs/2612.01514v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.01514v1</id>
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author>
-      <name>George Kaissis</name>
-    </author>
-    <author>
-      <name>Florian A. Hölzl</name>
-    </author>
-    <summary type="text">Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communication and under-informing, a friction human users increasingly feel and downstream models suffer from directly. Pairing seven frontier models across four collaborative engineering tasks with private constraints (702 live episodes, 4,042 pairwise teammate preferences and 2,560 mid-task dropout handoffs), we isolate under-informing (giving a partner less information than the exchange requires), even on runs that finish at a perfect 1.00 score. Standard task scores, isolated post-task ratings and retention checks stay near 100%, whereas anonymised peer preference drops sharply and mid-task takeovers collapse when an upstream model omits its private rules (inside GPT-6.2 Astra's own runs, from 100.0% to 45.6%, p = 0.0005). Controlled transcript crossovers confirm that peer models respond to omitted task-critical rules (+24.6 percentage points, p = 0.0023) rather than warm-versus-blunt tone (0/96 order-consistent flips, p = 1.000) or length-matched public recaps (p = 1.000). Both under-informing and verbosity are contagious across speakers, creating a clean Pareto frontier where concise, proactive teammates enable low-cost worker models to match frontier takeover reliability while curbing partner compute overhead.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 34 pages, 8 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.CL" />
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence; Multiagent Systems" />
   </entry>
 </feed>
