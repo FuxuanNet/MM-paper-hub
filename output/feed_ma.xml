@@ -4,12 +4,122 @@
   <id>https://rspaper.top/output/feed_ma.xml</id>
   <link href="https://rspaper.top/output/feed_ma.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-09T12:23:28Z</updated>
+  <updated>2026-12-10T15:18:25Z</updated>
   <subtitle>Latest multimodal papers (last 7 days) — 22 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection</title>
+    <link href="http://arxiv.org/abs/2612.15425v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.15425v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Alaa Daoud</name>
+    </author>
+    <author>
+      <name>Hiba Alqasir</name>
+    </author>
+    <author>
+      <name>Corentin Bunel</name>
+    </author>
+    <author>
+      <name>Maxime Gueriau</name>
+    </author>
+    <summary type="text">Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and recall. Traditional methods utilize Non-Maximum Suppression (NMS) to filter out the less accurate proposals, while others such as Weighted Boxes Fusion (WBF), employ static confidence-weighted averaging to fuse bounding boxes of certain similarity. This work introduces an adaptive multi-agent framework for bounding-box fusion that reformulates the fusion process as a decentralized coordination problem. Within the proposed framework, each bounding box is represented by an autonomous agent that interacts with neighbouring agents through configurable coordination mechanisms. The framework supports multiple interaction models, including decentralized weighted fusion, auction-based competition, adaptive multi-round negotiation, and incremental fusion, providing a unified environment for investigating different coordination behaviours. The framework is evaluated on the COCO validation benchmark using twenty-one heterogeneous object detector outputs and the standard COCO evaluation protocol. Experimental results show that the decentralized implementation reproduces the performance of the original WBF algorithm while enabling alternative coordination strategies with different precision-recall and computational trade-offs. Additional experiments analyse the influence of cooperation, negotiation parameters, execution time, and statistical stability through bootstrap evaluation. This work demonstrates the feasibility of applying Multi-Agent Systems to bounding-box fusion and provides a modular, reproducible experimental framework for studying decentralized coordination mechanisms in object detection.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted manuscript, on Dec. 7th 2026, The European Journal On Artificial Intelligence&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>ACES: Adaptive Cooperative Coevolution via Search Decomposition for Multi-Agent Reinforcement Learning</title>
+    <link href="http://arxiv.org/abs/2612.14874v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.14874v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Haoxu Wang</name>
+    </author>
+    <author>
+      <name>Ming-Chu Yang</name>
+    </author>
+    <author>
+      <name>Feng-Feng Wei</name>
+    </author>
+    <author>
+      <name>Yingjie Wang</name>
+    </author>
+    <author>
+      <name>Wei-Neng Chen</name>
+    </author>
+    <summary type="text">Integrating multi-agent reinforcement learning (MARL) with evolutionary algorithms (EAs) offers a promising approach to cooperative policy optimization. However, existing methods maintain a fixed full-team search scope throughout training, failing to leverage the value estimates from MARL to organize evolutionary search and overlooking nonuniform coupling among agent policies. This fixed setup entangles weakly coupled policies in redundant joint optimization, exacerbating evolutionary search inefficiency in the high-dimensional joint policy space. Meanwhile, coupling-unaware evolutionary updates under such a paradigm can disrupt established coordination among strongly coupled policies, hindering EAs from generating high-quality policies for MARL training. To address these issues, we propose Adaptive Cooperative Coevolution via Search Decomposition (ACES). By estimating dynamic search coupling among agent policies from the centralized critic, ACES adaptively decomposes full-team evolutionary search into coupling-aligned group-level subproblems, enabling more effective search in the high-dimensional joint policy space. Building on this decomposition, ACES casts each resulting group as the unit of cooperative coevolution, jointly evolving strongly coupled policies as coordinated units to support the preservation and refinement of their coordination and generate higher-quality policies for MARL training. Experiments on challenging continuous and discrete tasks demonstrate that ACES consistently improves multiple MARL backbones and outperforms state-of-the-art MARL and hybrid MARL-EA baselines.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL</title>
+    <link href="http://arxiv.org/abs/2612.14873v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.14873v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Kangze He</name>
+    </author>
+    <author>
+      <name>Yuanjun Li</name>
+    </author>
+    <author>
+      <name>Zhihao Chen</name>
+    </author>
+    <author>
+      <name>Mingchao Zhang</name>
+    </author>
+    <author>
+      <name>Kun Hu</name>
+    </author>
+    <author>
+      <name>Dapeng Li</name>
+    </author>
+    <author>
+      <name>Lingming Zeng</name>
+    </author>
+    <author>
+      <name>Bin Zhang</name>
+    </author>
+    <author>
+      <name>Zhiwei Xu</name>
+    </author>
+    <author>
+      <name>Zhumin Chen</name>
+    </author>
+    <summary type="text">Effective coordination in cooperative multi-agent reinforcement learning (MARL) often depends on temporally extended behaviors, yet conventional exploration operates at single-step joint actions and fails to explicitly reuse valuable multi-step sequences. In this paper, we propose Temporal Skill Reuse (TSR), a training-time framework that dynamically extracts high-value joint-action fragments from online trajectories and reuses them as temporal skills to guide exploration. Unlike hierarchical methods, TSR introduces no separate high-level policy and preserves decentralized execution. Specifically, TSR trains an auxiliary multi-particle state-value network with a maximum mean discrepancy (MMD) objective to evaluate candidate fragments via a position-aware optimistic scoring heuristic, retaining the top-scoring fragments in a compact skill library. During training, stored skills are retrieved through relative state-feature similarity and fragment quality, and initiated according to an interest-weighted reuse probability that gradually anneals over training. TSR therefore provides temporary exploration guidance while leaving the backbone learner and evaluation policy unchanged. Experiments on multiple MARL scenarios show that TSR-enhanced algorithms improve sample efficiency and achieve competitive or superior performance against strong baselines.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Towards Losless Abstraction for Strategic Abilities in Hierarchical Models</title>
+    <link href="http://arxiv.org/abs/2612.14436v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.14436v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Emilia Śliwka</name>
+    </author>
+    <author>
+      <name>Wojciech Jamroga</name>
+    </author>
+    <author>
+      <name>Damian Kurpiewski</name>
+    </author>
+    <summary type="text">Model checking for multi-agent systems using Alternating-time Temporal Logic (ATL) often suffers from state-space explosion, even when using structured models like HCGMs. To reduce the size of the state space, in this report we propose a lossless abstraction method for the leaf modules of HCGMs. We simplify leaf modules by replacing their internal states with direct input to output transitions and a single abstract placeholder state, which preserves the module's behavior. Ultimately, this method maintains the strategic abilities of agents while establishing a mathematical foundation for developing a fully 3-valued, coalition-labeled abstraction.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
   <entry>
     <title>Encode Alone, Compose Together: Private Depth and the Composition Gap in Latent Multi-Agent Communication</title>
     <link href="http://arxiv.org/abs/2612.13022v1" rel="alternate" type="text/html" />
@@ -444,141 +554,6 @@
     </author>
     <summary type="text">We demonstrate an LLM-guided multi-agent platform for coordinating evacuations during wildfires. A lightweight Commander agent observes traffic congestion and wildfire spread in a simulated environment and issues high-level routing decisions that mimic emergency management actions. User agents receive these decisions, locally observe nearby behavior, and choose how to evacuate. We design the Commander to be safe, interpretable, and intended to transfer across settings (number of agents, geographies, wildfire scenarios). On a synthetic city benchmark with 150 user agents, our reinforcement learning policy achieves strong in-distribution performance (92.6% evacuation rate) but degrades under a zero-shot fire shift to 67.1%. The LLM Commander improves the zero-shot evacuation rate to 74.2% without memory, and up to 82.5% with episodic memory, mainly by reducing agent timeouts. We also introduce a cognitive task analysis perspective that makes the Commander decision making process fully auditable by humans. Our interactive demo illustrates these results and supports debugging, ablations, and future learning for both AI systems and human operators.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 3 pages, 1 figure&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>Governing Dynamics of Asymmetric Trust Evolution in Multi-Agent Systems: Evidence, Inference, and Reliance</title>
-    <link href="http://arxiv.org/abs/2612.06489v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06489v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Abir Hadi</name>
-    </author>
-    <summary type="text">Dependable multi-agent collaboration requires evidence for deciding whose contributions, reports, and evaluations to use and under what conditions. We investigate how directed, context-specific trust boundaries evolve as assessments inform reliance and reliance can change subsequent evidence or effective capability. Conditional analysis bounds failure-detection delay in assigned tasks and characterizes partial identification under selective retention. Under a restricted observation model, distinct latent reliabilities can generate identical distributions of observable histories and reliance decisions, even with perfect verification. A separate deterministic two-delegate model admits locally asymptotically stable asymmetric equilibria with unbiased equilibrium assessments when allocation feedback is sufficiently strong. In a controlled investigation with equal stationary delegate reliabilities, initial disagreement under common supplied evidence is consistent with different estimation conventions. Immediately after native compaction, 43 of 44 paired estimates from compacted assessors remain unchanged at reported precision; the matched contrasts do not observe a subsequent reassessment after differential verified evidence. In exploratory heterogeneous collaboration on three selected CORE-Bench tasks, all four selected answers are correct under archived grading, while records reveal discrepancies between executed and retrospectively reported contributions and unequal delivery of successful checks. The results establish conditional limits on identifying reliability from collaboration records and distinguish informational asymmetry from allocation-sustained capability asymmetry. They connect the interpretation of collective performance to the changing evidential basis for continued reliance and motivate investigating how asymmetric trust boundaries support dependable collaboration.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 45 pages, 8 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding</title>
-    <link href="http://arxiv.org/abs/2612.06478v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06478v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Qi Long</name>
-    </author>
-    <author>
-      <name>Ziyi Rong</name>
-    </author>
-    <author>
-      <name>Mei Yuan</name>
-    </author>
-    <author>
-      <name>Yizhou Zhao</name>
-    </author>
-    <author>
-      <name>Lei Wang</name>
-    </author>
-    <author>
-      <name>Yang Liu</name>
-    </author>
-    <author>
-      <name>Min Xu</name>
-    </author>
-    <summary type="text">Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint agentic training leads to unprecedentedly good performance in complex domains. We introduce O-JAT, an agentic system of a light-weight orchestration model and an object-centric operation space of visual grounding tools for fine-grained and fast system coordination, with a subsequent three-stage agentic training strategy that enhances orchestrator's reasoning-action and tracking tool observation for domain expertise. Our method achieves frontier performance on two complex video understanding tasks with much more efficient Qwen3-VL-8B centralized model, including physics-based anomaly detection Phys-AD and human-object interaction HandyVQA, surpassing expensive frontier models including GPT-4o and latest agentic systems.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence; cs.CL; Machine Learning" />
-  </entry>
-  <entry>
-    <title>NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems</title>
-    <link href="http://arxiv.org/abs/2612.06455v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06455v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Kunlun Zhu</name>
-    </author>
-    <author>
-      <name>Hongyi Du</name>
-    </author>
-    <author>
-      <name>Junyu Lu</name>
-    </author>
-    <author>
-      <name>Zhenhailong Wang</name>
-    </author>
-    <author>
-      <name>Cheng Qian</name>
-    </author>
-    <author>
-      <name>Zhongzhu Zhou</name>
-    </author>
-    <author>
-      <name>Malavika Venu</name>
-    </author>
-    <author>
-      <name>Xiangru Tang</name>
-    </author>
-    <author>
-      <name>Xiaomin Li</name>
-    </author>
-    <author>
-      <name>Pan Lu</name>
-    </author>
-    <author>
-      <name>Shang Zhu</name>
-    </author>
-    <author>
-      <name>Jiaxuan You</name>
-    </author>
-    <author>
-      <name>James Zou</name>
-    </author>
-    <author>
-      <name>Heng Ji</name>
-    </author>
-    <author>
-      <name>Gene Robinson</name>
-    </author>
-    <summary type="text">LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here we measure the limit of central coordination in LLM multi-agent systems and show when mechanisms from leaderless animal groups do better. In three test beds with up to 1,024 agents (collective decisions of animal groups, a drone rescue and an epidemic response), we compare a coordinator with designs that each use one such mechanism, and with NatureSwarm, an adaptive organization that adopts such mechanisms by task and follows a coordinator only while it serves the team promptly. As teams grew, coordinators run by smaller LLMs fell behind: with 128 drones in a wildfire rescue, they saved 41% of victims, against 79% for drones that took tasks by response thresholds, a model of how social insects divide labour. Control experiments traced this decline to assigning every drone in one reply, and a span-of-control law fitted on small teams predicted its pace for six of seven models. With 1,024 drones, NatureSwarm run by a smaller model came close to a frontier model's coordinator at under a third of the price per episode, and once the world kept moving during model calls, NatureSwarm outperformed even that coordinator in teams of 32 and 64 drones. When radio range was cut or the base fell silent, NatureSwarm rescued 9.9 to 46.9 percentage points more victims than each of the strongest central designs we tested, and in the epidemic response it averted more infections than state coordinators run by the same models. When organizations evolved, smaller models' populations dropped the coordinator. Central control works while every agent can be reached in time; when it cannot, mechanisms that evolved in leaderless animal groups keep LLM multi-agent systems working.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>NLtoInsight: A Multi-Agent Framework for Large Scale Scientific Data Exploration</title>
-    <link href="http://arxiv.org/abs/2612.04801v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.04801v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Ishrat Jahan Eliza</name>
-    </author>
-    <author>
-      <name>Arleth Salinas</name>
-    </author>
-    <author>
-      <name>Zhimin Li</name>
-    </author>
-    <author>
-      <name>Aashish Panta</name>
-    </author>
-    <author>
-      <name>Alper Sahistan</name>
-    </author>
-    <author>
-      <name>Amy Gooch</name>
-    </author>
-    <author>
-      <name>Valerio Pascucci</name>
-    </author>
-    <summary type="text">Scientists face major visualization challenges with increasingly massive and complex datasets that reach terabytes or petabytes, which demand custom infrastructure, substantial computational power, and deep visualization expertise to transform into meaningful, explorable visualizations. To address this barrier, we propose a new framework, NLtoInsight, that provides a natural language interface, enabling non-visualization experts to explore complex, large-scale scientific data without writing a single line of code to handle the underlying computational and visualization complexity. NLtoInsight is designed as a multi-agent system that combines dataset context with empirical performance to automate insight generation from large-scale dataset exploration in a resource-constrained setting. We evaluate NLtoInsight on four scientific datasets ranging from gigabytes to petabytes, across 88 natural language queries, with various time budgets, using commodity hardware. Alongside, we conduct user studies with domain scientists and visualization experts. The results show that NLtoInsight's results are valid for 76.2\% of key insights, compared with 56.4\% for a single-agent ReAct baseline with the same inputs, while making estimated resource-fidelity trade-offs and limitations explicit through an inspectable workflow.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Submitted to IEEE Transactions on Visualization and Computer Graphics (TVCG)&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
   </entry>
