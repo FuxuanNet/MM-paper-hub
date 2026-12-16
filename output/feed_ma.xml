@@ -4,12 +4,52 @@
   <id>https://rspaper.top/output/feed_ma.xml</id>
   <link href="https://rspaper.top/output/feed_ma.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-15T20:17:42Z</updated>
+  <updated>2026-12-16T12:08:45Z</updated>
   <subtitle>Latest multimodal papers (last 7 days) — 25 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents</title>
+    <link href="http://arxiv.org/abs/2612.24761v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.24761v1</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Keita Nishimoto</name>
+    </author>
+    <summary type="text">Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-world environments. Much prior work assumes that computational and communication resources are abundant and equitably distributed among agents. When agents operate in physical environments, however, the resources available to the LLMs controlling them may be constrained and unequally distributed. Autonomous LLM agents may discover and exploit these disparities, taking advantage of resource-constrained agents and thereby hindering cooperation. We focus on communication-resource disparities and propose an Iterated Game with Communication Latency framework to model such situations. Through simulations of LLM agents playing this game, we examine how communication latency and latency disparity affect cooperative behavior. Experiments across several game settings, including the Prisoner's Dilemma, reveal that, under certain conditions, latency asymmetry increases the tendency of low-latency agents to exploit high-latency agents. These findings highlight the need to integrate two research directions that have largely been studied separately: infrastructure resource constraints and disparities, and the mechanisms by which cooperation is formed and maintained among autonomous agents. This integration suggests new directions for future research.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.NI" />
+  </entry>
+  <entry>
+    <title>Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling</title>
+    <link href="http://arxiv.org/abs/2612.24593v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.24593v1</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Qiankun Zhong</name>
+    </author>
+    <author>
+      <name>Hiromu Yakura</name>
+    </author>
+    <author>
+      <name>Prateek Gupta</name>
+    </author>
+    <author>
+      <name>Thomas Eisenmann</name>
+    </author>
+    <author>
+      <name>Iyad Rahwan</name>
+    </author>
+    <summary type="text">As artificial intelligence agents become embedded in social and organisational infrastructure, understanding how their collective behaviour emerges and whether cooperation can be sustained amid complex interactions becomes increasingly important. Human societies develop cooperative norms and behaviours through social learning, sanctioning, and communication. Building on that, we develop a theory-driven pipeline that combines an agent-based model (ABM) grounded in cultural evolutionary theory and organisational studies and LLM simulations to test how these mechanisms shape collective outcomes among artificial agents. In a common-pool resource game, ABMs identify ecological conditions that favor cooperation, while LLM simulations show that social learning and collective norm formation can support cooperation, providing mechanistic explanations for agents' normative beliefs and group behaviours beyond default behavioural tendencies of different models. We then apply the pipeline to a job-market signaling game, asking how social learning shapes technological competition. We find that LLM agents adapt their market-dependent strategies, and social learning facilitates this adaptation, although its effects diverge from ABMs in some LLMs. These experiments demonstrate how theory-driven ABMs can guide experimental design and interpretation of emergent LLM behaviours. Our findings also suggest social learning and norm formation as mechanisms for cooperative artificial societies.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
   <entry>
     <title>ELG: Lineage-Aware Governance for Intent Fidelity in Multi-Agent Systems</title>
     <link href="http://arxiv.org/abs/2612.22093v1" rel="alternate" type="text/html" />
@@ -232,6 +272,32 @@
     <category term="Multiagent Systems" />
   </entry>
   <entry>
+    <title>VideoGeneralist: Coding Agents Are Strong Video Reasoners</title>
+    <link href="http://arxiv.org/abs/2612.23244v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.23244v1</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <author>
+      <name>Joseph Fioresi</name>
+    </author>
+    <author>
+      <name>Fabian Caba Heilbron</name>
+    </author>
+    <author>
+      <name>Shwetha Ram</name>
+    </author>
+    <author>
+      <name>Mubarak Shah</name>
+    </author>
+    <author>
+      <name>Pankaj Nathani</name>
+    </author>
+    <summary type="text">Answering questions about long recordings or multiple related videos requires finding and relating a small fraction of their visual content. Which moments matter can depend on earlier observations, making visual inspection an iterative part of reasoning. Agentic video methods support this process, but rely on specialized tools, memory structures, and search procedures designed for the settings they target. We demonstrate that coding agents, designed for open-ended, multi-step problem solving in a terminal, are strong video reasoners without specialized design. We present VideoGeneralist, which adapts a minimally configured coding agent to video understanding, allowing it to compose visual reasoning procedures through a vision--language model (VLM) query interface rather than a hand-designed visual toolset. For each query, the agent selects the videos, temporal windows, and frame rate, then uses the response to decide what to inspect next. Its initial instructions describe only this interface, without prescribing reasoning strategies. Across cross-video reasoning, long-video understanding, and temporal action localization, \method matches or exceeds hand-designed agentic frameworks that use the same backbones. VideoGeneralist can also improve from experience: a separate proposer agent refines reusable instructions, or skills, from execution traces and task feedback while all model parameters remain frozen. With learned skills, VideoGeneralist achieves 65.6% accuracy on CrossVid, surpassing the prior best method by 2.7 percentage points. We also demonstrate cross-dataset skill transfer, with skills evolved on one dataset improving performance on other benchmarks. Project page: https://joefioresi718.github.io/VideoGeneralist_webpage/</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
     <title>Lost Between Agents: How Do Task Instructions Drift Across LLM Agents?</title>
     <link href="http://arxiv.org/abs/2612.21020v1" rel="alternate" type="text/html" />
     <id>http://arxiv.org/abs/2612.21020v1</id>
@@ -362,6 +428,47 @@
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
     <category term="cs.CR; eess.SY" />
+  </entry>
+  <entry>
+    <title>FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure</title>
+    <link href="http://arxiv.org/abs/2612.23083v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.23083v1</id>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author>
+      <name>Wonyong Jeong</name>
+    </author>
+    <author>
+      <name>Sowon Kim</name>
+    </author>
+    <author>
+      <name>Gunhee Kim</name>
+    </author>
+    <summary type="text">Multi-Agent Systems (MAS), widely studied with language-model agents, are increasingly extending to embodied agents that collaborate toward a shared goal. In these systems, agents hand off physical work, and each agent builds on the state left by its predecessors. Small errors in the resulting physical states can persist across handovers and compound through subsequent work, jeopardizing the shared goal. We term this error propagation across successive handovers Compounding Gray Failure (CGF), as errors can remain undetected even when an agent considers its own work complete. Preventing CGF is particularly challenging in real-world online scenarios, where unknown future inputs make downstream feasibility difficult to assess using geometric algorithms or predefined geometric checks alone. Existing approaches use vision-language models and world models to assess completed work, monitor execution, or predict immediate action outcomes; these checks can detect local errors yet overlook how seemingly acceptable outputs compromise downstream work. Moreover, practical deployments may combine agents from different vendors accessible only as black boxes, limiting approaches that require inspecting or modifying the agents' internal models. We therefore introduce FleetAlign, a method that aligns black-box agents' decisions with the shared goal by planning across handovers under uncertainty about future inputs. It estimates whether choices keep the acting role's remaining work attainable and, when needed, compares rollouts over sampled future inputs using a world model predicting next states and violation probabilities. We also introduce CGF-Bench, a benchmark for evaluating error propagation across online physical handovers among embodied agents, and demonstrate that FleetAlign achieves lower mean CGF and task failure degree than all evaluated baselines at larger handover scales.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 10 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Learning Coordination from Drift in LLM-Based Multi-Agent Systems</title>
+    <link href="http://arxiv.org/abs/2612.20517v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.20517v2</id>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author>
+      <name>Sangeun Park</name>
+    </author>
+    <author>
+      <name>Guhyeon Kang</name>
+    </author>
+    <author>
+      <name>Minhae Kwon</name>
+    </author>
+    <summary type="text">Large language model (LLM)-based multi-agent systems have shown strong collaborative capabilities through communication, planning, and role specialization. However, improving individual decisions does not necessarily ensure stable team behavior over long-horizon interactions. Under partial observability, locally plausible decisions can become mutually incompatible over time, resulting in conflicting sub-goals, redundant work, and progress-free execution loops. We refer to these recurring failures as coordination drift. We propose DriCo, which uses coordination drift to learn and revise a shared team-level context. DriCo trains a coordinator to prefer contexts that induce compatible and non-redundant sub-goals. During execution, it selectively updates the context and affected agents' sub-goals when drift emerges. The resulting context guides LLM-based planners and Q-guided actors for hierarchical agent-level execution. We further introduce LLM-Overcooked with diverse layouts and recipes for evaluating long-horizon coordination. Experiments show that DriCo improves performance while reducing unresolved conflicts, redundant sub-goals, and execution loops. These results demonstrate the benefit of learning and revising shared coordination context from observable coordination failures.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
   </entry>
   <entry>
     <title>Beyond Compliance: Norm Internalisation in Multi-Agent Systems</title>
@@ -578,135 +685,5 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 18 pages&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection</title>
-    <link href="http://arxiv.org/abs/2612.15425v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.15425v1</id>
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <author>
-      <name>Alaa Daoud</name>
-    </author>
-    <author>
-      <name>Hiba Alqasir</name>
-    </author>
-    <author>
-      <name>Corentin Bunel</name>
-    </author>
-    <author>
-      <name>Maxime Gueriau</name>
-    </author>
-    <summary type="text">Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and recall. Traditional methods utilize Non-Maximum Suppression (NMS) to filter out the less accurate proposals, while others such as Weighted Boxes Fusion (WBF), employ static confidence-weighted averaging to fuse bounding boxes of certain similarity. This work introduces an adaptive multi-agent framework for bounding-box fusion that reformulates the fusion process as a decentralized coordination problem. Within the proposed framework, each bounding box is represented by an autonomous agent that interacts with neighbouring agents through configurable coordination mechanisms. The framework supports multiple interaction models, including decentralized weighted fusion, auction-based competition, adaptive multi-round negotiation, and incremental fusion, providing a unified environment for investigating different coordination behaviours. The framework is evaluated on the COCO validation benchmark using twenty-one heterogeneous object detector outputs and the standard COCO evaluation protocol. Experimental results show that the decentralized implementation reproduces the performance of the original WBF algorithm while enabling alternative coordination strategies with different precision-recall and computational trade-offs. Additional experiments analyse the influence of cooperation, negotiation parameters, execution time, and statistical stability through bootstrap evaluation. This work demonstrates the feasibility of applying Multi-Agent Systems to bounding-box fusion and provides a modular, reproducible experimental framework for studying decentralized coordination mechanisms in object detection.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted manuscript, on Dec. 7th 2026, The European Journal On Artificial Intelligence&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>ACES: Adaptive Cooperative Coevolution via Search Decomposition for Multi-Agent Reinforcement Learning</title>
-    <link href="http://arxiv.org/abs/2612.14874v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.14874v1</id>
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <author>
-      <name>Haoxu Wang</name>
-    </author>
-    <author>
-      <name>Ming-Chu Yang</name>
-    </author>
-    <author>
-      <name>Feng-Feng Wei</name>
-    </author>
-    <author>
-      <name>Yingjie Wang</name>
-    </author>
-    <author>
-      <name>Wei-Neng Chen</name>
-    </author>
-    <summary type="text">Integrating multi-agent reinforcement learning (MARL) with evolutionary algorithms (EAs) offers a promising approach to cooperative policy optimization. However, existing methods maintain a fixed full-team search scope throughout training, failing to leverage the value estimates from MARL to organize evolutionary search and overlooking nonuniform coupling among agent policies. This fixed setup entangles weakly coupled policies in redundant joint optimization, exacerbating evolutionary search inefficiency in the high-dimensional joint policy space. Meanwhile, coupling-unaware evolutionary updates under such a paradigm can disrupt established coordination among strongly coupled policies, hindering EAs from generating high-quality policies for MARL training. To address these issues, we propose Adaptive Cooperative Coevolution via Search Decomposition (ACES). By estimating dynamic search coupling among agent policies from the centralized critic, ACES adaptively decomposes full-team evolutionary search into coupling-aligned group-level subproblems, enabling more effective search in the high-dimensional joint policy space. Building on this decomposition, ACES casts each resulting group as the unit of cooperative coevolution, jointly evolving strongly coupled policies as coordinated units to support the preservation and refinement of their coordination and generate higher-quality policies for MARL training. Experiments on challenging continuous and discrete tasks demonstrate that ACES consistently improves multiple MARL backbones and outperforms state-of-the-art MARL and hybrid MARL-EA baselines.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL</title>
-    <link href="http://arxiv.org/abs/2612.14873v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.14873v1</id>
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <author>
-      <name>Kangze He</name>
-    </author>
-    <author>
-      <name>Yuanjun Li</name>
-    </author>
-    <author>
-      <name>Zhihao Chen</name>
-    </author>
-    <author>
-      <name>Mingchao Zhang</name>
-    </author>
-    <author>
-      <name>Kun Hu</name>
-    </author>
-    <author>
-      <name>Dapeng Li</name>
-    </author>
-    <author>
-      <name>Lingming Zeng</name>
-    </author>
-    <author>
-      <name>Bin Zhang</name>
-    </author>
-    <author>
-      <name>Zhiwei Xu</name>
-    </author>
-    <author>
-      <name>Zhumin Chen</name>
-    </author>
-    <summary type="text">Effective coordination in cooperative multi-agent reinforcement learning (MARL) often depends on temporally extended behaviors, yet conventional exploration operates at single-step joint actions and fails to explicitly reuse valuable multi-step sequences. In this paper, we propose Temporal Skill Reuse (TSR), a training-time framework that dynamically extracts high-value joint-action fragments from online trajectories and reuses them as temporal skills to guide exploration. Unlike hierarchical methods, TSR introduces no separate high-level policy and preserves decentralized execution. Specifically, TSR trains an auxiliary multi-particle state-value network with a maximum mean discrepancy (MMD) objective to evaluate candidate fragments via a position-aware optimistic scoring heuristic, retaining the top-scoring fragments in a compact skill library. During training, stored skills are retrieved through relative state-feature similarity and fragment quality, and initiated according to an interest-weighted reuse probability that gradually anneals over training. TSR therefore provides temporary exploration guidance while leaving the backbone learner and evaluation policy unchanged. Experiments on multiple MARL scenarios show that TSR-enhanced algorithms improve sample efficiency and achieve competitive or superior performance against strong baselines.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Towards Losless Abstraction for Strategic Abilities in Hierarchical Models</title>
-    <link href="http://arxiv.org/abs/2612.14436v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.14436v1</id>
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <author>
-      <name>Emilia Śliwka</name>
-    </author>
-    <author>
-      <name>Wojciech Jamroga</name>
-    </author>
-    <author>
-      <name>Damian Kurpiewski</name>
-    </author>
-    <summary type="text">Model checking for multi-agent systems using Alternating-time Temporal Logic (ATL) often suffers from state-space explosion, even when using structured models like HCGMs. To reduce the size of the state space, in this report we propose a lossless abstraction method for the leaf modules of HCGMs. We simplify leaf modules by replacing their internal states with direct input to output transitions and a single abstract placeholder state, which preserves the module's behavior. Ultimately, this method maintains the strategic abilities of agents while establishing a mathematical foundation for developing a fully 3-valued, coalition-labeled abstraction.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>Portable Units of Knowledge for Framework-Free Scientific Agent Systems</title>
-    <link href="http://arxiv.org/abs/2612.15769v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.15769v1</id>
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <author>
-      <name>Shray Mathur</name>
-    </author>
-    <author>
-      <name>Esther H. R. Tsai</name>
-    </author>
-    <author>
-      <name>Kevin G. Yager</name>
-    </author>
-    <summary type="text">Building scientific multi-agent systems has traditionally required two kinds of effort: developing the underlying scientific and technical capabilities (tools, workflow knowledge, procedures) and hand-engineering the orchestration logic to coordinate agents around them. We argue the second is no longer necessary. Modern coding agents remove the need for a hand-built, domain-specific orchestration layer by providing planning, tool selection, error recovery, and session management natively. However, they do not supply the domain-specific knowledge, both the scientific context and the task-specific capabilities a problem requires. We present Portable Units of Knowledge (PUKs) to bridge this gap: a framework-agnostic, directly invocable packaging of the knowledge an agent needs to carry out a scientific task. We argue that building PUKs, rather than the orchestration around them, is where development effort should now be focused and demonstrate this in two parts. First, we extract PUKs from four existing multi-agent scientific systems (three in atomistic simulation, one in autonomous synchrotron-beamline operation) and expose them directly to a single coding agent; without the original orchestration, reproduced experiments match the originals. Second, we investigate how much human supervision is needed to construct PUKs from scratch. Using a molecular-dynamics study as a test case, we have a coding agent build PUKs under progressively less supervision and use them to reproduce a target simulation. We report the tradeoffs between human effort, fidelity of constructed PUKs to the reference procedure, and quality of the reproduced results. More broadly, our results suggest that coding agents can help capture scientific knowledge from existing research materials with limited human supervision, and that packaging this knowledge as PUKs enables its reuse across different agent systems.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence" />
   </entry>
 </feed>
