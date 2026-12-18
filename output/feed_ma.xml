@@ -4,12 +4,134 @@
   <id>https://rspaper.top/output/feed_ma.xml</id>
   <link href="https://rspaper.top/output/feed_ma.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-17T06:50:11Z</updated>
-  <subtitle>Latest multimodal papers (last 7 days) — 25 entries</subtitle>
+  <updated>2026-12-18T06:16:29Z</updated>
+  <subtitle>Latest multimodal papers (last 7 days) — 26 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?</title>
+    <link href="http://arxiv.org/abs/2612.29306v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.29306v1</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Alan Zhu</name>
+    </author>
+    <author>
+      <name>Joseph E. Gonzalez</name>
+    </author>
+    <summary type="text">LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce PluribusBench, a suite of six consensus-building environments in which up to 20 agents with different preferences negotiate in real-time to reach consensus. Evaluating six LMs across 3,600 games, we find that agents are not competent at representing user interests. Agents prompted to maximize reward can be exploited by strategically prompted agents that achieve up to 76% higher reward. Moreover, agents do not truly understand strategic prompts: when all agents are strategically prompted, global reward collapses by up to 84%. Further analysis including more prompts reveals sensitivity to framing and a bias toward early proposals that can be exploited by non-AI programmatic agents. While more recent models appear more robust, older "weaker" models still beat them in some settings. Finally, we explore mechanisms and self-play prompt optimization for mitigating these failures. We release all logs, comprising over 700,000 agent actions and 89M generated tokens.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 30 pages, 27 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.CL" />
+  </entry>
+  <entry>
+    <title>Learning to Bargain Through an Allocation-Sensitive Value Bridge</title>
+    <link href="http://arxiv.org/abs/2612.29219v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.29219v1</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Mazen Hamid</name>
+    </author>
+    <author>
+      <name>Jeremy Kedziora</name>
+    </author>
+    <summary type="text">Learning to bargain within a larger sequential decision problem requires agents to identify which exchanges to make and which proposals others will accept. When the value of an exchange is endogenous to the surrounding task, agents face sparse and high variance reward signals during bargaining. We introduce a hierarchical reinforcement-learning framework that addresses this by learning an allocation-sensitive value bridge that provides immediate post-bargaining feedback without prescribing agent behavior or relying on negotiation demonstrations. We test this framework in a four-player variant of the board game Settlers of Catan with two independently seeded self-play league runs. Our experiments demonstrate that agents trained with the value bridge win more often against common opponents, reach agreement more often, and rely more on negotiated player exchange. This performance improvement is attributable to gains in bargainer ability. Ablations show that without the value bridge the bargainer loses selectivity, performs no better than a random bargainer, and the complete agent wins well below par. These results show that economically recognizable bargaining behavior can emerge from task-oriented self-play using a learned interface between negotiation and long-horizon control.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; Machine Learning" />
+  </entry>
+  <entry>
+    <title>FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems</title>
+    <link href="http://arxiv.org/abs/2612.28372v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.28372v1</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Mingjie Bi</name>
+    </author>
+    <author>
+      <name>Haiyan Feng</name>
+    </author>
+    <author>
+      <name>Yuqiao Du</name>
+    </author>
+    <author>
+      <name>Huacong Tang</name>
+    </author>
+    <author>
+      <name>Junjie Liao</name>
+    </author>
+    <author>
+      <name>Yipeng Kang</name>
+    </author>
+    <author>
+      <name>Fangwei Zhong</name>
+    </author>
+    <author>
+      <name>Zhou Ziheng</name>
+    </author>
+    <summary type="text">Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient composition, or the distributive norm being enacted. We introduce FAIR-ALLOC, a trajectory-level audit spanning 5 LLM backbones across 4 agent architectures with different moral profiles in two resource allocation games: Stakeholder-Feedback Negotiation examines allocation revision within episodes, while Fairness Learning traces adaptation over game cycles under feedback, sanctions, reflection, and history. It separately measures allocation plans comparing traditional equality and contribution alignment, as well as acceptance, redistribution, and moral-profile fidelity. We find that feedback does not produce a uniform fairness improvement: acceptance is consistently associated with contribution alignment across backbones, but not with equality. Aggregate outcomes are also insufficient, as recipient composition can change by 4-16 points while total transfer remains nearly constant. Finally, neither agent architecture nor moral profiles provide LLM backbone-invariant fairness guarantees; prompted priorities are not always enacted or retained. These results show that fairness in adaptive LLM-based multi-agent systems is a closed-loop behavioral property that must be audited over full decision trajectory.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.CL; cs.CY" />
+  </entry>
+  <entry>
+    <title>LOKI: Debate Network Safety via Local Kernels</title>
+    <link href="http://arxiv.org/abs/2612.28226v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.28226v1</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Merijn Moody</name>
+    </author>
+    <author>
+      <name>Hak Hyun Kim</name>
+    </author>
+    <author>
+      <name>Hatem Elshatlawy</name>
+    </author>
+    <author>
+      <name>Łukasz Karwacki</name>
+    </author>
+    <summary type="text">Recent incidents, such as the Hugging Face incident, have illustrated the importance of mechanistic insight into the collective dynamics of LLM swarms and the safety of multi-agent LLM protocols. We consider an adversarial multi-agent debate setup and show that the dynamics of this system is well approximated by an interpretable local kernel that approximates an agent's decision based on four variables: the question, the agent's own answer, its number of neighbours and how many of them hold the adversary's answer. One important feature in which our measured kernels differ from standard opinion-dynamics models and from each other is \emph{dilution}: how much an agent's other neighbours weaken the adversary's pull. Calibrated on eight configurations, our kernel predicts adversarial capture on 52 held-out configurations with a mean error of $0.009$ for three open-weight 8B models, and it extends to larger groups, more adversaries and longer deliberations. We use the kernel to rank all 112 connected six-agent graphs on adversarial capture. Graphs that concentrate links on one agent are worst for every model, and dilution sets the safest graph, from the complete graph for Qwen3-8B (strong dilution) to the ring for Llama-3.1-8B (weak). This gives a simple safety rule: avoid graphs that concentrate links on one agent, and use a dense graph when dilution is strong and a sparse one when it is weak. The static topology metrics of NetSafe and the Ising-type rule of Physics of Agents choose one graph for every model, with $0.012$ to $0.016$ more capture than the safest measured graph, against $0.002$ for the kernel's choice. The ranking transfers to a new question set and new adversary messages, while absolute capture needs a few calibration configurations there.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 31 pages, 9 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding</title>
+    <link href="http://arxiv.org/abs/2612.27881v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.27881v1</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Yulun Zhang</name>
+    </author>
+    <author>
+      <name>Yimin Tang</name>
+    </author>
+    <author>
+      <name>Erdem Bıyık</name>
+    </author>
+    <author>
+      <name>Sven Koenig</name>
+    </author>
+    <author>
+      <name>Jiaoyang Li</name>
+    </author>
+    <summary type="text">Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals. Lifelong MAPF (LMAPF) continuously assigns agents new goals upon reaching their current ones. Prior work shows that optimizing a \emph{guidance graph} can mitigate congestion and improve throughput, measured in goals reached per timestep. A guidance graph is a directed weighted graph encoding moves in both directions and waits, with edge weights specifying action costs. Existing Guidance Graph Optimization (GGO) methods use evolutionary algorithms (EAs), treating the multi-robot system as a black box and optimizing edge weights through random mutation to maximize throughput. However, EA struggles in high dimensions, and optimized graphs lack explainability. We investigate large language models (LLMs) for automatically generating guidance graphs and ask three questions. (1) Can LLMs understand GGO and discover novel GGO methods that outperform the state of the art? (2) Can these methods transfer zero-shot to unseen larger graphs with similar topology? (3) Can LLMs discover explainable GGO methods that inform future GGO and LMAPF research? We present AutoGGO, a framework using LLMs to discover and test GGO methods that construct guidance graphs directly or iteratively refine them using LMAPF simulation feedback. The best LLM-discovered guidance graphs improve throughput over the state of the art on five of six maps, by up to 36.5\%. One discovered warehouse method generalizes to larger warehouses with similar layouts, improving throughput by up to 24.0\% over the state of the art. We summarize and discuss the key insights discovered by LLMs while designing these methods.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; Robotics" />
+  </entry>
   <entry>
     <title>Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI</title>
     <link href="http://arxiv.org/abs/2612.26279v1" rel="alternate" type="text/html" />
@@ -127,6 +249,51 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; MAG&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
     <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE</title>
+    <link href="http://arxiv.org/abs/2612.28492v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.28492v1</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <author>
+      <name>Jie Wu</name>
+    </author>
+    <author>
+      <name>Qian Li</name>
+    </author>
+    <author>
+      <name>Yixiong Zou</name>
+    </author>
+    <author>
+      <name>Cong Xiang</name>
+    </author>
+    <author>
+      <name>Yangru Huang</name>
+    </author>
+    <author>
+      <name>Xun Liu</name>
+    </author>
+    <author>
+      <name>Xin Xu</name>
+    </author>
+    <author>
+      <name>Haibin Lv</name>
+    </author>
+    <author>
+      <name>Jianyong Wang</name>
+    </author>
+    <author>
+      <name>Jun Zhang</name>
+    </author>
+    <author>
+      <name>Jie Jiang</name>
+    </author>
+    <summary type="text">Multi-agent LLM systems are a promising interface for automated machine learning engineering (MLE), yet simply adding more agents does not yield stronger search: shared scalar rewards collapse proposal diversity prematurely, and credit that accrues only to the final submitter encourages information hoarding. Existing frameworks mitigate these failures from the agent side---designing workflows, communication topologies, or orchestration policies that prescribe how agents should act. We pursue a complementary, system-side direction: rather than evolving individual agents, we evolve the rules of the environment in which they act. We instantiate this principle in AMMA (Auto Mechanism-Driven Multi-Agent MLE), a framework that treats mechanism rules as a search object that evolves across rounds. Drawing on primitives from mechanism design, information design, and dynamic mechanism design, AMMA defines coordination through five coupled rule facets---proposal, allocation, reward, information disclosure, and contribution attribution. Each round's rules are committed before Workers act; real code execution and a private audit set then produce verifiable feedback that may update only the next round's rules, while the final test set remains untouched throughout search. On KuaiRec and MLE-Bench-Lite, budget-aligned comparisons attribute consistent gains in ranking, diversity, sharing efficiency, and scaling to the mechanism layer, without which performance degrades as Workers increase. Evolvable mechanism rules induce collective search, complementing agent-side evolution for multi-agent MLE.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 16 pages&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
   </entry>
   <entry>
     <title>How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents</title>
@@ -587,150 +754,5 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>Beyond Compliance: Norm Internalisation in Multi-Agent Systems</title>
-    <link href="http://arxiv.org/abs/2612.19031v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.19031v1</id>
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <author>
-      <name>Yining Yuan</name>
-    </author>
-    <author>
-      <name>Weiru Liu</name>
-    </author>
-    <author>
-      <name>Nirav Ajmeri</name>
-    </author>
-    <summary type="text">Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn. The critic internalised the norm under individual, peer and hybrid sanctions.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI-27&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies</title>
-    <link href="http://arxiv.org/abs/2612.19026v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.19026v1</id>
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <author>
-      <name>Dheeraj Vattikonda</name>
-    </author>
-    <author>
-      <name>Michael Noukhovitch</name>
-    </author>
-    <author>
-      <name>Haolun Wu</name>
-    </author>
-    <author>
-      <name>Quan Shi</name>
-    </author>
-    <author>
-      <name>Aaron Courville</name>
-    </author>
-    <author>
-      <name>Christopher Pal</name>
-    </author>
-    <author>
-      <name>Siva Reddy</name>
-    </author>
-    <author>
-      <name>Laurent Charlin</name>
-    </author>
-    <author>
-      <name>Victor Barres</name>
-    </author>
-    <author>
-      <name>Emiliano Penaloza</name>
-    </author>
-    <summary type="text">Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 40 pages, 22 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges</title>
-    <link href="http://arxiv.org/abs/2612.18928v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.18928v1</id>
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <author>
-      <name>Suhib Bani Melhem</name>
-    </author>
-    <author>
-      <name>Muhammed Golec</name>
-    </author>
-    <author>
-      <name>Abdulmalik Alwarafy</name>
-    </author>
-    <author>
-      <name>Yaser Khamayseh</name>
-    </author>
-    <summary type="text">Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities. However, there is still a research gap in the literature regarding how agentic intelligence can be systematically operationalized, orchestrated, and evaluated with edge computing, which provides low-latency and context-aware intelligent services in distributed environments. This study aims to fill this gap by providing a lifecycle-focused and system-level examination of agentic intelligence at the edge. Throughout the study, system capabilities, lifecycle stages, orchestration strategies, edge-specific constraints, resilience mechanisms, and evaluation approaches are analyzed in relation to research questions. Based on this analysis, a lifecycle-driven taxonomy is presented that structures agentic intelligence across seven lifecycle phases: instantiation, deployment, runtime operation, adaptation, migration, resilience and recovery, and retirement. Furthermore, the impact of constraints such as edge-based latency, energy limitations, and intermittent connectivity on agentic decision cycles is highlighted. Finally, the open research gaps in scalable orchestration, constraint-aware autonomy, and reliable governance are summarized by identifying limitations in current evaluation practices. Overall, this provides a reference for future research into understanding agentic intelligence design and operation in edge environments, and highlights research gaps.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.DC; cs.NI" />
-  </entry>
-  <entry>
-    <title>When Debaters Are Self-Interested: Free-Riders Emerge in Multi-Agent Debate</title>
-    <link href="http://arxiv.org/abs/2612.18151v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.18151v1</id>
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <author>
-      <name>Yifei Zou</name>
-    </author>
-    <author>
-      <name>Ziqing Lu</name>
-    </author>
-    <author>
-      <name>Senmao Qi</name>
-    </author>
-    <author>
-      <name>Shikun Shen</name>
-    </author>
-    <author>
-      <name>Ye Cheng</name>
-    </author>
-    <author>
-      <name>Yuan Yuan</name>
-    </author>
-    <author>
-      <name>Dongxiao Yu</name>
-    </author>
-    <summary type="text">In multi-agent debate (MAD), self-interested debaters may replace costly reasoning with low-cost participation while seeking rewards comparable to those of honest debaters, a behavior we refer to as free riding. In this paper, we investigate free riding in MAD by asking three questions: Is it viable in practice? How does it affect debaters' strategic choices? How can it be mitigated? To answer these questions, we first develop an automated two-stage free-riding framework. Experiments across five benchmarks show that a single free rider using this framework can reduce its inference cost by 64.7% to 79.2% while retaining approximately 25% of the total reward among four debaters. We then model MAD as a public goods game and characterize its pure-strategy Nash equilibria, showing when free riding is strictly dominant and universal free riding is the unique equilibrium. Finally, we propose a deposit-refund mechanism and derive a sufficient condition under which full honesty is the unique equilibrium. Together, these results show that free riding can yield individual payoff advantages while posing a system-wide risk in MAD.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>Simulating Non-Linear Epidemic Dynamics: An Agent-Based Evaluation of Intervention Strategies and Metapopulation Interactions</title>
-    <link href="http://arxiv.org/abs/2612.19328v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.19328v1</id>
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <author>
-      <name>Paweł B. Raif</name>
-    </author>
-    <author>
-      <name>Janusz A. Starzyk</name>
-    </author>
-    <author>
-      <name>Przemysław Stokłosa</name>
-    </author>
-    <author>
-      <name>Marcin Kowalik</name>
-    </author>
-    <author>
-      <name>Renata Suchanek-Raif</name>
-    </author>
-    <summary type="text">This article presents the results of simulation studies evaluating various interventions designed to limit the spread of COVID-19. The simulations were carried out using an agent-based model. We describe the architecture of the multi-agent simulation system we developed, outline the key assumptions underlying our models, and present a series of computational experiments. Specifically, we report on four experiments illustrating different trajectories of virus transmission depending on the interventions applied and the configuration of the population. Our aim is to build a system that enables in-silico exploration of possible epidemic scenarios, especially those that are not obvious or easily predictable, and therefore difficult to capture with other modeling approaches. Visualizations of the simulation results are available as Supplementary Material.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 18 pages, 11 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.SI" />
   </entry>
 </feed>
