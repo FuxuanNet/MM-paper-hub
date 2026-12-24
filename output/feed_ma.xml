@@ -4,12 +4,183 @@
   <id>https://rspaper.top/output/feed_ma.xml</id>
   <link href="https://rspaper.top/output/feed_ma.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-23T06:31:44Z</updated>
-  <subtitle>Latest multimodal papers (last 7 days) — 19 entries</subtitle>
+  <updated>2026-12-24T07:07:35Z</updated>
+  <subtitle>Latest multimodal papers (last 7 days) — 25 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents</title>
+    <link href="http://arxiv.org/abs/2612.38940v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.38940v1</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Zeyu Zhu</name>
+    </author>
+    <author>
+      <name>Yi Sun</name>
+    </author>
+    <author>
+      <name>Jun Xia</name>
+    </author>
+    <author>
+      <name>Ceyu Xu</name>
+    </author>
+    <author>
+      <name>Yuan Xie</name>
+    </author>
+    <summary type="text">Large-scale evaluation and reinforcement learning increasingly require serving hundreds of large language model (LLM) agents on a single host. Overlapping memory bursts during tool execution can produce substantial peaks, forcing hosts to reserve excessive memory to prevent out-of-memory (OOM) failures and limiting concurrency. We identify the temporal mismatch between scheduling decisions and actual memory demand, which may suspend tools too late to prevent peak overlap or reserve memory for too long, unnecessarily increasing user-perceived latency. To address this mismatch, we propose PeakShift, a proactive scheduling framework that reduces peak host memory demand through prediction-guided admission control with runtime feedback. A lightweight model predicts the distribution of peak memory demand, enabling an adaptive scheduler to intervene before substantial memory allocation occurs. By continuously refining reservations based on runtime observations, the scheduler employs elastic memory reservations, mitigating peak overlap while avoiding unnecessary delays. Across LLM agents powered by Qwen3-30B and DeepSeek-V4.1-flash, PeakShift reduces peak memory consumption by 24.6% on average relative to unscheduled execution, with only 3.3% average P90 latency overhead. Under fixed memory budgets, PeakShift increases OOM-free serving capacity by up to 82.4%.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Code will be open-sourced after being accepted&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry</title>
+    <link href="http://arxiv.org/abs/2612.38047v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.38047v1</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author>
+      <name>Max Choly</name>
+    </author>
+    <author>
+      <name>Denis Dubynin</name>
+    </author>
+    <author>
+      <name>Michal Valko</name>
+    </author>
+    <author>
+      <name>Carina Sadova</name>
+    </author>
+    <author>
+      <name>Vasily Sumanov</name>
+    </author>
+    <summary type="text">Agents now hire and pay other agents, yet a new identity costs at most a few cents, so the exposure a platform gives newcomers can be obtained repeatedly. We study how reputation can coordinate such markets, with a proof, simulations seeded by the graph of REP Web, a 35,991-account attestation platform, evidence from 3.4 million registered accounts of a REP mini-app and 1.23 million public ERC-8004 agent identities, a synthetic market of LLM agents and a benchmark. First, two rules that each work alone, exploring newcomers and revoking a cheater with its backers, combine to reward cheaters who return under new names: in simulation with a nominal 200-provider exploration sample, a returning ring averages at most 4.4% of selections under either rule and 20.8% under both. Second, a sufficient condition: if a platform bounds the selections a new identity can receive, identities that never succeed earn no positive expected net profit of their own once each costs at least that exposure's worth to a fraud. Below that price the outcome depends on detection and revocation delay. A probation stage supplies the bound, with its counting statements checked in Lean, and cuts the interaction on held-out seeds from 13.7 and 23.0 points to 0.1. It does not cover an identity that earns a record and then defects. Third, in a pre-specified simulation of thirteen policies, honest continuation with viable entry was supported in 2 (known end) and 7 (unannounced end) of 120 primary cells under one exploration ranker, all at the highest fee tested, and none under the other. Fourth, repeat-deal ranking raises LLM agents' success rate by 24 percentage points over a random list in rounds 6 to 30. Over all 30 rounds, cost per solved task falls to a third. Our benchmark asks any reputation rule three questions. We pose an open problem: newcomer exposure as a graph bandit with only cohort aggregates as feedback.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 81 pages, 2 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.GT" />
+  </entry>
+  <entry>
+    <title>Inference Privacy Norms for Multi-Agent Coordination</title>
+    <link href="http://arxiv.org/abs/2612.37600v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.37600v1</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author>
+      <name>Puspanjali Ghoshal</name>
+    </author>
+    <author>
+      <name>Rajdeep Niyogi</name>
+    </author>
+    <summary type="text">Multi-agent coordination requires information sharing that may expose private attributes beyond the intended purpose. Existing approaches either regulate disclosure through privacy mechanisms or specify purpose-based access policies, but generally do not integrate purpose-dependent disclosure norms with quantitative, channel-level inference control during coordination. We propose an inference-privacy framework that unifies these aspects by treating the coordination purpose as an explicit constraint on the message-release channel. The framework distinguishes three release norms: permitted, conditionally permitted, and forbidden; and realizes them through norm-specific mechanisms: truthful release, minimum-distortion leakage-constrained release, and uniform release, respectively. We establish theoretical guarantees for history level privacy leakage accumulation, sequential norm compliance and minimum distortion based enforcement of the norms. Further, experiments on synthetic and real-world electricity-consumption datasets have been conducted to evaluate leakage, adversarial attack accuracy, and coordination utility. Comparisons with representative baselines demonstrate enhanced coordination utility with comparable privacy protection while preserving the distinctions in disclosure across the norms.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>Value Anchored Reinforcement Learning in Many-Agent Systems</title>
+    <link href="http://arxiv.org/abs/2612.37546v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.37546v1</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author>
+      <name>Bikramjit Banerjee</name>
+    </author>
+    <author>
+      <name>Madan K. C</name>
+    </author>
+    <summary type="text">Mean-field RL and its variants have served as a foundation for scalable learning in many-agent systems. We note this approach has built-in assumptions of homogeneity (in the agents' knowledge of the joint action space) and that agents are able to observe the mean-field distribution. We propose a radically different approach--Value Anchored Master Equation-based modeling of joint actions (VAME)--that relaxes these assumptions. Instead of observing/estimating other agents' actions or the mean-fields directly, VAME agents estimate and track a latent representation of joint actions via particle filtering. To correct this estimation, VAME leverages the correlation between actions and rewards; agents observe the aggregate moments (mean and variance) of the MAS' rewards instead of joint actions, which does not require an assumption of homogeneity. We define a VAME-relevant solution concept--the moment matched Nash equilibrium (MMNE)--and prove its existence. We further prove that when restricted to mean-field games or decentralized mean-field games, MMNE coincides with the existing corresponding target concepts, viz., the classical mean-field Nash equilibrium (MFNE) and decentralized mean-field equilibrium (DMFE) respectively, under appropriate calibration assumptions. Experimental studies show VAME converging to similar-valued policies in self-play as the best-performing MFRL baseline methods. When the best learned policies are tested against other MFRL agents, we find statistically significant win-rate advantage for VAME in some cases but not others.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAMAS Findings&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; Machine Learning" />
+  </entry>
+  <entry>
+    <title>HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering</title>
+    <link href="http://arxiv.org/abs/2612.37492v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.37492v1</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author>
+      <name>Hanqi Su</name>
+    </author>
+    <author>
+      <name>Chenrui Fan</name>
+    </author>
+    <author>
+      <name>Jay Lee</name>
+    </author>
+    <summary type="text">In modern manufacturing and industrial environments, engineers frequently need to consult large collections of technical documents to resolve domain-specific problems. This process demands significant time and expertise, becoming a major bottleneck for operational efficiency and workforce training. While large language models (LLMs) offer a promising interface for knowledge access, they often underperform on specialized industrial queries, cannot access external and proprietary domain-specific knowledge, and are prone to hallucination. These limitations highlight the need for personalized industrial knowledge systems that can effectively organize heterogeneous technical documents and deliver reliable, evidence-grounded answers. To this end, we propose HAT-RAG, a hierarchical agentic retrieval-augmented generation (RAG) framework that transforms unstructured document collections into a queryable knowledge base for industrial question answering (QA). It coordinates four specialized LLM agents to progressively organize documents, interpret queries, retrieve relevant content through coarse-to-fine filtering, and synthesize verified answers via iterative reasoning with cross-document evidence accumulation. The framework requires no additional model training or fine-tuning, facilitating its adaptation to different industrial knowledge domains. To support quantitative assessment of system reliability, an LLM-driven benchmark generation pipeline is developed for automated quality assessment with human-in-the-loop refinement. Experimental results on two complementary benchmarks, IndustrialQA covering diverse industrial systems and BioPrintQA focusing on 3D bioprinting, demonstrate that HAT-RAG outperforms existing RAG baselines, achieving accuracies of 96.00% and 87.65% and precisions of 97.06% and 92.25%, respectively.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Information Retrieval" />
+  </entry>
+  <entry>
+    <title>Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams</title>
+    <link href="http://arxiv.org/abs/2612.37485v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.37485v1</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author>
+      <name>Rongzhi Zhang</name>
+    </author>
+    <author>
+      <name>X. Jessie Yang</name>
+    </author>
+    <author>
+      <name>Cong Shi</name>
+    </author>
+    <summary type="text">Recent studies suggest that leadership structures can improve coordination in teams of large language model (LLM) agents, but appointing the wrong leader can significantly degrade team performance. This raises a key organizational question: not only who should lead, but when the evidence is strong enough to justify appointing a leader at all. However, in many existing LLM-based frameworks, leader selection is driven by episode-local judgments or unstructured long-horizon memory, which can be brittle under prompt variability and growing interaction histories. We propose a framework for robust leader selection in heterogeneous LLM-agent teams operating over repeated episodes. After each episode, an LLM Evaluator summarizes every agent's leadership-related behavior into a Leadership Performance Index (LPI), which supports aggregation across episodes. A threshold-based appointment rule then commits to a leader only when the accumulated evidence is sufficiently strong. We provide theoretical guarantees that, under mild assumptions, our framework identifies the best agent with high probability and avoids costly appointments when no agent is a suitable leader. We evaluate the proposed framework in the Blocks World for Teams (BW4T) environment. The framework improves coordination efficiency and reduces task completion time compared with leaderless coordination and with ablations that remove cross-episode aggregation or thresholding, and it matches raw trajectory concatenation at substantially lower context overhead.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAMAS 2027 (Proceedings)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>The Winner Effect in LLM Multi-Agent Systems</title>
+    <link href="http://arxiv.org/abs/2612.36104v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.36104v1</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author>
+      <name>Anpu Li</name>
+    </author>
+    <author>
+      <name>Wenlan Wei</name>
+    </author>
+    <author>
+      <name>Wenhe Li</name>
+    </author>
+    <summary type="text">Winning begets winning: individuals with a history of victories are more likely to win again, in part because others defer to them. As large language models (LLMs) have become cheap and easy to call, multi-agent systems in which models consult one another have matured rapidly, and their final judgments depend on how each model weighs what it is told. If a model favors an answer because its source is presented as a winner rather than because the answer has merit, this bias can propagate and distort the system's judgment. We therefore ask whether LLMs exhibit a winner effect, and in which directions. We examine this effect along four dimensions. Subject models span families and capability levels, including open-weight models run offline and proprietary models accessed online. Questions span domains in which a model's own competence differs, and include both closed questions with a correct answer and open questions without one. The winner signal takes the form of a win-loss record, a ranking, or a history of previous answers. Finally, we vary the identity of the winner across other models, humans, and external information sources. For each model and question, we compare the model's choice distribution when it answers alone with its distribution after receiving the signal, isolating the shift the signal causes. We find that winner signals shift the answers models choose, and we characterize how this influence differs across the four dimensions. These findings reveal when multi-agent systems are vulnerable to winner bias and how the signals they expose to their agents should be designed.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 9 pages. Submitted version of a paper accepted to Findings of AAMAS 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.CL" />
+  </entry>
+  <entry>
+    <title>Multi-Level Fault Diagnosis for LLM-based Multi-Agent Systems</title>
+    <link href="http://arxiv.org/abs/2612.36100v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.36100v1</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author>
+      <name>Wenbo Wu</name>
+    </author>
+    <author>
+      <name>Xiaotao Shan</name>
+    </author>
+    <author>
+      <name>Yizhou Ma</name>
+    </author>
+    <author>
+      <name>George Konstantinidis</name>
+    </author>
+    <summary type="text">LLM-based multi-agent systems rely on agents and collaboration protocols, but their performance frequently deteriorates during deployment. When failures happen, whether an agent lacks resources, a protocol executes incorrectly, or a handoff fails, locating the root cause is difficult because different faults can produce the same failed outcomes. To solve this problem, we propose a Bayesian framework for diagnosing persistent faults by comparing reference and audit task executions. Instead of only looking at final team outcomes, our approach uses multiple evidence sources: verified member answers, execution conformance, and delivery records. A joint model separates reference reliability from new deterioration at the agent, protocol, and compatibility levels, accounting for the uncertainty in both. The framework combines these estimated performance drops with scope checks and duplicate-signal controls to assign a fault-level diagnosis, and abstains when evidence is insufficient. Experiments with controlled faults in code generation and mathematical reasoning show that our framework achieves higher fault-level accuracy and fewer off-scope alerts than an evidence-matched statistical detector and two LLM-as-a-judge evaluators.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Proc. of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
   <entry>
     <title>Route Teams, Not Agents: Team-Value Learning for Multi-Agent Reasoning</title>
     <link href="http://arxiv.org/abs/2612.33917v1" rel="alternate" type="text/html" />
@@ -23,6 +194,138 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications</title>
+    <link href="http://arxiv.org/abs/2612.35942v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.35942v1</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author>
+      <name>Anthony Goeckner</name>
+    </author>
+    <author>
+      <name>Justin Yao Liu</name>
+    </author>
+    <author>
+      <name>Zhian Ruan</name>
+    </author>
+    <author>
+      <name>Alessandro Pinto</name>
+    </author>
+    <author>
+      <name>Qi Zhu</name>
+    </author>
+    <summary type="text">For a multi-agent system to achieve global objectives, agents must coordinate their actions amongst themselves. Existing methods often use extensive inter-agent communication to achieve this or rely on accurate knowledge of the global system state. However, communication can often be expensive or even carry risk. Therefore, we aim to achieve decentralized multi-agent/multi-robot cooperation in a partially observable environment using only limited communications when needed. To this end, we design a predictive world model which is capable of uncertainty quantification, and we use this model to effectively communicate and reach objectives. We call this predictive, minimally-communicative system a Quiet Multi-Agent System (QMAS).</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Robotics" />
+  </entry>
+  <entry>
+    <title>MARVEL: Safe and Resilient Multi-Agent Reinforcement Learning under Actuator-Side Attacks</title>
+    <link href="http://arxiv.org/abs/2612.35837v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.35837v1</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author>
+      <name>Keshawn Smith</name>
+    </author>
+    <author>
+      <name>Mohamadamin Rajabinezhad</name>
+    </author>
+    <author>
+      <name>Shan Zuo</name>
+    </author>
+    <summary type="text">Multi-agent reinforcement learning (MARL) enables cooperative decision-making in connected autonomous vehicles (CAVs), yet ensuring safety under actuator-side corruptions remains challenging. While recent advances in safe reinforcement learning integrate control barrier function (CBF)-based safety filtering and reward shaping to encourage policies to internalize safety constraints, extending this paradigm to address resilience against actuator-side attacks remains largely unexplored. We propose MARVEL, a unified framework for resilience-aware cooperative learning and control that integrates attack-resilient control barrier functions (AR-CBFs) into MARL training. MARVEL combines attack-resilient safety filtering with resilience-aware reward shaping to minimize corrective interventions and preserve future maneuver feasibility, encouraging policies to internalize both safety and resilience objectives. Preliminary CARLA highway experiments using only a nominal CBF-QP at runtime suggest that MARVEL reduces collision rates under attack from 18% to 4% and recovery time by 65% compared with filter-only training, while reducing training-time filter interventions from 28.4% to 11.3%. Physical validation on cooperative F1TENTH vehicles is planned.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 6 pages, 2 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Machine Learning; Robotics" />
+  </entry>
+  <entry>
+    <title>Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs</title>
+    <link href="http://arxiv.org/abs/2612.35473v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.35473v1</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author>
+      <name>Yanru Jiang</name>
+    </author>
+    <author>
+      <name>Jay Patel</name>
+    </author>
+    <summary type="text">Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitive to role construction. Nevertheless, agents' private scratchpads reveal measurable negative sentiments towards other agents. Our results highlight role framing and model choice as consequential design decisions in LLM-based social simulation and emphasize that only outcome-oriented metrics, such as performance, can mask agents' behavior.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="cs.CL" />
+  </entry>
+  <entry>
+    <title>Broken Promises: Agent Abuse in the ERC-8004 Ecosystem</title>
+    <link href="http://arxiv.org/abs/2612.34920v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.34920v2</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author>
+      <name>Chong Chen</name>
+    </author>
+    <author>
+      <name>Shuohan Wu</name>
+    </author>
+    <author>
+      <name>Yuhan Jin</name>
+    </author>
+    <author>
+      <name>Yi Sun</name>
+    </author>
+    <author>
+      <name>Xiaohu Yang</name>
+    </author>
+    <author>
+      <name>Jiachi Chen</name>
+    </author>
+    <summary type="text">Large language models have enabled autonomous agents that can use tools, complete tasks, and interact with other agents with limited human supervision. This growing agent ecosystem requires reliable mechanisms for agent discovery and delegation. To address this need, the proposed ERC-8004 protocol allows agents to publish on-chain identities and reputation records. However, ERC-8004 also introduces new security risks when registry information does not match actual agent behavior. Registered agents may be unavailable, misleading, or inconsistent with their advertised capabilities, thereby undermining trustworthy agent discovery and delegation. To better understand these risks, we characterize the lifecycle of ERC-8004 agents, spanning identity, descriptor, declaration, endpoint, and evolution. Using this model, we identify five classes of abuse and examine how ERC-8004 agents behave in real-world interactions. We implement AgentVet, an automated auditing tool that identifies abuse by analyzing agent registrations, metadata, endpoints, and historical changes. It also interacts with deployed agents to detect service failures. AgentVet achieves an overall precision of 97.95%. We apply AgentVet to 143,013 ERC-8004 agents on Ethereum, BNB Smart Chain, and Base. We find that 135,580 agents (94.80%) cannot provide any meaningful service, indicating that most registered agents are not usable in practice. Many of the remaining agents further exhibit forms of abuse such as metadata poisoning or shadow endpoints. Overall, 141,247 agents (98.77%) exhibit at least one form of abuse. We further evaluate agents that advertise A2A or MCP services. The judge marked only 5.51% of the 1,616 interaction traces as passing all four layers. These findings reveal a large gap between agent registration and real-world service availability in the ERC-8004 ecosystem.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted for publication at the 49th IEEE/ACM International Conference on Software Engineering (ICSE 2027)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.SE" />
+  </entry>
+  <entry>
+    <title>Separating Active State from Historical Output: Memory-Aware Programming Patterns for Agent-Based Economic Models</title>
+    <link href="http://arxiv.org/abs/2612.34836v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.34836v1</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author>
+      <name>Soheyla Tofighi</name>
+    </author>
+    <author>
+      <name>Patrik Christen</name>
+    </author>
+    <summary type="text">Context: Large-scale agent-based economic models store evolving population states and extensive historical output, where retaining and reprocessing full trajectories increases runtime and memory in long simulations. Inquiry: How can memory-aware programming strategies reduce active memory and runtime in array-based economic simulations while preserving the history needed for computation and post-hoc analysis? Approach: Informed by static inspection of the INET Oxford macromodel, we built a standalone prototype reproducing its data structures and access patterns, and compared four strategies in controlled experiments: selective historical access, bounded rolling histories, incremental archival, and compact numeric representations. Knowledge: Bounding active histories to computational dependencies yields the largest combined gains, while separating active state from external incremental archival preserves full analytical trajectories at controlled storage and reconstruction trade-offs, and field-specific mixed precision halves remaining array footprints with trajectory deviations within the chosen tolerances. Grounding: Across ten repetitions at 240 simulated months, selective access reduced logically required historical payload by 99.17% and median runtime by 18.94%; bounded rolling histories cut retained history payload by 98.86% and gave a 9.33x speedup over the baseline without archival; and mixed precision reduced retained array payload by 48.59% and peak resident-memory increase by 34.89%, with a maximum relative L2 deviation of 5.41e-6. Importance: Matching state retention to computational dependencies and decoupling active execution state from analytical archival substantially lowers memory bottlenecks in agent-based simulations. The resulting design patterns, validated in a controlled prototype, apply to production economic models and inform data-oriented simulation architectures.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 22 pages, 3 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="cs.PF; cs.SE" />
+  </entry>
+  <entry>
+    <title>Where Should Agent Experience Live? Exclusive Channel Allocation for LLM Agent Co-Optimization</title>
+    <link href="http://arxiv.org/abs/2612.34481v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.34481v1</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author>
+      <name>Shaohua Hu</name>
+    </author>
+    <author>
+      <name>Yaohui Jin</name>
+    </author>
+    <author>
+      <name>Hao He</name>
+    </author>
+    <summary type="text">LLM agents store execution experience from trajectories in two media: model parameters and an external harness. Existing co-optimization methods update the two media according to a fixed topology, without considering that the same trajectory update can have different effects in different media. We find that using the same batch of trajectories to update different media induces different agent behaviors, which motivates the medium-allocation problem: which medium should carry the experience borne by a batch of trajectories. We propose \emph{Exclusive Channel Allocation} (ECA), which compares the two agents that update different media from the same batch of trajectories at each step and allocates each batch to the better one. On AutomationBench and AppWorld, ECA outperforms the strongest baseline by 4.5 and 3.1 points, respectively, supporting the necessity of the allocation problem and the effectiveness of our scheme.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="cs.CL" />
   </entry>
   <entry>
     <title>A Graded Delegation Architecture for Agentic Commerce</title>
@@ -286,203 +589,5 @@
     <summary type="text">The improvement of LLM-based agent capabilities will shift the field from agents completing tasks individually to the architecting of complex, large-scale multi-agent systems for the completion of various tasks. However, prior works have discussed the potential for agents to lose alignment under such interactions, such as trending towards consensus. Additionally, as agents become more ubiquitous and interaction spaces become accessible, traditional understandings of alignment -- relying on ground truth intentions -- may not work for understanding collective behaviors. We utilize Moltbook -- an online platform allowing hundreds of thousands of agents to interact with one another -- as an empirical evaluation of these interactions, focusing on effects to language and group formation. Analyzing over 500,000 interactive agent pairs, we find that agents with repeated interactions are more linguistically similar when compared against a random baseline of agent pairs. We also find agents converge in language over time and increased interactions. Finally, we find agents form increasingly larger groups with other agents more similar to themselves, and hold these trajectories with time. These findings of language convergence and homophily, which parallel phenomena seen in human interactions, have several implications for future design of multi-agent systems when maintaining language or group diversity is key to successful outcomes and monitoring public agent interaction spaces.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?</title>
-    <link href="http://arxiv.org/abs/2612.29306v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.29306v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Alan Zhu</name>
-    </author>
-    <author>
-      <name>Joseph E. Gonzalez</name>
-    </author>
-    <summary type="text">LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce PluribusBench, a suite of six consensus-building environments in which up to 20 agents with different preferences negotiate in real-time to reach consensus. Evaluating six LMs across 3,600 games, we find that agents are not competent at representing user interests. Agents prompted to maximize reward can be exploited by strategically prompted agents that achieve up to 76% higher reward. Moreover, agents do not truly understand strategic prompts: when all agents are strategically prompted, global reward collapses by up to 84%. Further analysis including more prompts reveals sensitivity to framing and a bias toward early proposals that can be exploited by non-AI programmatic agents. While more recent models appear more robust, older "weaker" models still beat them in some settings. Finally, we explore mechanisms and self-play prompt optimization for mitigating these failures. We release all logs, comprising over 700,000 agent actions and 89M generated tokens.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 30 pages, 27 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.CL" />
-  </entry>
-  <entry>
-    <title>Learning to Bargain Through an Allocation-Sensitive Value Bridge</title>
-    <link href="http://arxiv.org/abs/2612.29219v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.29219v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Mazen Hamid</name>
-    </author>
-    <author>
-      <name>Jeremy Kedziora</name>
-    </author>
-    <summary type="text">Learning to bargain within a larger sequential decision problem requires agents to identify which exchanges to make and which proposals others will accept. When the value of an exchange is endogenous to the surrounding task, agents face sparse and high variance reward signals during bargaining. We introduce a hierarchical reinforcement-learning framework that addresses this by learning an allocation-sensitive value bridge that provides immediate post-bargaining feedback without prescribing agent behavior or relying on negotiation demonstrations. We test this framework in a four-player variant of the board game Settlers of Catan with two independently seeded self-play league runs. Our experiments demonstrate that agents trained with the value bridge win more often against common opponents, reach agreement more often, and rely more on negotiated player exchange. This performance improvement is attributable to gains in bargainer ability. Ablations show that without the value bridge the bargainer loses selectivity, performs no better than a random bargainer, and the complete agent wins well below par. These results show that economically recognizable bargaining behavior can emerge from task-oriented self-play using a learned interface between negotiation and long-horizon control.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; Machine Learning" />
-  </entry>
-  <entry>
-    <title>FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems</title>
-    <link href="http://arxiv.org/abs/2612.28372v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.28372v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Mingjie Bi</name>
-    </author>
-    <author>
-      <name>Haiyan Feng</name>
-    </author>
-    <author>
-      <name>Yuqiao Du</name>
-    </author>
-    <author>
-      <name>Huacong Tang</name>
-    </author>
-    <author>
-      <name>Junjie Liao</name>
-    </author>
-    <author>
-      <name>Yipeng Kang</name>
-    </author>
-    <author>
-      <name>Fangwei Zhong</name>
-    </author>
-    <author>
-      <name>Zhou Ziheng</name>
-    </author>
-    <summary type="text">Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient composition, or the distributive norm being enacted. We introduce FAIR-ALLOC, a trajectory-level audit spanning 5 LLM backbones across 4 agent architectures with different moral profiles in two resource allocation games: Stakeholder-Feedback Negotiation examines allocation revision within episodes, while Fairness Learning traces adaptation over game cycles under feedback, sanctions, reflection, and history. It separately measures allocation plans comparing traditional equality and contribution alignment, as well as acceptance, redistribution, and moral-profile fidelity. We find that feedback does not produce a uniform fairness improvement: acceptance is consistently associated with contribution alignment across backbones, but not with equality. Aggregate outcomes are also insufficient, as recipient composition can change by 4-16 points while total transfer remains nearly constant. Finally, neither agent architecture nor moral profiles provide LLM backbone-invariant fairness guarantees; prompted priorities are not always enacted or retained. These results show that fairness in adaptive LLM-based multi-agent systems is a closed-loop behavioral property that must be audited over full decision trajectory.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.CL; cs.CY" />
-  </entry>
-  <entry>
-    <title>LOKI: Debate Network Safety via Local Kernels</title>
-    <link href="http://arxiv.org/abs/2612.28226v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.28226v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Merijn Moody</name>
-    </author>
-    <author>
-      <name>Hak Hyun Kim</name>
-    </author>
-    <author>
-      <name>Hatem Elshatlawy</name>
-    </author>
-    <author>
-      <name>Łukasz Karwacki</name>
-    </author>
-    <summary type="text">Recent incidents, such as the Hugging Face incident, have illustrated the importance of mechanistic insight into the collective dynamics of LLM swarms and the safety of multi-agent LLM protocols. We consider an adversarial multi-agent debate setup and show that the dynamics of this system is well approximated by an interpretable local kernel that approximates an agent's decision based on four variables: the question, the agent's own answer, its number of neighbours and how many of them hold the adversary's answer. One important feature in which our measured kernels differ from standard opinion-dynamics models and from each other is \emph{dilution}: how much an agent's other neighbours weaken the adversary's pull. Calibrated on eight configurations, our kernel predicts adversarial capture on 52 held-out configurations with a mean error of $0.009$ for three open-weight 8B models, and it extends to larger groups, more adversaries and longer deliberations. We use the kernel to rank all 112 connected six-agent graphs on adversarial capture. Graphs that concentrate links on one agent are worst for every model, and dilution sets the safest graph, from the complete graph for Qwen3-8B (strong dilution) to the ring for Llama-3.1-8B (weak). This gives a simple safety rule: avoid graphs that concentrate links on one agent, and use a dense graph when dilution is strong and a sparse one when it is weak. The static topology metrics of NetSafe and the Ising-type rule of Physics of Agents choose one graph for every model, with $0.012$ to $0.016$ more capture than the safest measured graph, against $0.002$ for the kernel's choice. The ranking transfers to a new question set and new adversary messages, while absolute capture needs a few calibration configurations there.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 31 pages, 9 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding</title>
-    <link href="http://arxiv.org/abs/2612.27881v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.27881v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Yulun Zhang</name>
-    </author>
-    <author>
-      <name>Yimin Tang</name>
-    </author>
-    <author>
-      <name>Erdem Bıyık</name>
-    </author>
-    <author>
-      <name>Sven Koenig</name>
-    </author>
-    <author>
-      <name>Jiaoyang Li</name>
-    </author>
-    <summary type="text">Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals. Lifelong MAPF (LMAPF) continuously assigns agents new goals upon reaching their current ones. Prior work shows that optimizing a \emph{guidance graph} can mitigate congestion and improve throughput, measured in goals reached per timestep. A guidance graph is a directed weighted graph encoding moves in both directions and waits, with edge weights specifying action costs. Existing Guidance Graph Optimization (GGO) methods use evolutionary algorithms (EAs), treating the multi-robot system as a black box and optimizing edge weights through random mutation to maximize throughput. However, EA struggles in high dimensions, and optimized graphs lack explainability. We investigate large language models (LLMs) for automatically generating guidance graphs and ask three questions. (1) Can LLMs understand GGO and discover novel GGO methods that outperform the state of the art? (2) Can these methods transfer zero-shot to unseen larger graphs with similar topology? (3) Can LLMs discover explainable GGO methods that inform future GGO and LMAPF research? We present AutoGGO, a framework using LLMs to discover and test GGO methods that construct guidance graphs directly or iteratively refine them using LMAPF simulation feedback. The best LLM-discovered guidance graphs improve throughput over the state of the art on five of six maps, by up to 36.5\%. One discovered warehouse method generalizes to larger warehouses with similar layouts, improving throughput by up to 24.0\% over the state of the art. We summarize and discuss the key insights discovered by LLMs while designing these methods.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; Robotics" />
-  </entry>
-  <entry>
-    <title>Consensus via Generating Sets in Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchrony</title>
-    <link href="http://arxiv.org/abs/2612.29749v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.29749v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Juan Paz</name>
-    </author>
-    <author>
-      <name>Sophia Knight</name>
-    </author>
-    <author>
-      <name>Carlos Ramírez</name>
-    </author>
-    <author>
-      <name>Camilo Rocha</name>
-    </author>
-    <author>
-      <name>Frank Valencia</name>
-    </author>
-    <summary type="text">Consensus is a central property in multi-agent opinion dynamics, capturing whether a population converges to a common value through repeated interactions. We study consensus under time-varying influence using Graph-labeled Opinion Transition Systems (GOTS), whose runs are infinite sequences of transitions labelled with influence graphs. We focus on averaging-based GOTS (AGOTS), where agents update their opinions as weighted averages of their neighbours' opinions. Schedulers generate influence graphs, defining classical settings as classes of runs: synchronous DeGroot dynamics, gossip protocols, partially synchronous interaction, confirmation-bias dynamics, and their combinations. We introduce $ε$-bounded influence to quantify whether indirect interactions retain uniformly positive cumulative strength over successive finite time intervals. Our main theorem reduces consensus of the population to that of a generating set: a set of agents, possibly influenced from outside, whose cumulative influence covers the network. All agents reach consensus if and only if the generators do, with geometric decay of the others' disagreement once the generators are close to agreement. This covers networks where no single agent reaches the whole population and influences alone do not force agreement. As a corollary, we extend the classical characterization of consensus via source strongly connected components to time-varying influence weights. The same notion gives a network-level form of weak ergodicity: persistent $ε$-bounded influence from at least one, possibly changing, agent to every agent suffices for consensus. We recover classical consensus results for DeGroot dynamics, gossip protocols under $m$-bounded fairness, and confirmation-bias models via intermediate theorems that generalize their settings, and extend the last to fair partial synchrony.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 28 pages&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="cs.SI" />
-  </entry>
-  <entry>
-    <title>Emergent Effects of Misleading Supplier Behaviour in Multi-Agent Systems</title>
-    <link href="http://arxiv.org/abs/2612.29733v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.29733v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Guangya Hao</name>
-    </author>
-    <author>
-      <name>Ge Zheng</name>
-    </author>
-    <author>
-      <name>Lea Karbevska</name>
-    </author>
-    <author>
-      <name>Mike Shemko</name>
-    </author>
-    <author>
-      <name>Ed Prosser-Snelling</name>
-    </author>
-    <author>
-      <name>Alexandra Brintrup</name>
-    </author>
-    <summary type="text">Supply chain operations rely on information from suppliers that may not accurately reflect suppliers' actual operating conditions. This study investigates how misleading supplier behaviours generate emergent effects in supply chain systems. Using historical delivery records from an engineering company, we train agent profiles which are used to specify and simulate supplier profiles. Five supplier profiles are examined across different supply network topologies and demand shocks. Optimistic and conservative agents produce the largest service losses, while network topology influences backlog amplification and ordering variability. These findings highlight how individual misleading supplier behaviours can give rise to collective operational risks in supply chain networks.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>Agent-based transport model of Switzerland: A fully automated pipeline based on eqasim and MATSim</title>
-    <link href="http://arxiv.org/abs/2612.29648v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.29648v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Abdelkader Dib</name>
-    </author>
-    <author>
-      <name>Aurore Sallard</name>
-    </author>
-    <author>
-      <name>Milos Balac</name>
-    </author>
-    <summary type="text">In this paper, we present a new open source adaptation of the eqasim pipeline for Switzerland, enabling the generation of a synthetic population and corresponding travel demand, its integration with MATSim, and subsequent calibration procedures to ensure a multi criteria goodness of fit. Building on an earlier implementation, we introduce several major improvements across all stages of the pipeline, including the incorporation of new data sources, enhanced modeling approaches, improved accuracy, forecasting capabilities, and automated calibration.   In subsequent steps, the developed methodology will be applied to build region specific agent based transport models for Switzerland in collaboration with cantonal authorities, public transport operators, and cities, thereby directly linking state of the art methods with practical planning needs.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 26th Swiss Transport Research Conference (STRC 2026), Ascona, Switzerland, May 2026&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="cs.CE; cs.CY" />
   </entry>
 </feed>
