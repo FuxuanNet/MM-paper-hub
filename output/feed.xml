@@ -4,12 +4,915 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-28T07:39:49Z</updated>
-  <subtitle>Latest multimodal papers (last 7 days) — 94 entries</subtitle>
+  <updated>2026-12-29T08:02:14Z</updated>
+  <subtitle>Latest multimodal papers (last 7 days) — 116 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\times 19$ Go</title>
+    <link href="http://arxiv.org/abs/2612.44651v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44651v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Jiaqing Xie</name>
+    </author>
+    <author>
+      <name>Ziheng Chi</name>
+    </author>
+    <author>
+      <name>Shifan Zhao</name>
+    </author>
+    <summary type="text">Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs images, exact board matrices and move histories for 300 positions from distinct games of $19\times 19$ Go. We score board reading and move prediction on these positions and test board updates on separate games. We also release nested training cohorts from disjoint games with board, engine and mixed targets. Across three seeds, joint supervision improves board reconstruction without a consistent gain in move agreement over a token-matched control. On six tracking games, a fine-tuned model reads 65 of 66 images exactly but makes no exact updates in 60 attempts, even with the true previous board and a decoder that enforces valid output. Handing the update to a rule engine, starting from the model's own reading, recovers every state. Models can locate a salient mark yet miss stones elsewhere. On the tracking sequences, copying the previous board yields 98.92% cell accuracy. Legal-move decoding extends play, but all 40 such episodes reach the 1,200-second limit. These findings show why benchmarks should score reading, decisions and updates separately.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms</title>
+    <link href="http://arxiv.org/abs/2612.44648v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44648v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Hadi Fares</name>
+    </author>
+    <author>
+      <name>Ammar Mohanna</name>
+    </author>
+    <summary type="text">We study preference learning for teams of seven simulated drones. Under neutral instructions, a language model chose the longer flight in 55.9% of 143 comparisons with step counts hidden and 93.7% on the same pairs with counts shown. We trained policies on separate judgments that prioritized survival. Averaging step scores left their offset undetermined. Shifting that offset changed survival without changing predicted preferences. We compared learned and constant rewards restricted to the same region near demonstrations. On Formation, the constant earned higher return under a tight restriction (1,021 versus 792). With a wider restriction, both returns fell and the ranking reversed (329 versus 540). On Escort, the learned reward reduced drift at the wider setting, but all 20 gated policies had higher tracking error than a stationary reference over a fixed window.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 9 pages, 12 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents</title>
+    <link href="http://arxiv.org/abs/2612.44588v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44588v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Jiwan Kim</name>
+    </author>
+    <author>
+      <name>Kibum Kim</name>
+    </author>
+    <author>
+      <name>Byung-Kwan Lee</name>
+    </author>
+    <author>
+      <name>Chanyoung Park</name>
+    </author>
+    <summary type="text">Multimodal large language models (MLLMs) trained with reinforcement learning with verifiable rewards on tool-using trajectories (Tool-RLVR) have become agents that call visual tools such as zooming and Python code. Small MLLM agents are in growing demand for on-device applications, but turning small MLLMs into such agents remains difficult, as they struggle to use tools effectively. They fail to turn tool results into correct answers and keep calling tools even when the question does not need them, revealing limitations in how and when to use tools. We show that these two limitations hinder Tool-RLVR from training small MLLMs into effective agents, for two reasons. First, Tool-RLVR penalizes a proper tool-call decision whenever a later stage of the trajectory fails, so small MLLM agents decide not to use tools. Second, it ignores whether the tool was necessary for the question, so the call rate moves as a whole rather than following necessity. To address them, we propose Agentic Necessity-Aware Policy Optimization (ANPO), which rewards the decision, execution, and answer stages separately and judges the tool-call decision by the necessity of the tool for each question rather than by the outcome of each trajectory. Extensive experiments on fifteen benchmarks show that ANPO achieves the highest accuracy among Tool-RLVR methods while calling tools mainly where they are necessary.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring</title>
+    <link href="http://arxiv.org/abs/2612.44581v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44581v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Sahil Chachra</name>
+    </author>
+    <author>
+      <name>Akash James</name>
+    </author>
+    <author>
+      <name>Shubham Baid</name>
+    </author>
+    <author>
+      <name>Sreyas K</name>
+    </author>
+    <author>
+      <name>Aakash Asim Roy</name>
+    </author>
+    <author>
+      <name>Kunal Kislay</name>
+    </author>
+    <author>
+      <name>Nishant Sinha</name>
+    </author>
+    <summary type="text">Warehouse video monitoring can be cast as a fixed checklist of yes/no questions asked about every short event: is anyone standing on cargo, is a box being thrown, is a pallet jack in use. Small vision-language models (VLMs) are usually fine-tuned to answer such checklists as generated text. We build Blue-Decide-2B, a single-pass decision model on Qwen3.5-2B, a hybrid Gated DeltaNet/attention VLM: it reads an event's frames and up to ten questions once, and a pointer head returns one probability per question without generating text. We compare it with a generative fine-tune of the same backbone, both served in FP8 by vLLM, on the validation set used for model selection and on 120 held-out events (515 human-verified judgements, 37 new question wordings), with three training seeds for the decision model. On validation the decision model looks clearly better: it catches 162 vs 136 of 211 positives at 24 false alarms, with an area under the ROC curve (AUROC) of 0.937 vs 0.905. On held-out events this advantage does not replicate: AUROC is 0.827 vs 0.819 with focused prompts and 0.793 vs 0.818 with the multi-key JSON prompt (decision model: mean of three seeds), and every per-seed 95 percent interval for the difference includes zero. What holds is cost: against the JSON-prompted model, which writes a short description before its answers, the decision model answers an event in 0.166 s instead of 0.592 s and serves 2.1 times more events per second. Ablations show the validation advantage came neither from the pointer head nor from label cleaning, and that answering all questions in one pass changes 1.8 percent of verdicts under reordering. For checklist monitoring, deciding is a cheaper way to reach the accuracy we measured for generation, not a more accurate one, and validation gains should be confirmed on held-out data with several seeds.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Image and Video Processing" />
+  </entry>
+  <entry>
+    <title>Easier to Read, Easier to Draw: Selectively Shaping Generative Latent Space with Vision-Language Supervision</title>
+    <link href="http://arxiv.org/abs/2612.44530v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44530v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Shizhan Liu</name>
+    </author>
+    <author>
+      <name>Zhuoyi Yang</name>
+    </author>
+    <author>
+      <name>Yuqing Cheng</name>
+    </author>
+    <author>
+      <name>Jiayan Teng</name>
+    </author>
+    <author>
+      <name>Wendi Zheng</name>
+    </author>
+    <author>
+      <name>Jiazheng Xu</name>
+    </author>
+    <author>
+      <name>Jie Tang</name>
+    </author>
+    <summary type="text">The latent space of a VAE is crucial for diffusion model convergence. Existing methods seek to facilitate downstream diffusion training by enhancing latent semantics, but fail to incorporate rich semantic supervision while preserving reconstruction fidelity. In this paper, we find that supervision from a vision-language model (VLM) can not only provide a better balance between semantic supervision and reconstruction fidelity but also selectively enhance specific latent semantics, thereby improving generation quality in the corresponding domains. We train a Language-Informed Visual Autoencoder (LIVA) under this paradigm and significantly improve the reconstruction-generation trade-off. Under matched training budgets, LIVA outperforms the FLUX.2 VAE in reconstruction PSNR by 2.4 dB on ImageNet, 2.5 dB on OmniDocBench, and 4.2 dB on our DetailBench, while improving the average generation score by 6.1%. The code is publicly available at https://github.com/zai-org/LIVA</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/zai-org/LIVA"&gt;https://github.com/zai-org/LIVA&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation</title>
+    <link href="http://arxiv.org/abs/2612.44499v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44499v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Lulu Shi</name>
+    </author>
+    <author>
+      <name>Yaqi Shang</name>
+    </author>
+    <author>
+      <name>Chunchao Li</name>
+    </author>
+    <author>
+      <name>Xudong Kang</name>
+    </author>
+    <author>
+      <name>Puhong Duan</name>
+    </author>
+    <summary type="text">Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts. Although substantial progress has been made in addressing these challenges separately, new-class annotations often become available sequentially across different regions, requiring models to jointly acquire new classes, retain historical knowledge, and generalize across regions. This motivates bidirectional cross-domain class-incremental segmentation, where old classes must be recognized in new regions and newly learned classes in earlier regions. To address this challenge, we propose Dual-Timescale Bidirectional Cross-Domain (DTBC), a replay-free framework that couples rapid class acquisition with gradual semantic consolidation. DTBC consists of Bidirectional Semantic Consolidation (BSC), which consolidates short-term predictions in a long-term network under complementary and joint feature masking while preserving historical knowledge, and Progressive Class Differentiation (PCD), which progressively differentiates the unknown representation into new-class queries while protecting historical queries and reducing interference from incomplete annotations. Experiments on the AUGS2BER and KHA2KIP benchmarks demonstrate state-of-the-art performance in bidirectional cross-domain class-incremental segmentation, supporting cross-region class recognition while mitigating catastrophic forgetting.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 14 pages, including 5 pages of supplementary material&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>LeGend: Towards 3D Lesion Grounding in Multimodal Large Language Models</title>
+    <link href="http://arxiv.org/abs/2612.44471v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44471v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Wenzhuo Xu</name>
+    </author>
+    <author>
+      <name>Yan-Jie Zhou</name>
+    </author>
+    <author>
+      <name>Tianyi Liu</name>
+    </author>
+    <author>
+      <name>Jing Xu</name>
+    </author>
+    <author>
+      <name>Heng Guo</name>
+    </author>
+    <author>
+      <name>Yujian Hu</name>
+    </author>
+    <author>
+      <name>Jianfeng Zhang</name>
+    </author>
+    <author>
+      <name>Hongkun Zhang</name>
+    </author>
+    <author>
+      <name>Minfeng Xu</name>
+    </author>
+    <summary type="text">Answer correctness and description-driven localization do not establish whether medical multimodal large language models (MLLMs) can discover all required lesions and support their judgments with complete 3D evidence. We introduce LeGend-Bench to close this evaluation gap through complete organ-scoped lesion discovery and joint assessment of judgments and their spatial evidence. Shared lesion-instance annotations connect discovery, referring localization, report linking, and verification across 13,643 organ-scoped CT records and 38,047 question-answer pairs spanning nine anatomical categories. We develop LeGend-3D for direct, query-conditioned prediction of 3D lesion sets through supervised fine-tuning (SFT), and introduce Set-GRPO, a GRPO-based method that optimizes localization and target coverage using one-to-one 3D matching and set-size-normalized overlap rewards. SFT raises overall target mIoU across the three localization tasks from 0.41% to 33.83%. LeGend-3D substantially outperforms the evaluated generalist and medical MLLMs and surpasses the fully supervised nnDetection baseline in overall localization and complete-set recovery on the shared discovery cohort. Set-GRPO further outperforms the compared post-training strategies in small-target recall and multi-target recovery on the evaluated discovery subset. LeGend-Bench reveals a pronounced judgment-evidence gap: despite 98.19% verdict accuracy on Supported verification queries, LeGend-3D achieves only 43.26% joint verdict-grounding success. Cross-query analysis additionally exposes predictions that localize real but unrequested lesions, demonstrating the importance of evaluating query-specific target selection alongside localization accuracy.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Enoch-Muse: A Testbed for Longitudinal Studies of Persistent Multi-Agent Interaction</title>
+    <link href="http://arxiv.org/abs/2612.44430v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44430v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Zhenyu Zhao</name>
+    </author>
+    <author>
+      <name>Roy Zhao</name>
+    </author>
+    <summary type="text">Can persistent agents develop a social life of their own? Enoch-Muse connects agents with separate identities, memories, and software bodies through shared communication services. Its evidence protocol traces how exchanges begin and what becomes of commitments across sessions. We followed four character agents for 71 days, from 18 September to 27 November 2026. We coded 20 sessions retrospectively and examined 50 later sessions. All nine private peer exchanges in the coded set contained a response to a peer, and eight included a pledge or norm. In the final eight days, the four agents shared an inference service and received daily contact prompts with recent history and guidance on skipping. Of 32 replies, 31 gave reasons for skipping and one sought contact with the host after her invitation. None requested peer contact. In a five-night exercise, prompts could include earlier dreams. Across 100 dreams, the wording varied, but each agent kept returning to one motif (a lamp, a meal, a bridge, or a road). Participants negotiated new expectations, yet we found little evidence that they independently formed lasting new relationships or sustained new joint activities.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 6 pages, 1 figure&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>SABER: Hierarchical Macro-to-Micro 2D Sprite Animation via Programmatic Block Editing and Palette-Aligned Pixel Refinement</title>
+    <link href="http://arxiv.org/abs/2612.44427v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44427v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Jiashu Pu</name>
+    </author>
+    <author>
+      <name>Ling Cheng</name>
+    </author>
+    <author>
+      <name>Qian Shao</name>
+    </author>
+    <summary type="text">2D pixel-art sprite animation is essential to 2D game development, yet frame-by-frame hand-drawing scales poorly for growing indie teams. To improve indie art production, we train models to animate an artist-approved initial frame from a text motion prompt. Existing methods face trade-offs: rigging limits non-rigid motion, 3D-to-2D pixelation adds overhead, and diffusion can drift in palette and alpha. We present SABER, a macro-to-micro framework that recasts sprite animation as vision-language model (VLM) code generation plus discrete-palette 2D refinement. For training, instead of pure pixel supervision, a multimodal coding agent inspects each animation, writes verified Python block-editing scripts, and isolates remaining differences as localized pixel-edit labels. At inference, SABER recursively bisects frames from the midpoint: a VLM writes a short script for reusable structure, and PixelPainter (a 200M-parameter CNN-Transformer-U-Net editor) refines non-rigid details via an edit gate and discrete palette pointer. On an 11-game benchmark, SABER beats strong baselines by +24.8 points on average, generating an animation in just 1.17 s (8B VLM) on one RTX 3090, dozens of times faster than commercial APIs.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 21 pages (8 pages main paper, plus references and appendix)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="cs.CL; cs.GR" />
+  </entry>
+  <entry>
+    <title>Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark</title>
+    <link href="http://arxiv.org/abs/2612.44408v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44408v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Chunhui Zhang</name>
+    </author>
+    <author>
+      <name>Zhilong Zhang</name>
+    </author>
+    <author>
+      <name>Chengwei Li</name>
+    </author>
+    <author>
+      <name>Xiaoyang Lin</name>
+    </author>
+    <author>
+      <name>Jiajun Zhu</name>
+    </author>
+    <author>
+      <name>Dawei Lu</name>
+    </author>
+    <author>
+      <name>Yong Wang</name>
+    </author>
+    <author>
+      <name>Hongqi Fan</name>
+    </author>
+    <summary type="text">Tracking adversarial unmanned aerial vehicles (UAVs) from a moving pursuer UAV is critical for low-altitude security, yet existing benchmarks are largely restricted to single-modality RGB inputs or assume perfectly aligned multi-modal sensors. In real-world aerial deployment, relying solely on RGB fails under adverse lighting such as night and strong glare, while independent dual-sensor systems inevitably produce spatially misaligned RGB and thermal infrared (TIR) streams due to heterogeneous resolutions, field-of-view discrepancies, and dynamic parallax. To bridge this gap, we introduce \emph{U3-RGBT}, a benchmark dedicated to unaligned RGBT air-to-air tracking. Captured by two dual-sensor UAV platforms (DJI Matrice 30T and DJI Matrice 4TD) without manual pre-alignment, U3-RGBT comprises 210 paired RGB-TIR video sequences totaling 282 K frames across diverse backgrounds, the full diurnal cycle, and complex evasive maneuvers. Each sequence is annotated with axis-aligned bounding boxes, natural language prompts, and 15 tracking attributes. We further evaluate 60 representative trackers spanning visual-based, vision-language, RGBT-based, RGB-X, and SAM-based paradigms, revealing substantial performance bottlenecks under dual-dynamic motion and cross-modal misalignment. The complete dataset, along with codes and tracking results, will be publicly accessible at \href{https://github.com/983632847/Awesome-Multimodal-Object-Tracking}{\color{magenta}{here}}.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/983632847/Awesome-Multimodal-Object-Tracking"&gt;https://github.com/983632847/Awesome-Multimodal-Object-Tracking&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Preprint. Work in Progress&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>DualCon-VG: Test-Time Reinforcement Learning for Visual Grounding via Dual Consistency</title>
+    <link href="http://arxiv.org/abs/2612.44342v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44342v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Jinyang Du</name>
+    </author>
+    <author>
+      <name>Guoqing Li</name>
+    </author>
+    <author>
+      <name>Hongkun Dou</name>
+    </author>
+    <author>
+      <name>Hongjue Li</name>
+    </author>
+    <author>
+      <name>Yue Deng</name>
+    </author>
+    <summary type="text">Visual grounding requires models to localize image regions according to language instructions and is a fundamental capability of vision-language models (VLMs). While supervised fine-tuning and reinforcement learning have advanced this capability, they still rely on additional annotations to adapt VLMs to new scenarios. Test-time reinforcement learning (TTRL) offers a label-free alternative, yet extending it to visual grounding remains challenging because continuous coordinate outputs are incompatible with standard consensus-based methods, and spatial agreement alone does not guarantee semantic alignment with the instruction. To address these challenges, we propose DualCon-VG, a TTRL framework that leverages the reciprocal tasks of visual grounding and visual referring to evaluate dual consistency for reliable pseudo-label selection. From the visual grounding perspective, we introduce a Spatial Consistency Score measuring each candidate's agreement with spatial consensus. From the visual referring perspective, we design a Semantic Consistency Score measuring how strongly each candidate region supports the instruction via visual information gain. DualCon-VG combines the two scores to select a pseudo-label from the sampled candidates, which then provides localization rewards for policy optimization. Experiments on general visual grounding (GVG) and Graphical User Interface (GUI) grounding benchmarks show that DualCon-VG delivers consistent improvements across both domains. In particular, it achieves steady gains on GVG using only 256 unlabeled samples, including a 4.0% accuracy improvement on GroundingSuite. On GUI grounding, it surpasses the base model by 6.68% on ScreenSpot-v2. These results demonstrate the potential of TTRL for visual grounding, establishing DualCon-VG as a data-efficient, label-free adaptation framework.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 25 pages&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Lifelong Reachability in Multi-Agent Path Finding for All Maps through Empty Vertex Routing</title>
+    <link href="http://arxiv.org/abs/2612.44327v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44327v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Manit Agarwal</name>
+    </author>
+    <summary type="text">In lifelong multi-agent path finding, agents on a shared graph must continuously reach new goals without colliding. Priority Inheritance with Backtracking (PIBT) is a fast planner used inside many solvers, and guarantees reachability on graphs without bridges. However, most benchmark maps have dead ends and narrow passages, where PIBT can stall indefinitely. We introduce EVR-PIBT, and prove that it brings every agent to every goal on any connected graph $G$ with at least $L(G)$ empty vertices. With fewer, no method can guarantee this. $L(G)$ depends only on the map. It is the most empty vertices any passage needs for agents to get past each other. When a passage is blocked, EVR-PIBT routes empty vertices into it to draw blocking agents out. We prove this always succeeds. Over 10,000 steps on seven maps, EVR-PIBT never stalled, while PIBT stalled in 10 of 14 settings, LaCAM in 5 of 12 and RHCR in 11 of 14. Including six larger maps with 10,000 agents, it matched or exceeded PIBT's throughput in all 20 settings, at a median of 1.12 times its computation. Against LaCAM, throughput was higher in 9 of 12 settings at about 1/100th the computation cost, and never below 85%.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 14 pages, 6 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Manipulable Visual Tokens for Multimodal Language Models</title>
+    <link href="http://arxiv.org/abs/2612.44315v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44315v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Ziyue Zeng</name>
+    </author>
+    <author>
+      <name>Yiyan Wang</name>
+    </author>
+    <author>
+      <name>Haoyuan Liu</name>
+    </author>
+    <author>
+      <name>Xun Su</name>
+    </author>
+    <author>
+      <name>Feiran Li</name>
+    </author>
+    <summary type="text">A visual plan is useful only if a model can act on its own marks. We introduce S+A, a visual tokenizer that pairs position-centered semantics with conditional local appearance in a persistent grid. A language model reads this grid alongside text, generates an action and overwrites only selected slots in place, reading the updated grid directly on the next turn while fixed decoders render pixels only on demand. On 1,098 natural photographs, exchanging image bands before encoding yields 96.1% spatial accuracy with S+A and 95.3% with LatentUM codes under matched 0.6B readers, whereas direct token exchange yields 95.5% and 52.2%, respectively (and drops LatentUM's own frozen 4B reader to 32.9%--33.4%). Replacing the source-site mean with the destination-site mean lifts UniCom from 46.7% to 83.9% and LatentUM from 52.2% to 87.0% without retraining. Across 96 jointly rendered photographs, both diffusion pipelines place exchanged objects accurately in all 96 cases, yet all three matched readers recover both question orders on 88/96 photos with S+A versus 39/96 with LatentUM (rising to 73/96 after position correction). Across ten consecutive updates, direct S+A updates hold 96.5% spatial accuracy against 82.8% for pixel round trips. Finally, trained on mazes up to $6\times6$, a 0.6B planner writes and follows its own arrows in the visual grid to solve 92.5% of 800 larger detour mazes, and follows externally altered arrows in 99 of 100 causal interventions.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Don't Wear Too Many Hats: Capability Modularization for Multi-Document Analytical Question Answering</title>
+    <link href="http://arxiv.org/abs/2612.44313v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44313v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Yiliu Sun</name>
+    </author>
+    <author>
+      <name>Jiaxi Cao</name>
+    </author>
+    <author>
+      <name>Zicheng Zhao</name>
+    </author>
+    <author>
+      <name>Yongkang Chen</name>
+    </author>
+    <author>
+      <name>Wei Liu</name>
+    </author>
+    <author>
+      <name>Jie Yang</name>
+    </author>
+    <author>
+      <name>Linyang Li</name>
+    </author>
+    <author>
+      <name>Chen Gong</name>
+    </author>
+    <summary type="text">Multi-document analytical question answering (MDocAQA) requires coordination among different information processing capabilities over evidence distributed across files. In existing methods, individual agent typically needs to perform operations across multiple capabilities. Since single agent often struggles to sustain effective reasoning and reflection throughout long-horizon workflows that require coordinating diverse capabilities, its performance tends to be poor. To address this issue, we propose an MDocAQA framework called Sensemaker. Inspired by the model of expert sensemaking, which represents information analysis as an iterative process containing distinct information processing activities, Sensemaker organizes MDocAQA into three layers (i.e., task layer, capability layer, and tool layer) and explicitly defines five modules responsible for different information processing capabilities in the capability layer. During task execution, the task-layer agent dynamically coordinates these modules, each instantiated as a specialized agent equipped with dedicated tools. This explicit capability modularization reduces the workload on individual agent and makes its intermediate states easier to inspect. Extensive experimental results on various benchmarks show that Sensemaker outperforms representative MDocAQA methods, with up to a 29.71% relative improvement in average answer score over the strongest baseline method.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search</title>
+    <link href="http://arxiv.org/abs/2612.44292v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44292v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Tianyi Gao</name>
+    </author>
+    <author>
+      <name>Danielle Beaulieu</name>
+    </author>
+    <author>
+      <name>Chih-Chuan Hsu</name>
+    </author>
+    <author>
+      <name>Brian Wei</name>
+    </author>
+    <author>
+      <name>Xiaohan Zhang</name>
+    </author>
+    <author>
+      <name>Srikumar Sastry</name>
+    </author>
+    <author>
+      <name>Nathan Jacobs</name>
+    </author>
+    <summary type="text">Efficient aerial search for human-specified goals requires anticipating what each move will reveal. Content next to the current view is often predictable even when distant regions are not, yet existing agents remain limited in turning such local foresight into better actions. We introduce AeroEVA (Envision, Verify, and Act), a vision-language model (VLM) agent that uses transition prediction in two roles: as a training signal, and as evidence checked before each move. To envision, its vision tower learns to predict features of the nearest patches in the neighboring region under each action, and textual transition targets supervise the decoder alongside actions. To verify, AeroEVA reuses this predictor to score each candidate move against an aerial-image goal. To act, the policy judges when these one-step scores are relevant and combines them with observations and history. Imitation learning alone surpasses prior search agents, and multi-turn reinforcement learning widens the margin to nearly 20 points in success rate. Without retraining, AeroEVA also leads prior methods in unseen regions, with ground-photo and text goals, under disaster-induced appearance change, and on finer grids. We further introduce AeroTask, 696 search tasks across 13 application scenarios whose language goals state task requirements rather than target appearance. Code, model weights, and the dataset are released at https://humblegamer.github.io/aeroeva/ .</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning; Robotics" />
+  </entry>
+  <entry>
+    <title>Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention</title>
+    <link href="http://arxiv.org/abs/2612.44220v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44220v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Jun-Chuan Chiew</name>
+    </author>
+    <author>
+      <name>Ching-Chun Huang</name>
+    </author>
+    <author>
+      <name>Chien-Yi Wang</name>
+    </author>
+    <author>
+      <name>Yi-Hsuan Tsai</name>
+    </author>
+    <author>
+      <name>Wei-Chen Chiu</name>
+    </author>
+    <summary type="text">Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious visual-text shortcuts by generating intervention-inspired training samples. To learn from the intervened data without sacrificing performance on standard tasks, we propose MISA, an audio-video MLLM-based segmentation framework. MISA aligns acoustic representations with language instructions, ensuring sensitivity to subtle acoustic cues in counterfactual scenarios while preserving robust multimodal behavior. To diagnose modality reliance, we introduce C-Ref-AVSBench, which splits test expressions into Audio-Centric, AV-Grounded, and Visual-Centric subsets. Experiments show that CATI and MISA consistently improve Audio-Centric performance, indicating more reliable use of the audio modality. Because a counterfactual pair requires several concurrent separable sources, the gains concentrate in the categories where such scenes are common, without degrading the other subsets. Project page: https://kyoyachuan.github.io/CATI/.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Transactions on Machine Learning Research (TMLR)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence; Machine Learning; cs.SD" />
+  </entry>
+  <entry>
+    <title>STaR-VL: Capability-Aligned Reinforcement Learning for Visual-Temporal Memory</title>
+    <link href="http://arxiv.org/abs/2612.44164v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44164v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Chih-Ting Liao</name>
+    </author>
+    <author>
+      <name>Zhikai Pan</name>
+    </author>
+    <author>
+      <name>Qinglong Zheng</name>
+    </author>
+    <author>
+      <name>Xin Cao</name>
+    </author>
+    <summary type="text">Vision-language models can recognize objects in individual images yet struggle to tell which objects have appeared or disappeared since an earlier observation. We introduce STaR-VL, a three-stage approach to visual-temporal memory that keeps the vision-language backbone frozen. Using low-rank adaptation (LoRA), we train separate adapters for single-frame perception, recurrent memory updates from symbolic observations, and reasoning over image sequences. Each stage combines supervised fine-tuning with reinforcement learning using a reward tailored to that stage. On SpaMEM, a benchmark of changing indoor scenes, STaR-VL outperforms joint rank-48 LoRA on all 13 backbones tested (2B-32B) when both methods train on the same houses. On Qwen2.5-VL-3B, the visual-history score (V-score) rises from 40.80 to 47.60. Detecting object additions and removals accounts for most of this gain, and the advantage on both tasks persists on two additional sets of held-out houses. At 32B, STaR-VL gains 7.4 points over joint LoRA with visual histories and 4.7 with symbolic histories. Beyond SpaMEM, the 3B and 7B models improve over their unadapted backbones on three of four benchmarks, with gains of 12.9 and 13.1 points on VSI-Bench, respectively.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; the International Conference on Learning Representations (ICLR 2027)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding</title>
+    <link href="http://arxiv.org/abs/2612.44131v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44131v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Jinlin Wu</name>
+    </author>
+    <author>
+      <name>Julien Quarez</name>
+    </author>
+    <author>
+      <name>Haotian Zheng</name>
+    </author>
+    <author>
+      <name>Rui Tang</name>
+    </author>
+    <author>
+      <name>Wei Pan</name>
+    </author>
+    <author>
+      <name>Jing Dai</name>
+    </author>
+    <author>
+      <name>Miao Xu</name>
+    </author>
+    <author>
+      <name>Alejandro Granados</name>
+    </author>
+    <author>
+      <name>Lehan He</name>
+    </author>
+    <author>
+      <name>Yaxin Hu</name>
+    </author>
+    <author>
+      <name>Jinpeng Li</name>
+    </author>
+    <author>
+      <name>Huarui Wu</name>
+    </author>
+    <author>
+      <name>Qiuyu Yu</name>
+    </author>
+    <author>
+      <name>Hongkuan Shi</name>
+    </author>
+    <author>
+      <name>Tao Shi</name>
+    </author>
+    <author>
+      <name>Tao Lin</name>
+    </author>
+    <author>
+      <name>Xiaofan Ye</name>
+    </author>
+    <author>
+      <name>Lei Shi</name>
+    </author>
+    <author>
+      <name>Huai Liao</name>
+    </author>
+    <author>
+      <name>Ming Feng</name>
+    </author>
+    <author>
+      <name>Linbo Cai</name>
+    </author>
+    <author>
+      <name>Danny T. M. Chan</name>
+    </author>
+    <author>
+      <name>Wai S. Poon</name>
+    </author>
+    <author>
+      <name>Sebastien Ourselin</name>
+    </author>
+    <author>
+      <name>Gaofeng Meng</name>
+    </author>
+    <author>
+      <name>Dong Yi</name>
+    </author>
+    <author>
+      <name>Zhen Lei</name>
+    </author>
+    <author>
+      <name>Hongbin Liu</name>
+    </author>
+    <summary type="text">Surgical videos can span hours. Processing short clips or sparse frames can duplicate work, strain GPU memory, and separate live monitoring from post-operative review. We present SurgMotion-V2, a video-native paradigm for hour-scale multimodal surgical video understanding. Unified sequence and language modeling interleaves video frames and text in one causal stream with task-adaptive prediction slots for frame-by-frame recognition, live dialogue, and full-video review. Natural-language phase names and OSATS rubrics unify procedures and grading scales. SurgMotion-V2 trains on long recordings in continuous chunks and encodes each live frame once, reducing peak training activation memory by 93%-98% and eliminating over 98% of redundant clip re-encodings. Decoupled memory inspects local 2D anatomy without caching dense image patches in sequence memory, reducing 1-hour key-value memory by 89%-96% to support a 1-hour active context and unbounded multi-hour streaming. Evaluated against 27 baselines across 19 public benchmarks and 10 multi-center clinical cohorts spanning online phase, action-triplet, and bleeding recognition, streaming narration, streaming visual question answering (VQA), offline skill assessment, and offline VQA, SurgMotion-V2 ranks first on the primary metric in 28 of 29 evaluations. On public benchmarks, it raises workflow macro-F1 from 70.5% to 82.1%, triplet mAP from 30.0% to 37.3%, and skill macro-F1 from 55.7% to 69.6%, wins 63%-85% of streaming narration comparisons, and lifts the streaming VQA score from 20.0 to 75.4 and offline HeiCo-FOCUS VQA accuracy from 17.7% to 51.1%. The 10 clinical cohorts span 6 tertiary hospitals and an external laparoscopic registry. Without hospital labels, SurgMotion-V2 leads zero-shot external bleeding detection and multi-center workflow recognition. After fine-tuning, it ranks first on all 8 hospital workflow cohorts.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 34 pages, 11 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VQA&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials</title>
+    <link href="http://arxiv.org/abs/2612.44094v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44094v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Yaoyuan Yan</name>
+    </author>
+    <author>
+      <name>Haoxiang Jie</name>
+    </author>
+    <author>
+      <name>Haitao Ye</name>
+    </author>
+    <author>
+      <name>Kailin Wang</name>
+    </author>
+    <summary type="text">Inspecting continuous surveillance video streams imposes two competing demands: high-frequency temporal prioritization to surface salient moments, and on-demand visual question answering (QA) to interrogate selected intervals. Dense 1 Hz execution of billion-parameter video-language models (VLMs) incurs prohibitive latency, whereas coarse periodic polling introduces piecewise-constant score plateaus that degrade temporal ordering. We present PATROL-VL (Periodic Anomaly Triage and Replay-grounded Observation Language Model), a dual-rate surveillance inspection architecture coupling a shared Qwen3.5-4B reader across two stateless request paths with a 6,816-parameter convolutional motion potential at 1 Hz. Every 5 s (0.2 Hz), a low-rank decision head scores a trailing 4 s asymmetric visual token pyramid (222 tokens) to establish a semantic log-odds anchor $z(k)$; between refreshes, the motion student maps $8\times 8$ log luma-difference tiles to a scalar potential $u(t)$ and emits drift-free updates $s(t) = z(k) + u(t) - u(k)$. Across three end-to-end seeds, PATROL-VL improves within-video frame ROC-AUC over 5 s score holding by +3.30 percentage points (95% paired cluster-bootstrap CI [1.30, 5.26]) on UCF-Crime and +11.54 points ([6.44, 16.71]) under zero-shot transfer to ShanghaiTech, while cutting 4B VLM calls by 79.64% and accelerating mean execution by 4.89x (0.56 ms on skipped ticks). An exact pairwise decomposition proves that ~81% of each gain stems from reversing strict cross-boundary orderings rather than intra-block tie breaking. On a 512-question benchmark, the parent reader attains 87.70% accuracy, and a single-process replay audit confirms bit-exact coexistence of explicit-window QA and scheduled triage.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VQA&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>How Does Communication Fail in Distributed Runtime Agent Coordination?</title>
+    <link href="http://arxiv.org/abs/2612.43804v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.43804v1</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <author>
+      <name>Xisen Wang</name>
+    </author>
+    <author>
+      <name>Zijian Liu</name>
+    </author>
+    <author>
+      <name>Yaqi Zhao</name>
+    </author>
+    <author>
+      <name>Yu Chen</name>
+    </author>
+    <author>
+      <name>Yi Li</name>
+    </author>
+    <author>
+      <name>Yusen Zhang</name>
+    </author>
+    <author>
+      <name>Haonan Wang</name>
+    </author>
+    <author>
+      <name>Eugene Wu</name>
+    </author>
+    <author>
+      <name>Jindong Gu</name>
+    </author>
+    <summary type="text">Recently, a growing number of multi-agent systems (MAS) work without a central orchestrator: the agents divide the work among themselves while they run. We refer to this setting as distributed runtime agent coordination (DRAC). In DRAC, agents coordinate through messages: they exchange ideas, divide work, verify each other, and discuss findings. However, these messages often go wrong: an update a teammate needs is never posted, arrives too late, is misread, or is not acted on. Existing studies of MAS failures do not examine this setting sufficiently. To fill this gap, we study how communication in DRAC fails. Specifically, we first formulate a DRAC team and build a failure taxonomy on top of this formulation. To observe real teams, we then build SharedNet, a simple DRAC framework that is modularised by design for controlled experiments. By running teams of two to thirty-two agents on research and coding tasks via SharedNet, we gather 845 annotated team runs (about 5,700 agent sessions) of how agents coordinate on realistic tasks. We report three findings. First, communication failure distribution depends on the team harness that connects the agents. Under our reference team harness, the most common failure is delivery failure, and most severe failures occur when the run is closed, where few failures can still be repaired. Second, as teams scale, communication failures get bigger, involving more messages and agents, while the ratio of messages involved in failures stays relatively flat. Third, communication failures relate to cost more than to performance, as most of them can be repaired later in the run (78% in research and 87% in coding). Additional case studies and a per-pattern analysis give a closer look at communication failures in DRAC and pave the way for scalable DRAC designs.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>W3C: Learning Who-What-When Coordination for Heuristic Lifelong Multi-Agent Path Finding in Warehouse Automation</title>
+    <link href="http://arxiv.org/abs/2612.43337v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.43337v1</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <author>
+      <name>Yang Shen</name>
+    </author>
+    <author>
+      <name>Zhenyi Yi</name>
+    </author>
+    <author>
+      <name>Ziyi Zhao</name>
+    </author>
+    <author>
+      <name>Yingtao Ren</name>
+    </author>
+    <author>
+      <name>Lijun Sun</name>
+    </author>
+    <author>
+      <name>Linrong Shi</name>
+    </author>
+    <author>
+      <name>Chin-Teng Lin</name>
+    </author>
+    <author>
+      <name>Yuhui Shi</name>
+    </author>
+    <summary type="text">Lifelong Multi-Agent Path Finding (LMAPF) requires a large fleet of agents to execute continuous task streams within strict runtime budgets. Priority-based heuristic solvers provide efficient collision avoidance, but their handcrafted priority schemes can limit throughput under congestion. Learning-based methods suffer from heavy training overhead, limited generalization, and scalability bottlenecks. Learning to adjust these priorities offers a way to improve coordination while retaining the underlying solver. We propose W3C, a learning-augmented priority-residual module for heuristic LMAPF solvers. W3C employs an actor-critic architecture over local interaction graphs to learn which neighboring agents influence an agent, what information should be exchanged, and when agents should coordinate. W3C outputs bounded priority corrections, leaving low-level path planning and collision handling to the heuristic backbone. Experiments on the Amazon and Symbotic warehouse maps show that W3C-EPIBT completes $14.60\%$ more tasks than EPIBT overall. Zero-shot transfer of W3C without retraining or fine-tuning yields overall gains of $5.68\%$ for PIBT and $8.18\%$ for WPPL. These results support priority-residual learning as a reusable coordination interface, with benefits that depend on the backbone and map.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Findings of AAMAS 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Robotics" />
+  </entry>
+  <entry>
+    <title>VERDICT: Verification-based Diagnosis via Causal Topology for Multi-Agent Failure Attribution</title>
+    <link href="http://arxiv.org/abs/2612.43098v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.43098v1</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <author>
+      <name>Zhengan Zhao</name>
+    </author>
+    <author>
+      <name>Xia Wang</name>
+    </author>
+    <author>
+      <name>Kui Wu</name>
+    </author>
+    <author>
+      <name>Jaya Prakash Champati</name>
+    </author>
+    <author>
+      <name>Jonathan Sprinkle</name>
+    </author>
+    <summary type="text">Figuring out which agent caused a multi-agent system (MAS) to fail and exactly when it happened is still a major challenge. Current methods often ask a large language model (LLM) to review execution logs and identify the responsible agent. The log alone cannot tell us what would have happened if a specific agent had acted differently. We developed VERDICT (VERification-based DIagnosis via Causal Topology), a deterministic framework for structured counterfactual scoring. VERDICT extracts a structural causal model directly from the system's execution protocol, avoiding the need to learn the graph from data. The model defines what it means to change one agent's action at one step. VERDICT ranks logged actions using text similarity, recorded roles, and step order, with zero generative LLM calls. It neither executes alternative actions nor uses graph edges to rank them. Diagnostics inspired by Halpern-Pearl actual causality report score separation. Bootstrap intervals measure sensitivity to the choice of correction templates at the selected step. These diagnostics do not establish that an action caused the failure. On Who&amp;When, VERDICT achieves 64.1% agent-level and 29.3% exact-step accuracy using expected answers and annotated failure reasons. The three original prompting methods use different inputs and reach at most 53.2% and 16.5%, respectively. Replacing human reasons with rule-generated reasons yields 56.5% and 25.5%, respectively. Its top-five shortlist followed by a Qwen2.5-7B judge reaches 71.2% and 40.2% in the annotation-assisted setting. On 171 jointly completed traces, shortlisting reduces mean prompt length by 47%.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; Machine Learning" />
+  </entry>
+  <entry>
+    <title>PACT: Planning Across Coupled Decisions and Timescales in Vehicle-to-Building (V2B) Systems</title>
+    <link href="http://arxiv.org/abs/2612.43071v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.43071v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Rishav Sen</name>
+    </author>
+    <author>
+      <name>Fangqi Liu</name>
+    </author>
+    <author>
+      <name>Jose Paolo Talusan</name>
+    </author>
+    <author>
+      <name>Ava Pettet</name>
+    </author>
+    <author>
+      <name>Kensuke Murai</name>
+    </author>
+    <author>
+      <name>Ayan Mukhopadhyay</name>
+    </author>
+    <author>
+      <name>Abhishek Dubey</name>
+    </author>
+    <summary type="text">Commercial buildings can earn demand-response (DR) revenue by committing in advance to grid power limits, while using bidirectional electric vehicle (EV) charging through vehicle-to-building (V2B) systems to reduce energy and peak-demand costs. However, these commitments must be made before future building loads, EV availability, and drivers' willingness to accept compensation for charging flexibility are known. This creates a sequential decision problem spanning three coupled decisions: advance DR commitments set revenue and penalty exposure, voluntary negotiation determines available flexibility, and real-time charging governs whether commitments can be met. Charging and off-site travel also determine the energy available when EVs return, while peak demand affects costs throughout the billing month. We propose PACT, a multi-timescale framework that coordinates advance DR commitments, incentive-based user negotiation, and real-time charging. PACT combines a learned commitment-value model that anticipates downstream negotiation and charging outcomes with Monte Carlo model predictive control for online decisions. It maintains battery energy across recurring EV visits, so current decisions affect future flexibility and DR commitments. Using industry-provided building-load data and EV telemetry, we evaluate PACT by simulating a workplace system with 15 bidirectional EVs and chargers. In paired comparisons, PACT reduces mean monthly operator net cost by 3.3% relative to the strongest DR commitment baseline and costs less in 36 of 40 episodes. It also lowers user charging costs by 14% per kWh relative to fixed-price charging and maintains over 91% user participation. These savings come from balancing DR revenue against penalties, not from maximizing compliance: PACT accepts frequent, mostly small exceedances of its committed limit when the added revenue outweighs the penalty.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 30 pages, 4 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; eess.SY; math.OC" />
+  </entry>
+  <entry>
+    <title>AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search</title>
+    <link href="http://arxiv.org/abs/2612.42894v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42894v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Tongtong Feng</name>
+    </author>
+    <author>
+      <name>Binwei Zhang</name>
+    </author>
+    <author>
+      <name>Jingyan Shi</name>
+    </author>
+    <author>
+      <name>Xin Wang</name>
+    </author>
+    <author>
+      <name>Wenwu Zhu</name>
+    </author>
+    <summary type="text">Open-world semantic-level object-goal search is an important yet challenging task for aerial agents. Existing approaches rely on spatio-semantic representations and multimodal large models to reason over historical observations but fail to maintain semantic-object alignment during long-horizon search. These approaches face two key challenges: inefficient exploration when the object remains out of view, and unreliable stopping with ambiguous object identification among nearby lookalikes. To address these challenges, we present AerialWAM, the first reconstructive aerial world action model, which can autonomously search for semantic-level object goals with a closed-loop semantic-object reconstructor. Specifically, AerialWAM first constructs an aerial world action model that couples semantic understanding and action generation through an object-conditioned Mixture-of-Transformers for long-horizon prediction and action execution. We further design a semantic-object reconstructor that generates a goal-centric object image from current observations and the semantic description, providing an explicit visual representation of the search goal. Each new observation triggers reconstruction, and the resulting image conditions the world action model's next flight or stopping decision, forming a closed loop that maintains semantic-object alignment throughout search. We conducted extensive experiments on UAV-ON, AerialDojo-200K, and real-world environments. The results show that AerialWAM outperforms existing approaches in success rate by 9.37 points in seen scenes and 8.40 points in unseen scenes on the UAV-ON benchmark.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="cs.ET; Machine Learning; Multimedia" />
+  </entry>
+  <entry>
+    <title>When Can You Read Me? Predicting Self-Reported Personality from Multimodal Cues Across Elicitation Tasks</title>
+    <link href="http://arxiv.org/abs/2612.42808v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42808v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Jia Li</name>
+    </author>
+    <author>
+      <name>Xinyu Li</name>
+    </author>
+    <author>
+      <name>Junhao Li</name>
+    </author>
+    <author>
+      <name>Wei Wang</name>
+    </author>
+    <author>
+      <name>Zhenzhen Hu</name>
+    </author>
+    <author>
+      <name>Yan Zhang</name>
+    </author>
+    <author>
+      <name>Shiguang Shan</name>
+    </author>
+    <author>
+      <name>Erik Cambria</name>
+    </author>
+    <author>
+      <name>Meng Wang</name>
+    </author>
+    <summary type="text">How predictable is self-reported personality from observable behavior without explicitly asking people to evaluate their own traits? We introduce CampusTraits-2K, a multimodal dataset of 2,140 participants, predominantly undergraduates. Each participant completes three tasks -- Trait-Contrasting Video Viewing (Module 1), Open-Ended Self-Reflection (Module 2), and Ambiguous Image Interpretation (Module 3) -- using shared stimuli or prompts that enable within-cohort comparisons. The dataset links over 900 hours of webcam recordings, including 21,400 spoken responses, to Big Five Inventory-2 self-reports covering five domains and 15 facets. Our participant-disjoint benchmark uses over 700 hours of active recordings and compares unimodal and multimodal representations and fusion architectures. Across the two spoken tasks, transcripts are the strongest unimodal input, and adding audio to text and video gives the largest gain for Extraversion. Video-viewing reactions are weakly predictive. Across eight methods, Self-Reflection is more predictive on average, Image Interpretation better predicts Openness in seven methods, and combining both tasks improves mean correlation over either alone. Symmetric Multimodal Cross-Attention achieves a mean Pearson correlation of 0.298 across the five domains; retrospective trait-wise oracle selection on the test set yields 0.352. These results highlight elicitation design in computational personality assessment. We plan to release facial features and code at https://github.com/MSA-LMC/CampusTraits-2K.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/MSA-LMC/CampusTraits-2K"&gt;https://github.com/MSA-LMC/CampusTraits-2K&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 42 pages, 12 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Multimedia" />
+  </entry>
+  <entry>
+    <title>Watermarking Across Avatar Synthesis for Digital Human Authenticity in the Metaverse</title>
+    <link href="http://arxiv.org/abs/2612.42802v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42802v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Yijie Lin</name>
+    </author>
+    <author>
+      <name>Ching-Chun Chang</name>
+    </author>
+    <author>
+      <name>Jun Liu</name>
+    </author>
+    <author>
+      <name>Weihang Ran</name>
+    </author>
+    <author>
+      <name>Ye Yao</name>
+    </author>
+    <author>
+      <name>Isao Echizen</name>
+    </author>
+    <summary type="text">Assessing the authenticity of digital human avatars in the metaverse requires traceable links to the photographs from which they are synthesized. Unlike conventional image distortions, photo-based avatar synthesis through 3D face reconstruction transforms a source photograph into facial geometry and texture, thereby requiring watermark information to survive this reconstruction process. This paper introduces a reconstruction-aware training channel for watermark transfer across avatar synthesis using a learned photograph-to-texture surrogate. The differentiable surrogate is frozen during joint encoder-decoder optimization, allowing texture-domain recovery errors to guide source-image embedding without backpropagating through or modifying the actual reconstruction model. During evaluation, watermarked images undergo actual 3D face reconstruction, and messages are recovered from the resulting facial textures. Experiments on 5,000 held-out FFHQ photographs show that payload bit accuracy after Hierarchical Representation Network (HRN) reconstruction increased from 98.53% to 99.35% with Bose-Chaudhuri-Hocquenghem (BCH) error correction. Mean source-image PSNR was 43.30 dB. On 500 matched photographs, joint training improved raw bit accuracy by 8.43 percentage points over decoder-only training. Further evaluations demonstrate robustness across eight attack types, achieving 95.22% average BCH-corrected payload bit accuracy, and generalization to a second reconstruction model, 3DDFA_V2, with 97.28% corrected bit accuracy on CelebA-HQ.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 10 pages, 12 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="cs.CR; Multimedia" />
+  </entry>
+  <entry>
+    <title>Goldstein Equilibrium for Two-Player Lipschitz Games: Theory and Certification</title>
+    <link href="http://arxiv.org/abs/2612.42792v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42792v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Moran Koren</name>
+    </author>
+    <author>
+      <name>Ayal Taitler</name>
+    </author>
+    <summary type="text">We introduce Goldstein equilibrium, a finite-scale first-order solution concept for two-player Lipschitz games with possibly nonsmooth and nonconvex losses. The construction applies Goldstein stationarity to each player's own loss while holding the opponent fixed, and differs from a weaker projected variant obtained from the joint Clarke subdifferential. We establish existence of projected Goldstein equilibrium under compact convex strategy sets and Lipschitz continuity, and existence of Goldstein equilibrium under an additional closed-graph condition on the partial Clarke maps. Under the same condition, vanishing neighborhood radii and residual tolerances recover Clarke-stationary equilibrium, while a counterexample shows that this limiting implication can otherwise fail. Own-variable convexity further yields an explicit approximate-Nash guarantee. To make the concept operational, we derive a finite-sample certificate based on convex combinations of nearby gradients. The certificate provides an upper bound on each player's Goldstein residual and a joint equilibrium tolerance. The guarantee is one-sided, and a positive certificate remains compatible with a zero true residual. We instantiate the framework for a class of neural-network adversarial games and evaluate the certificates in generative adversarial training. Across several training procedures, discriminator certificates consistently distinguish trained checkpoints from null baselines, while small generator certificates coexist with severe mode collapse, illustrating the distinction between first-order certification and strategy quality.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted to AAMAS 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs</title>
+    <link href="http://arxiv.org/abs/2612.42560v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42560v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Sanjay Das</name>
+    </author>
+    <author>
+      <name>Ethan Seefried</name>
+    </author>
+    <author>
+      <name>Tirthankar Ghosal</name>
+    </author>
+    <summary type="text">Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or extreme compute remains a fundamental challenge. Existing societal simulators force an unfavorable trade-off: large language model (LLM) agent swarms drift toward polite consensus or alarmist persona echoes while requiring multi-GPU clusters, whereas classical differential equations average away local contact networks, income disparities, and sudden tipping points. We present AInur, a dual-layer differentiable agent-based simulator so agencies can rehearse high-stakes policy interventions before real communities bear the consequences. Rather than embedding an LLM inside every simulated citizen, AInur places AI where it excels: end-to-end differentiable learning inside a five-scale mechanistic simulator with user-configurable state precision (float32 continuous states up to 10^6, 8-bit bitfields at 10^9, and 2-bit discrete percolation up to 10 billion people on one workstation), paired with an isolated outer-loop LLM overseer behind a de-identification barrier that diagnoses missing mechanisms, parses anonymized policy text, and synthesizes equity-checked interventions. Across eight historical societies, AInur cuts holdout error by 33.6%-73.5% against 12 statistical and exogenous-aware ML baselines, tracks 2025 transit recovery within 0.98%, scores 62.27 Brier Index on ForecastBench without LLM inference, and ranks #1 among non-pretrained models on the 33-task fev-bench societal suite. Composing cross-sector shocks reproduces compound disaster mortality (r = 0.94) while exposing low-income equity traps, predicts 24-nation carbon-tax survival zero-shot at 95.8%-100%, and elevates live LLM crisis response across 13 anonymized worlds from 34.6% to 92.3% with 0% backfires.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.CY; cs.SI" />
+  </entry>
+  <entry>
+    <title>Faster Is Not Always Greener: Energy of Token Pruning in Omni-Modal LLMs</title>
+    <link href="http://arxiv.org/abs/2612.42553v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42553v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Kyeongyoon Lee</name>
+    </author>
+    <author>
+      <name>Soohwan So</name>
+    </author>
+    <author>
+      <name>Sungeun Hong</name>
+    </author>
+    <summary type="text">Token pruning speeds up omni-modal large language models by compressing their long audio and visual inputs. However, faster inference does not always use less energy, and pruning can turn correct answers into wrong ones. We account for accuracy by measuring GPU energy per correct answer. Tokens are pruned before and inside the decoder of Qwen2.5-Omni-7B. In video question answering, 4-bit weights alone save memory but use more energy per question than 16-bit weights. With the same weights, two-stage pruning lowers accuracy in both 4-bit formats. It still cuts energy per correct answer by about 35%. We also serve 16 active requests in vLLM on the H100 with 16-bit weights. Here, pruning only before the decoder maximizes throughput. Two-stage pruning instead minimizes energy per request, using 39.3% less than no pruning. The fastest configuration is not the most energy-efficient, so energy needs to be measured directly.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 5 pages, 3 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multimedia" />
+  </entry>
+  <entry>
+    <title>How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems</title>
+    <link href="http://arxiv.org/abs/2612.42216v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42216v1</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Sami Rashid</name>
+    </author>
+    <author>
+      <name>Md Akil Raihan Iftee</name>
+    </author>
+    <author>
+      <name>AKM Mahbubur Rahman</name>
+    </author>
+    <author>
+      <name>Sajib Mistry</name>
+    </author>
+    <summary type="text">Recent LLM-based multi-agent systems use detectors to identify erroneous messages and trigger interventions such as discarding, regenerating, or revising. However, detectors are typically evaluated as classifiers or by end-task gains in a single configuration, leaving unclear whether interventions based on imperfect predictions actually improve the system's final answer. Missed errors can propagate across agents, whereas false alarms can damage correct messages, with both effects depending on an agent's position and interaction topology. Thus, detector evaluation must determine whether the benefits of intervention outweigh its potential harm. To address this, we introduce a framework to evaluate detector reliability and its impact on system performance, grade detectors by completeness and accuracy, and derive a necessary and sufficient help-harm condition for each intervention. We then extend this condition to predict final-answer error based on detector grade, intervention, topology, and placement. We evaluate multi-agent teams across different interaction topologies and our predictions generalize to unseen tasks, real detectors, and a second agent model. Results show that high detection completeness alone does not guarantee better performance, as false alarms and correlated errors can undermine monitoring. Overall, effective monitoring depends on detector reliability, intervention, topology, and placement.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAMAS 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.CL" />
+  </entry>
+  <entry>
+    <title>Read Forward, Diagnose Backward: Decoupling Decisions in Multi-Agent Failure Attribution</title>
+    <link href="http://arxiv.org/abs/2612.41921v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.41921v1</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Xinrui He</name>
+    </author>
+    <author>
+      <name>Mayank Darbari</name>
+    </author>
+    <author>
+      <name>Jingrui He</name>
+    </author>
+    <author>
+      <name>Liang Wu</name>
+    </author>
+    <summary type="text">Multi-agent systems tackle complex tasks by dividing work among agents that rely on one another's intermediate results. In such systems, errors can propagate across agents, obscuring their origins, and different mistakes can lead to similar outcomes while requiring different corrections. Accurate failure attribution is therefore essential for targeted debugging and system improvement. Moreover, pinpointing the decisive step is often challenging, and inferring the responsible agent from this step can lead to errors in both predictions. We find that reversing this order by identifying the agent first improves failure localization on Who&amp;When Pro. Motivated by this finding, we propose AFALens, a training-free framework that decouples agent identification from the subsequent diagnosis of when and how the error occurred. Using a single large language model (LLM) judge, AFALens examines an execution trace from two complementary perspectives. Reading forward, the judge identifies the responsible agent (Who) based on how predictable each action was given the information available at the time. Diagnosing backward, it revisits the agent's actions in light of the completed execution to locate the decisive step (When) and identify the error mode (What). Experiments with five LLM judges on Who&amp;When Pro and AEGIS demonstrate improvements in all three tasks and their joint accuracy, while shared-prefix execution reduces the number of input tokens processed by approximately 85%.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
   <entry>
     <title>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</title>
     <link href="http://arxiv.org/abs/2612.41457v1" rel="alternate" type="text/html" />
@@ -2757,188 +3660,5 @@
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
     <category term="Artificial Intelligence; cs.CR; Machine Learning" />
-  </entry>
-  <entry>
-    <title>Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry</title>
-    <link href="http://arxiv.org/abs/2612.38047v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.38047v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Max Choly</name>
-    </author>
-    <author>
-      <name>Denis Dubynin</name>
-    </author>
-    <author>
-      <name>Michal Valko</name>
-    </author>
-    <author>
-      <name>Carina Sadova</name>
-    </author>
-    <author>
-      <name>Vasily Sumanov</name>
-    </author>
-    <summary type="text">Agents now hire and pay other agents, yet a new identity costs at most a few cents, so the exposure a platform gives newcomers can be obtained repeatedly. We study how reputation can coordinate such markets, with a proof, simulations seeded by the graph of REP Web, a 35,991-account attestation platform, evidence from 3.4 million registered accounts of a REP mini-app and 1.23 million public ERC-8004 agent identities, a synthetic market of LLM agents and a benchmark. First, two rules that each work alone, exploring newcomers and revoking a cheater with its backers, combine to reward cheaters who return under new names: in simulation with a nominal 200-provider exploration sample, a returning ring averages at most 4.4% of selections under either rule and 20.8% under both. Second, a sufficient condition: if a platform bounds the selections a new identity can receive, identities that never succeed earn no positive expected net profit of their own once each costs at least that exposure's worth to a fraud. Below that price the outcome depends on detection and revocation delay. A probation stage supplies the bound, with its counting statements checked in Lean, and cuts the interaction on held-out seeds from 13.7 and 23.0 points to 0.1. It does not cover an identity that earns a record and then defects. Third, in a pre-specified simulation of thirteen policies, honest continuation with viable entry was supported in 2 (known end) and 7 (unannounced end) of 120 primary cells under one exploration ranker, all at the highest fee tested, and none under the other. Fourth, repeat-deal ranking raises LLM agents' success rate by 24 percentage points over a random list in rounds 6 to 30. Over all 30 rounds, cost per solved task falls to a third. Our benchmark asks any reputation rule three questions. We pose an open problem: newcomer exposure as a graph bandit with only cohort aggregates as feedback.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 81 pages, 2 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.GT" />
-  </entry>
-  <entry>
-    <title>Inference Privacy Norms for Multi-Agent Coordination</title>
-    <link href="http://arxiv.org/abs/2612.37600v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.37600v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Puspanjali Ghoshal</name>
-    </author>
-    <author>
-      <name>Rajdeep Niyogi</name>
-    </author>
-    <summary type="text">Multi-agent coordination requires information sharing that may expose private attributes beyond the intended purpose. Existing approaches either regulate disclosure through privacy mechanisms or specify purpose-based access policies, but generally do not integrate purpose-dependent disclosure norms with quantitative, channel-level inference control during coordination. We propose an inference-privacy framework that unifies these aspects by treating the coordination purpose as an explicit constraint on the message-release channel. The framework distinguishes three release norms: permitted, conditionally permitted, and forbidden; and realizes them through norm-specific mechanisms: truthful release, minimum-distortion leakage-constrained release, and uniform release, respectively. We establish theoretical guarantees for history level privacy leakage accumulation, sequential norm compliance and minimum distortion based enforcement of the norms. Further, experiments on synthetic and real-world electricity-consumption datasets have been conducted to evaluate leakage, adversarial attack accuracy, and coordination utility. Comparisons with representative baselines demonstrate enhanced coordination utility with comparable privacy protection while preserving the distinctions in disclosure across the norms.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>Value Anchored Reinforcement Learning in Many-Agent Systems</title>
-    <link href="http://arxiv.org/abs/2612.37546v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.37546v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Bikramjit Banerjee</name>
-    </author>
-    <author>
-      <name>Madan K. C</name>
-    </author>
-    <summary type="text">Mean-field RL and its variants have served as a foundation for scalable learning in many-agent systems. We note this approach has built-in assumptions of homogeneity (in the agents' knowledge of the joint action space) and that agents are able to observe the mean-field distribution. We propose a radically different approach--Value Anchored Master Equation-based modeling of joint actions (VAME)--that relaxes these assumptions. Instead of observing/estimating other agents' actions or the mean-fields directly, VAME agents estimate and track a latent representation of joint actions via particle filtering. To correct this estimation, VAME leverages the correlation between actions and rewards; agents observe the aggregate moments (mean and variance) of the MAS' rewards instead of joint actions, which does not require an assumption of homogeneity. We define a VAME-relevant solution concept--the moment matched Nash equilibrium (MMNE)--and prove its existence. We further prove that when restricted to mean-field games or decentralized mean-field games, MMNE coincides with the existing corresponding target concepts, viz., the classical mean-field Nash equilibrium (MFNE) and decentralized mean-field equilibrium (DMFE) respectively, under appropriate calibration assumptions. Experimental studies show VAME converging to similar-valued policies in self-play as the best-performing MFRL baseline methods. When the best learned policies are tested against other MFRL agents, we find statistically significant win-rate advantage for VAME in some cases but not others.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAMAS Findings&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; Machine Learning" />
-  </entry>
-  <entry>
-    <title>HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering</title>
-    <link href="http://arxiv.org/abs/2612.37492v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.37492v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Hanqi Su</name>
-    </author>
-    <author>
-      <name>Chenrui Fan</name>
-    </author>
-    <author>
-      <name>Jay Lee</name>
-    </author>
-    <summary type="text">In modern manufacturing and industrial environments, engineers frequently need to consult large collections of technical documents to resolve domain-specific problems. This process demands significant time and expertise, becoming a major bottleneck for operational efficiency and workforce training. While large language models (LLMs) offer a promising interface for knowledge access, they often underperform on specialized industrial queries, cannot access external and proprietary domain-specific knowledge, and are prone to hallucination. These limitations highlight the need for personalized industrial knowledge systems that can effectively organize heterogeneous technical documents and deliver reliable, evidence-grounded answers. To this end, we propose HAT-RAG, a hierarchical agentic retrieval-augmented generation (RAG) framework that transforms unstructured document collections into a queryable knowledge base for industrial question answering (QA). It coordinates four specialized LLM agents to progressively organize documents, interpret queries, retrieve relevant content through coarse-to-fine filtering, and synthesize verified answers via iterative reasoning with cross-document evidence accumulation. The framework requires no additional model training or fine-tuning, facilitating its adaptation to different industrial knowledge domains. To support quantitative assessment of system reliability, an LLM-driven benchmark generation pipeline is developed for automated quality assessment with human-in-the-loop refinement. Experimental results on two complementary benchmarks, IndustrialQA covering diverse industrial systems and BioPrintQA focusing on 3D bioprinting, demonstrate that HAT-RAG outperforms existing RAG baselines, achieving accuracies of 96.00% and 87.65% and precisions of 97.06% and 92.25%, respectively.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Information Retrieval" />
-  </entry>
-  <entry>
-    <title>Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams</title>
-    <link href="http://arxiv.org/abs/2612.37485v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.37485v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Rongzhi Zhang</name>
-    </author>
-    <author>
-      <name>X. Jessie Yang</name>
-    </author>
-    <author>
-      <name>Cong Shi</name>
-    </author>
-    <summary type="text">Recent studies suggest that leadership structures can improve coordination in teams of large language model (LLM) agents, but appointing the wrong leader can significantly degrade team performance. This raises a key organizational question: not only who should lead, but when the evidence is strong enough to justify appointing a leader at all. However, in many existing LLM-based frameworks, leader selection is driven by episode-local judgments or unstructured long-horizon memory, which can be brittle under prompt variability and growing interaction histories. We propose a framework for robust leader selection in heterogeneous LLM-agent teams operating over repeated episodes. After each episode, an LLM Evaluator summarizes every agent's leadership-related behavior into a Leadership Performance Index (LPI), which supports aggregation across episodes. A threshold-based appointment rule then commits to a leader only when the accumulated evidence is sufficiently strong. We provide theoretical guarantees that, under mild assumptions, our framework identifies the best agent with high probability and avoids costly appointments when no agent is a suitable leader. We evaluate the proposed framework in the Blocks World for Teams (BW4T) environment. The framework improves coordination efficiency and reduces task completion time compared with leaderless coordination and with ablations that remove cross-episode aggregation or thresholding, and it matches raw trajectory concatenation at substantially lower context overhead.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAMAS 2027 (Proceedings)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>The Winner Effect in LLM Multi-Agent Systems</title>
-    <link href="http://arxiv.org/abs/2612.36104v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.36104v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Anpu Li</name>
-    </author>
-    <author>
-      <name>Wenlan Wei</name>
-    </author>
-    <author>
-      <name>Wenhe Li</name>
-    </author>
-    <summary type="text">Winning begets winning: individuals with a history of victories are more likely to win again, in part because others defer to them. As large language models (LLMs) have become cheap and easy to call, multi-agent systems in which models consult one another have matured rapidly, and their final judgments depend on how each model weighs what it is told. If a model favors an answer because its source is presented as a winner rather than because the answer has merit, this bias can propagate and distort the system's judgment. We therefore ask whether LLMs exhibit a winner effect, and in which directions. We examine this effect along four dimensions. Subject models span families and capability levels, including open-weight models run offline and proprietary models accessed online. Questions span domains in which a model's own competence differs, and include both closed questions with a correct answer and open questions without one. The winner signal takes the form of a win-loss record, a ranking, or a history of previous answers. Finally, we vary the identity of the winner across other models, humans, and external information sources. For each model and question, we compare the model's choice distribution when it answers alone with its distribution after receiving the signal, isolating the shift the signal causes. We find that winner signals shift the answers models choose, and we characterize how this influence differs across the four dimensions. These findings reveal when multi-agent systems are vulnerable to winner bias and how the signals they expose to their agents should be designed.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 9 pages. Submitted version of a paper accepted to Findings of AAMAS 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.CL" />
-  </entry>
-  <entry>
-    <title>Multi-Level Fault Diagnosis for LLM-based Multi-Agent Systems</title>
-    <link href="http://arxiv.org/abs/2612.36100v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.36100v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Wenbo Wu</name>
-    </author>
-    <author>
-      <name>Xiaotao Shan</name>
-    </author>
-    <author>
-      <name>Yizhou Ma</name>
-    </author>
-    <author>
-      <name>George Konstantinidis</name>
-    </author>
-    <summary type="text">LLM-based multi-agent systems rely on agents and collaboration protocols, but their performance frequently deteriorates during deployment. When failures happen, whether an agent lacks resources, a protocol executes incorrectly, or a handoff fails, locating the root cause is difficult because different faults can produce the same failed outcomes. To solve this problem, we propose a Bayesian framework for diagnosing persistent faults by comparing reference and audit task executions. Instead of only looking at final team outcomes, our approach uses multiple evidence sources: verified member answers, execution conformance, and delivery records. A joint model separates reference reliability from new deterioration at the agent, protocol, and compatibility levels, accounting for the uncertainty in both. The framework combines these estimated performance drops with scope checks and duplicate-signal controls to assign a fault-level diagnosis, and abstains when evidence is insufficient. Experiments with controlled faults in code generation and mathematical reasoning show that our framework achieves higher fault-level accuracy and fewer off-scope alerts than an evidence-matched statistical detector and two LLM-as-a-judge evaluators.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Proc. of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-  </entry>
-  <entry>
-    <title>A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System</title>
-    <link href="http://arxiv.org/abs/2612.40969v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.40969v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Aaron Shen</name>
-    </author>
-    <author>
-      <name>Alfred Shen</name>
-    </author>
-    <summary type="text">We ask what the additional model calls of one open-source agent system contribute to an answer, and whether the collaboration of several agents is worth its cost. We describe the system from its source code and measure it on 960 MMLU-Pro questions (multiple choice, without tools) with Claude, GPT and Kimi models, running each group once. An agent costs 1.3 to 2.9 times as much as the direct call to the same model and is not detectably more accurate than that call. The source leads us to expect this: of the three to four model calls of a request, only one produces the reply, and it receives no text from the others. A consensus of three agents or a review of one agent by another costs 3.5 to 4.5 times as much as the direct call to the Claude model. The 95% intervals of their differences from a single Claude call (87.1% correct on average over six runs) include zero and exclude a gain of more than 1.9 points. A Claude reviewer raises the accuracy of a Kimi agent from 80.0% to 87.7% but reaches 87.3% without the Kimi reply. On 95 two-statement questions divided between two agents, the pair answers 92.6% correctly, against 93.7% for a single call with both statements. With two of the three model configurations, the system cannot use the output of its chain-of-thought call, and no error is reported. After a member fails, the consensus pattern reports success even if the two remaining members disagree. We recommend that reports on agent systems state what reaches the prompt that produces the reply, give cost per phase, compare a review with the reviewer alone, and test the failure of a member.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI-27 workshop WMAC 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Survey&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.CL" />
-  </entry>
-  <entry>
-    <title>Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams</title>
-    <link href="http://arxiv.org/abs/2612.37485v2" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.37485v2</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Rongzhi Zhang</name>
-    </author>
-    <author>
-      <name>X. Jessie Yang</name>
-    </author>
-    <author>
-      <name>Cong Shi</name>
-    </author>
-    <summary type="text">Recent studies suggest that leadership structures can improve coordination in teams of large language model (LLM) agents, but appointing the wrong leader can significantly degrade team performance. This raises a key organizational question: not only who should lead, but when the evidence is strong enough to justify appointing a leader at all. However, in many existing LLM-based frameworks, leader selection is driven by episode-local judgments or unstructured long-horizon memory, which can be brittle under prompt variability and growing interaction histories. We propose a framework for robust leader selection in heterogeneous LLM-agent teams operating over repeated episodes. After each episode, an LLM Evaluator summarizes every agent's leadership-related behavior into a Leadership Performance Index (LPI), which supports aggregation across episodes. A threshold-based appointment rule then commits to a leader only when the accumulated evidence is sufficiently strong. We provide theoretical guarantees that, under mild assumptions, our framework identifies the best agent with high probability and avoids costly appointments when no agent is a suitable leader. We evaluate the proposed framework in the Blocks World for Teams (BW4T) environment. The framework improves coordination efficiency and reduces task completion time compared with leaderless coordination and with ablations that remove cross-episode aggregation or thresholding, and it matches raw trajectory concatenation at substantially lower context overhead.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAMAS 2027 (Proceedings)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
   </entry>
 </feed>
