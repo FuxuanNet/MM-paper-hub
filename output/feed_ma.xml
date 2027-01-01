@@ -4,12 +4,70 @@
   <id>https://rspaper.top/output/feed_ma.xml</id>
   <link href="https://rspaper.top/output/feed_ma.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-31T07:34:59Z</updated>
-  <subtitle>Latest multimodal papers (last 7 days) — 22 entries</subtitle>
+  <updated>2027-01-01T07:57:07Z</updated>
+  <subtitle>Latest multimodal papers (last 7 days) — 26 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives</title>
+    <link href="http://arxiv.org/abs/2612.51111v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.51111v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Hung-Nghiep Tran</name>
+    </author>
+    <summary type="text">People and AI agents can keep supplying one another with a false answer long after its original source is withdrawn. We develop a statistical framework for studying when such errors lead to systemic knowledge collapse, defined as uninterrupted majority endorsement of specified false claims across a prescribed share of previously mastered topics.   Two collectives can have identical individual correctness records at every round yet face substantially different risks. In a five-topic model, moving the same errors between communities shifts the large-population risk of collapse on at least three topics from 42.18% to 57.82%. These risks hold for every fixed horizon of at least five rounds, although every finite population in this model eventually recovers with probability one. We derive the minimum observation budget for distinguishing two equally likely placement laws better than chance while choosing one topic to rescue as effectively as a fully informed observer. In the limiting experiment, adaptive sampling leaves both separate costs unchanged yet cuts the joint cost from thirteen observations to ten. At ten observations the best such test is only 50.88% accurate.   Correcting a source can also divert verification from other topics. With independent paths on three topics, a correction reduces expected initial errors yet raises the eight-round risk of persistent false majorities on at least two topics from 14.28% to 65.24%. Our results identify error placement and verification allocation as key determinants of collective reliability. The framework provides a statistical basis for evaluating and mitigating risks that individual accuracy measurements can leave undetected.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 23 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication</title>
+    <link href="http://arxiv.org/abs/2612.50345v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50345v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Jonah McFadden</name>
+    </author>
+    <author>
+      <name>Lianqi Yuan</name>
+    </author>
+    <author>
+      <name>Stanislav Ponomarev</name>
+    </author>
+    <author>
+      <name>Bishal Thapa</name>
+    </author>
+    <author>
+      <name>Christopher Brinton</name>
+    </author>
+    <summary type="text">Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task planner. Existing task planners typically assume complete knowledge of the mission or reliable communication, whereas agents based on large language models (LLMs) plan unreliably and coordinate through verbose natural-language messages. We propose Shared Planning and Reasoning for Teams Across Networks (SPARTAN), a decentralized framework that places LLM reasoning within the hierarchical task planning of each UAV. In SPARTAN, all UAVs use an identical task tree that decomposes the mission into tasks, and each UAV plans its actions from this tree. The LLM fills in the missing information in the tree by estimating the requirements of each task from the operator's brief before launch, and during the mission execution, its fine-tuned version estimates what tasks silent teammates are currently working on (which tasks are "covered"). UAVs exchange messages encoded with a codebook derived from the same tree instead of natural language. We evaluate SPARTAN in simulated missions with ten UAVs, long communication outages, and tasks that need one, two, or three UAVs. When each UAV is in contact 20-40% of the time, SPARTAN reduces the mean mission duration by 8.6% compared to a hierarchical task planner (HTP) and by 36.1% compared to an LLM agent. The codebook also reduces the mean message size by 92.9% compared to the LLM agent, from 594 to 42 bits.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 6 pages, 4 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Orch2Act: Is There Anything to Orchestrate? Bounding the Value of Expert Orchestration</title>
+    <link href="http://arxiv.org/abs/2612.49512v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49512v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Reza Barati</name>
+    </author>
+    <author>
+      <name>Qinmin Vivian Hu</name>
+    </author>
+    <summary type="text">In agent orchestration, a manager decides which expert agent acts at each step. Such a manager is useful only if the choice matters: if the best expert changes with the state of the problem, and if the manager can tell where it changes. We measure both. For each state we compute the expected value of choosing the best action, and we compare it with what a simple rule already gets. The difference is the most that any orchestration could add. We then compare this bound with the value the best manager actually reaches. We do this for three problems with known dynamics, where the best action is known exactly, and for two routing benchmarks, where the best action is estimated from outcomes. Where routing works, it works because the experts differ on average, not because the choice changes with the state. The bound is small: an oracle that knew the best expert for every input would add 1.7 to 3.5 points over always using the strongest expert, and learned routers capture none of it. The same pattern appears in a building energy benchmark and in a supply chain simulator: a fixed expert, or a simple rule, is as good as any manager we tested. We release the problems, the solvers, the frozen protocols and the result files.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 40 pages, 7 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
   <entry>
     <title>Emergency Silent Engines -- A Design Study of Fully Autonomous Computing for Fire Services, Emergency Medical Services, and Civil Protection</title>
     <link href="http://arxiv.org/abs/2612.49048v1" rel="alternate" type="text/html" />
@@ -103,6 +161,49 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAMAS 2027&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>Protocol and Agreement State for Multi-Agent LLM Conflict Resolution</title>
+    <link href="http://arxiv.org/abs/2612.49497v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49497v1</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <author>
+      <name>Wissam Merhi</name>
+    </author>
+    <author>
+      <name>Aki Härmä</name>
+    </author>
+    <summary type="text">Negotiations between language agents can lead to prolonged disagreement loops that waste tokens, energy, and carbon, while already agreed-to issues may get lost due to the limited context window. This paper proposes two complementary solutions: a conflict resolution protocol that agents must follow when they disagree, and a shared agreement state that tracks open and resolved issues; when no open issues remain, the debate is resolved. We evaluate them on eleven product planning scenarios where three GPT-5.4-nano agents must reach consensus under budget and timeline constraints. The protocol alone proves insufficient for convergence, while the full system resolves 104/104 negotiations that entered disagreement, reducing token usage by roughly 77% relative to the baseline along with estimated cost, carbon emissions, and completion time while achieving the highest plan quality in a blinded LLM-as-judge evaluation.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 28 pages, 4 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>Verifiable State-Machine Plans for Small Language Model Agents</title>
+    <link href="http://arxiv.org/abs/2612.49260v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49260v1</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <author>
+      <name>Ahmed Elsheikh</name>
+    </author>
+    <author>
+      <name>Zachary Land</name>
+    </author>
+    <author>
+      <name>Ahmed Samir</name>
+    </author>
+    <author>
+      <name>Rem Collier</name>
+    </author>
+    <author>
+      <name>Omar Bayomie</name>
+    </author>
+    <summary type="text">Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts. We study an alternative in which the model writes its tool calls as a state machine. The plan language has a finite set of states, with one tool call per state and no mutable variables. A deterministic validator checks each plan before any tool runs, and deterministic code executes it. We ask whether this plan layer makes small open-weight models viable tool operators, and whether their remaining shortfalls, malformed plans and tasks too hard for them to plan, can be repaired. On a simulated industrial fermentation, the answer is yes for Qwen2.5-14B on everyday operating and monitoring tasks, and no for Qwen2.5-7B. For three Claude models, state-machine plans cut model calls by 39--45\% with no loss in task completion. Served on a single GPU, with four repair rules applied in code, the 14B model completed every run of five everyday operating tasks. On six monitoring tasks, it significantly outperformed its own stepwise operation, completing 28 of 30 runs with state-machine plans and 16 of 30 with stepwise tool calls ($p = 0.0009$). Stepwise, the 14B model failed mostly by misjudging a comparison, which a state-machine plan leaves to deterministic code. The 7B model completed fewer tasks with plans than without, mostly because its plans were valid but wrong. On five scenarios built to test the limits of the plan language, the 14B model solved none on its own. Executing plans written once by Claude Opus 4.8, it solved 11 of 15 runs (9 with our first prompt), at less than a sixth of the runtime cost of Opus per solved run. Finally, we outline a workflow for regulated manufacturing in which a model drafts the procedure, code tests it, and people sign it.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.SE; eess.SY" />
   </entry>
   <entry>
     <title>HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs</title>
@@ -484,49 +585,23 @@
     <category term="Artificial Intelligence; cs.CY; cs.SI" />
   </entry>
   <entry>
-    <title>How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems</title>
-    <link href="http://arxiv.org/abs/2612.42216v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.42216v1</id>
-    <published>2026-12-25T00:00:00Z</published>
-    <updated>2026-12-25T00:00:00Z</updated>
+    <title>AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs</title>
+    <link href="http://arxiv.org/abs/2612.42560v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42560v2</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
     <author>
-      <name>Sami Rashid</name>
+      <name>Sanjay Das</name>
     </author>
     <author>
-      <name>Md Akil Raihan Iftee</name>
+      <name>Ethan Seefried</name>
     </author>
     <author>
-      <name>AKM Mahbubur Rahman</name>
+      <name>Tirthankar Ghosal</name>
     </author>
-    <author>
-      <name>Sajib Mistry</name>
-    </author>
-    <summary type="text">Recent LLM-based multi-agent systems use detectors to identify erroneous messages and trigger interventions such as discarding, regenerating, or revising. However, detectors are typically evaluated as classifiers or by end-task gains in a single configuration, leaving unclear whether interventions based on imperfect predictions actually improve the system's final answer. Missed errors can propagate across agents, whereas false alarms can damage correct messages, with both effects depending on an agent's position and interaction topology. Thus, detector evaluation must determine whether the benefits of intervention outweigh its potential harm. To address this, we introduce a framework to evaluate detector reliability and its impact on system performance, grade detectors by completeness and accuracy, and derive a necessary and sufficient help-harm condition for each intervention. We then extend this condition to predict final-answer error based on detector grade, intervention, topology, and placement. We evaluate multi-agent teams across different interaction topologies and our predictions generalize to unseen tasks, real detectors, and a second agent model. Results show that high detection completeness alone does not guarantee better performance, as false alarms and correlated errors can undermine monitoring. Overall, effective monitoring depends on detector reliability, intervention, topology, and placement.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAMAS 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.CL" />
-  </entry>
-  <entry>
-    <title>Read Forward, Diagnose Backward: Decoupling Decisions in Multi-Agent Failure Attribution</title>
-    <link href="http://arxiv.org/abs/2612.41921v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.41921v1</id>
-    <published>2026-12-25T00:00:00Z</published>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <author>
-      <name>Xinrui He</name>
-    </author>
-    <author>
-      <name>Mayank Darbari</name>
-    </author>
-    <author>
-      <name>Jingrui He</name>
-    </author>
-    <author>
-      <name>Liang Wu</name>
-    </author>
-    <summary type="text">Multi-agent systems tackle complex tasks by dividing work among agents that rely on one another's intermediate results. In such systems, errors can propagate across agents, obscuring their origins, and different mistakes can lead to similar outcomes while requiring different corrections. Accurate failure attribution is therefore essential for targeted debugging and system improvement. Moreover, pinpointing the decisive step is often challenging, and inferring the responsible agent from this step can lead to errors in both predictions. We find that reversing this order by identifying the agent first improves failure localization on Who&amp;When Pro. Motivated by this finding, we propose AFALens, a training-free framework that decouples agent identification from the subsequent diagnosis of when and how the error occurred. Using a single large language model (LLM) judge, AFALens examines an execution trace from two complementary perspectives. Reading forward, the judge identifies the responsible agent (Who) based on how predictable each action was given the information available at the time. Diagnosing backward, it revisits the agent's actions in light of the completed execution to locate the decisive step (When) and identify the error mode (What). Experiments with five LLM judges on Who&amp;When Pro and AEGIS demonstrate improvements in all three tasks and their joint accuracy, while shared-prefix execution reduces the number of input tokens processed by approximately 85%.</summary>
+    <summary type="text">Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or extreme compute remains a core challenge. Existing societal simulators force an unfavorable trade-off: LLM agent swarms drift toward polite consensus or alarmist persona echoes while requiring multi-GPU clusters, whereas classical differential equations average away local contact networks, income disparities, and tipping points. We present AInur, a dual-layer differentiable agent-based simulator built so agencies can rehearse high-stakes policies before communities bear the consequences. Rather than putting an LLM inside every citizen, AInur places AI where it excels: end-to-end differentiable learning inside a five-scale mechanistic simulator with user-configurable precision (float32 up to 10^6, 8-bit at 10^9, and 2-bit percolation up to 10 billion people on one workstation), paired with an isolated outer-loop LLM overseer behind a de-identification barrier that diagnoses missing mechanisms, parses anonymized policy text, and synthesizes equity-checked interventions. Across eight historical societies, AInur cuts holdout error by 30.4%-73.5% vs. 12 statistical and shock-matched ML baselines (18.5%-54.6% strictly shock-blind), tracks 2025 transit recovery within 0.98%, scores 62.27 Brier Index on ForecastBench via its macro/panel forecaster without LLM inference, and ranks #1 among non-pretrained models on the 33-task fev-bench societal suite. Composing cross-sector shocks reproduces compound disaster mortality (r=0.94-0.98) while exposing low-income equity traps, predicts 24-nation carbon-tax survival at 95.8%-100% vs. 70.8% for neutral-persona LLM swarms, lifts 13-world live LLM response from 34.6% to 92.3% (0% backfires), and solves a permuted 16-lever 20K-agent crisis at 100% safety (60% MED) vs. 0% for pure LLMs.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.CY; cs.SI" />
   </entry>
 </feed>

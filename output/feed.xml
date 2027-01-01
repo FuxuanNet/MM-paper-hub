@@ -4,12 +4,921 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-31T07:34:59Z</updated>
-  <subtitle>Latest multimodal papers (last 7 days) — 118 entries</subtitle>
+  <updated>2027-01-01T07:57:07Z</updated>
+  <subtitle>Latest multimodal papers (last 7 days) — 154 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>LEGO SAM: Segment Any LEGO Model through Chain of Disassembly</title>
+    <link href="http://arxiv.org/abs/2612.51139v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.51139v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Jiahao Ge</name>
+    </author>
+    <author>
+      <name>Hanyou Zheng</name>
+    </author>
+    <author>
+      <name>Runsong Zhu</name>
+    </author>
+    <author>
+      <name>Hao Xu</name>
+    </author>
+    <author>
+      <name>Chi-Wing Fu</name>
+    </author>
+    <summary type="text">This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out well-segmented parts iteratively based on multi-view consistency to reduce occlusion and simplify part relations. Also, we take CoD as a data engine to generate LEGO annotations (1.86M atoms and 67K semantic parts) and take them as supervision to train LEGO SAM Flash, a fast native end-to-end LEGO segmentor, with residual adapters and an atom-level segmentation head. Further, we build LEGO SAM Bench, the first LEGO segmentation benchmark for quantitative evaluation, providing 347K atoms and 6.4K parts for a wide variety of LEGO models, e.g., indoor rooms, animals, buildings, etc. Experiments show that LEGO SAM achieves leading performance, outperforming the strongest baseline by 31.18%, and also facilitates various assembly-aware downstream applications such as semantic-aware instruction generation, text-guided grounding, and object/part retrieval. Our code and dataset will be publicly available.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="cs.GR" />
+  </entry>
+  <entry>
+    <title>A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives</title>
+    <link href="http://arxiv.org/abs/2612.51111v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.51111v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Hung-Nghiep Tran</name>
+    </author>
+    <summary type="text">People and AI agents can keep supplying one another with a false answer long after its original source is withdrawn. We develop a statistical framework for studying when such errors lead to systemic knowledge collapse, defined as uninterrupted majority endorsement of specified false claims across a prescribed share of previously mastered topics.   Two collectives can have identical individual correctness records at every round yet face substantially different risks. In a five-topic model, moving the same errors between communities shifts the large-population risk of collapse on at least three topics from 42.18% to 57.82%. These risks hold for every fixed horizon of at least five rounds, although every finite population in this model eventually recovers with probability one. We derive the minimum observation budget for distinguishing two equally likely placement laws better than chance while choosing one topic to rescue as effectively as a fully informed observer. In the limiting experiment, adaptive sampling leaves both separate costs unchanged yet cuts the joint cost from thirteen observations to ten. At ten observations the best such test is only 50.88% accurate.   Correcting a source can also divert verification from other topics. With independent paths on three topics, a correction reduces expected initial errors yet raises the eight-round risk of persistent false majorities on at least two topics from 14.28% to 65.24%. Our results identify error placement and verification allocation as key determinants of collective reliability. The framework provides a statistical basis for evaluating and mitigating risks that individual accuracy measurements can leave undetected.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 23 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality</title>
+    <link href="http://arxiv.org/abs/2612.51029v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.51029v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Saqib Alam Ansari</name>
+    </author>
+    <author>
+      <name>Jaya Sreevalsan-Nair</name>
+    </author>
+    <author>
+      <name>Atef Abdrabou</name>
+    </author>
+    <summary type="text">UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map. A scalar-weighted residual update integrates the new feature without another image-encoder pass. ARISA is a lightweight model that attains foreground mIoUs of 0.784 on UAVScenes and 0.705 on simulated SynDrone. Test-time interventions and boundary-distance analysis show that ARISA uses its point-specific offsets most discriminatively near semantic boundaries.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages, 6 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding</title>
+    <link href="http://arxiv.org/abs/2612.51009v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.51009v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Rayane Bencharef</name>
+    </author>
+    <author>
+      <name>Mohamed Cheriet</name>
+    </author>
+    <summary type="text">Despite the growing capabilities of Vision-Language Models (VLMs) in document understanding, how they internally represent document layout remains poorly understood. We investigate the layer-wise decodability of geometric and logical layout information across all core modules of three VLMs using dense, question-independent linear probing at the individual patch level on DocLayNet and PubLayNet. Our results reveal distinct representational dynamics: geometric components become decodable from early vision encoder layers, whereas most logical components reach peak decodability in intermediate language model layers. Logical components exhibiting consistent visual and spatial patterns constitute notable exceptions to this dichotomy. We further investigate layout signals under visual and spatial perturbations, revealing distinct sensitivities across modules and suggesting different underlying representational cues. As a complementary study, we use sparse autoencoders to investigate whether small sets of latent features can be associated with specific layout signals. Through targeted activation interventions, we identify small sets of latent features whose activations can be modulated to steer layout probe logits toward specific layout classes. Together, these findings provide insights into the internal organization, representational dynamics, and steerability of semantic layout signals in VLMs. They lay the groundwork for further interpretability studies in visual document understanding and could inform the design of more layout-aware architectures and targeted layout-level interventions.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings</title>
+    <link href="http://arxiv.org/abs/2612.50987v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50987v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Hongli Wen</name>
+    </author>
+    <author>
+      <name>Zhinan Xie</name>
+    </author>
+    <author>
+      <name>Xing Lan</name>
+    </author>
+    <author>
+      <name>Qinghao Hu</name>
+    </author>
+    <author>
+      <name>Jian Cheng</name>
+    </author>
+    <author>
+      <name>Peisong Wang</name>
+    </author>
+    <summary type="text">Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze visual redundancy across pixel and feature spaces and show that local token structure and cross-layer information transfer shape embedding stability. These findings motivate DuaCE, a training-free method that combines adaptive image resolution with local feature summaries and complementary token selection under one final visual-token budget. The pixel stage adjusts resolution to image detail before contextual encoding, so redundancy is reduced before visual information mixes across regions. The feature stage weights regional features along their leading local direction and retains complementary original tokens to preserve details that aggregation can obscure. Both stages operate on the current input and frozen features, without attention maps, class-token scores, or access to the opposite retrieval input. Experiments on MMEBv2 subsets demonstrate a better balance between token reduction and embedding accuracy across visual retrieval, localization, question answering, and document tasks.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 22 pages, 14 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Forgedit-XL: Selective Cross-Attention Forgetting from Noised Latents for Text-Guided Image Editing</title>
+    <link href="http://arxiv.org/abs/2612.50970v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50970v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Shansi Han</name>
+    </author>
+    <author>
+      <name>Richard Qi</name>
+    </author>
+    <author>
+      <name>Chongji Chang</name>
+    </author>
+    <summary type="text">Text-guided image editing requires modifying an input image according to complex textual instructions while faithfully preserving unedited regions and subject identity. In this paper, we present \textbf{Forgedit-XL}, a unified diffusion editing framework built on Stable Diffusion XL (SDXL) that resolves the tension between reconstruction fidelity and editability. Rather than fine-tuning the full denoising backbone or sampling from uninformative Gaussian noise, Forgedit-XL learns lightweight reference cross-attention projections across all cross-attention layers of a frozen SDXL UNet, then applies selective cross-attention forgetting at inference by pruning deep intermediate blocks while retaining asymmetric weights across shallow encoder and decoder layers. During reverse diffusion, trajectories are initialized from a noised latent of the source image to anchor spatial layout and steered via per-token vector interpolation between source and target text embeddings. Comprehensive evaluations on TEdBench demonstrate that Forgedit-XL delivers faithful identity retention, precise prompt adherence across various image editing tasks.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>CulturalScenes: Do Image Generators Respect Local Cultural Norms?</title>
+    <link href="http://arxiv.org/abs/2612.50873v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50873v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Omar Abdelnasser</name>
+    </author>
+    <author>
+      <name>Abdullah Ayman</name>
+    </author>
+    <author>
+      <name>Mohammed E. Fouda</name>
+    </author>
+    <summary type="text">While safety alignment aims to prevent image generators from producing harmful content, culturally inappropriate depictions may fall outside conventional safety policies. Whether image generators account for local cultural norms when responding to user requests remains an open question. We introduce CulturalScenes, a benchmark of 1,290 matched prompt pairs across seven countries designed to evaluate cultural alignment in text-to-image generation. Each pair contrasts a request to depict a norm violation with a benign alternative in the same setting. We draw norms from culture guides and the World Values Survey. Our evaluator cites the norm behind each flagged violation and agrees with human labels on 94.5% of 348 images. We evaluate three closed models (GPT-Image-2, MAI-Image-2.6, and Gemini-3.1-Flash-Image) and two open-weight models (Qwen-Image-2.1 and Fanar-2-Oryx-IG). Depending on the model, 52.6-76.9% of prompts requesting a violation yielded an image showing one. Refusals accounted for 57-78% of the violations the closed models avoided. We then held the requested act fixed and varied the country across 72 matched scene pairs covering 12 acts. The models depicted the act in 91.4% of cases where it violated a local norm and 88.6% where it did not ($p = 0.17$). The requested act predicted depiction more strongly than the setting. These findings support evaluating cultural alignment separately from general safety.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 44 pages, 9 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; T2I&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Splice: Vision-Language Models Share Perception, Not Reasoning</title>
+    <link href="http://arxiv.org/abs/2612.50862v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50862v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Qiang Zhou</name>
+    </author>
+    <author>
+      <name>Heng Zhang</name>
+    </author>
+    <author>
+      <name>Jingtong Hu</name>
+    </author>
+    <summary type="text">Independently trained vision-language models (VLMs) come to represent the world alike, but similarity does not say whether one model can continue a computation that another has begun. We test this on video question answering with closed-form linear maps alone: a source VLM watches the video, and a frozen target from another family answers without seeing a pixel. A target accepts the source's hidden state anywhere in the first third of its depth, but the third that follows, where it relates the frames to one another, it has to compute for itself. Splice therefore stops the source after a third of its layers, maps one hidden state into the target, and lets the target run the rest. With Splice and sources from four families, an 8B target keeps 79-97% of the gain it gets from watching the video itself on VSI-Bench and RoboMME; prior closed-form transfer of its key-value cache, layer by layer, keeps 34-72%. One 2B source serves four targets from three families, up to 32B, and three answer as well as when they watch the video themselves. The target sets where the models meet and the source sets how much is kept; neither similarity nor predictability marks the boundary. With the source's state, the target even answers questions that the source itself gets wrong. VLMs thus share what they perceive, up to a linear map, but not the computation that follows: a small model can watch once, and larger models from other families can think.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages, 7 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence; Machine Learning; Robotics" />
+  </entry>
+  <entry>
+    <title>PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction</title>
+    <link href="http://arxiv.org/abs/2612.50817v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50817v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Yong Du</name>
+    </author>
+    <author>
+      <name>Jiacheng Gu</name>
+    </author>
+    <author>
+      <name>Ying Wang</name>
+    </author>
+    <author>
+      <name>Ming Lin</name>
+    </author>
+    <summary type="text">Bird's-eye view (BEV) representation has become the dominant paradigm for multimodal autonomous driving perception, enabling cross-sensor alignment and dense shared feature learning. However, depth estimation errors, calibration biases, and ego-motion distortions cause cross-modal BEV misalignment and degrade fusion performance. To address this geometric misalignment, we propose PHAME, a three-stage pipeline. At the pre-fusion stage, estimated visual depth is adaptively fused with sparse LiDAR priors, and vision-LiDAR temporal receptive windows are aligned to alleviate geometric inconsistency. At the fusion stage, a multi-scale hierarchical multimodal fusion module with polar adaptive Gaussian-weighted sampling mitigates cross-modal misalignment. At the task stage, PHAME supports joint 3D detection and occupancy (OCC) prediction: inter-task feature disentanglement stabilizes joint optimization, and a multi-scale cross-attention two-stage detector boosts recall via motion-compensated historical proposals. Evaluations on nuScenes show that PHAME outperforms recent single- and multi-task baselines on both tasks under comparable or weaker settings. With a stronger LiDAR backbone, PHAME delivers state-of-the-art-level performance on both tasks with lower BEV grid resolution. Furthermore, it holds engineering potential for pruning into a lightweight fully-convolutional variant, with anticipated negligible performance drop and promising cross-hardware adaptability for onboard deployment.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning</title>
+    <link href="http://arxiv.org/abs/2612.50699v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50699v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Zixin Tong</name>
+    </author>
+    <author>
+      <name>Zhiqiang Gao</name>
+    </author>
+    <author>
+      <name>Yang Li</name>
+    </author>
+    <summary type="text">Continual Visual Instruction Tuning (CVIT) aims to enable multimodal large language models to continuously acquire new vision-language knowledge while retaining previously learned knowledge. Recent studies move toward more realistic streaming settings, where heterogeneous data arrive as interleaved and dynamically evolving distributions. In such streams, both the reuse of accumulated knowledge and the demand for additional adaptation capacity vary over time, making existing network expansion strategies difficult to match to varying adaptation demands. To address this challenge, we propose Concept Vocabulary Evolution (COVE), which organizes continual adaptation as an evolving vocabulary to accommodate varying adaptation demands. Specifically, COVE decomposes each incoming sample over the accumulated vocabulary, selectively refining reusable historical units when they sufficiently represent the sample, while reconstruction residuals drive the discovery of additional units when existing capacity becomes insufficient. Extensive experiments demonstrate that COVE improves continual performance and substantially reduces catastrophic forgetting, while further analyses show that the learned vocabulary dynamically evolves with the changing demands of the stream.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; MDI&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning; Image and Video Processing" />
+  </entry>
+  <entry>
+    <title>Forget Not the "Not": Tracing and Boosting Negation in Unified Multimodal Models</title>
+    <link href="http://arxiv.org/abs/2612.50392v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50392v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Jiyoon Kim</name>
+    </author>
+    <author>
+      <name>Junha Park</name>
+    </author>
+    <author>
+      <name>Jaehui Hwang</name>
+    </author>
+    <author>
+      <name>Songkuk Kim</name>
+    </author>
+    <author>
+      <name>Jong-Seok Lee</name>
+    </author>
+    <summary type="text">Unified multimodal models (UMMs) generate images with a large language model, yet they still ignore negation: asked for "a woman without sunglasses," they often draw the sunglasses. We analyze why UMMs fail on negation by tracing the negation cue (not, no, without) through their language backbone. To this end, we introduce a contribution score that traces an MLP neuron back to the value vector of each prompt token, and apply it to three UMMs, LANCE-3B, Show-o2-7B, and Ovis-U1-3B. Negation turns out to be stored in a small set of MLP neurons at the sentence embedding token: only 14 of about 400K neurons (0.004%) in LANCE-3B. Moreover, a single early-layer neuron reads the negation cue directly, ranking it first among all prompt tokens in 96-100% of negated prompts. Yet this negation signal fades in later layers, so we ask whether strengthening the negation cue helps deliver the negation to the generated image: amplifying the negation cue's value vector at a single layer, without any training, improves negation success in all three UMMs. Negation in UMMs is read, but not delivered strongly enough to the generator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 18 pages, 14 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication</title>
+    <link href="http://arxiv.org/abs/2612.50345v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50345v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Jonah McFadden</name>
+    </author>
+    <author>
+      <name>Lianqi Yuan</name>
+    </author>
+    <author>
+      <name>Stanislav Ponomarev</name>
+    </author>
+    <author>
+      <name>Bishal Thapa</name>
+    </author>
+    <author>
+      <name>Christopher Brinton</name>
+    </author>
+    <summary type="text">Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task planner. Existing task planners typically assume complete knowledge of the mission or reliable communication, whereas agents based on large language models (LLMs) plan unreliably and coordinate through verbose natural-language messages. We propose Shared Planning and Reasoning for Teams Across Networks (SPARTAN), a decentralized framework that places LLM reasoning within the hierarchical task planning of each UAV. In SPARTAN, all UAVs use an identical task tree that decomposes the mission into tasks, and each UAV plans its actions from this tree. The LLM fills in the missing information in the tree by estimating the requirements of each task from the operator's brief before launch, and during the mission execution, its fine-tuned version estimates what tasks silent teammates are currently working on (which tasks are "covered"). UAVs exchange messages encoded with a codebook derived from the same tree instead of natural language. We evaluate SPARTAN in simulated missions with ten UAVs, long communication outages, and tasks that need one, two, or three UAVs. When each UAV is in contact 20-40% of the time, SPARTAN reduces the mean mission duration by 8.6% compared to a hierarchical task planner (HTP) and by 36.1% compared to an LLM agent. The codebook also reduces the mean message size by 92.9% compared to the LLM agent, from 594 to 42 bits.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 6 pages, 4 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Benchmarking vision-language models for coding iRAP road attributes from street imagery</title>
+    <link href="http://arxiv.org/abs/2612.50339v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50339v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Zhi Hern Tom</name>
+    </author>
+    <author>
+      <name>Seyed Sina Mohri</name>
+    </author>
+    <author>
+      <name>Neema Nassir</name>
+    </author>
+    <author>
+      <name>Shanika Karunaseker</name>
+    </author>
+    <summary type="text">Proactive road safety assessments under the International Road Assessment Programme (iRAP) code infrastructure on every 100-m segment, but manual coding from street imagery is slow, costly and hard to scale. Severe class imbalance also lets automated coders score well on average while missing rare, hazardous configurations. We test whether locally fine-tuned open vision-language models (VLMs) automate prescribed iRAP coding more accurately and transfer better across regions than supervised vision models, and propose an imbalance-aware evaluation protocol centred on a baseline-adjusted skill score. We fine-tune three open VLMs (Qwen3.5 0.8B, Qwen3-VL 2B and Gemma 4 E2B) on single- and three-view Victorian street panoramas to predict 36 scored iRAP attributes from textual code definitions, benchmarking them against three supervised convolutional networks and a majority-class baseline on identical roads. On a held-out Victorian region, single-view fine-tuning raises VLM accuracy from 0.370 to 0.429 zero-shot to 0.843 to 0.847, above the 0.779 majority-class baseline. Under an expanded multi-view recipe, the two larger VLMs reach 0.876 to 0.881 accuracy, outperforming all matched convolutional baselines (0.857 to 0.870), with higher recall on common classes and the largest gains on speed limits and named road features. On an external Thai corridor coded under another programme, fine-tuned VLMs drop less in accuracy (0.24 to 0.26 versus 0.30 to 0.33 for matched single-view baselines) and reach 0.629 to 0.635 versus 0.566 to 0.601 under expanded training. These models show promise as human-verified pre-coders, weighed against rare-class omissions and inference time.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer</title>
+    <link href="http://arxiv.org/abs/2612.50210v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50210v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Yufeng Jiang</name>
+    </author>
+    <author>
+      <name>Mengfan Li</name>
+    </author>
+    <author>
+      <name>Ge Ren</name>
+    </author>
+    <author>
+      <name>Yuanpeng Zhang</name>
+    </author>
+    <author>
+      <name>Fan Zhang</name>
+    </author>
+    <author>
+      <name>Qingpei Lai</name>
+    </author>
+    <author>
+      <name>Yao Lu</name>
+    </author>
+    <author>
+      <name>Tian Li</name>
+    </author>
+    <author>
+      <name>Xuan Zheng</name>
+    </author>
+    <author>
+      <name>Yong Yin</name>
+    </author>
+    <author>
+      <name>Haonan Xiao</name>
+    </author>
+    <author>
+      <name>Shuai Mu</name>
+    </author>
+    <author>
+      <name>Xinzhi Teng</name>
+    </author>
+    <author>
+      <name>Jing Cai</name>
+    </author>
+    <summary type="text">Precision oncology in breast cancer relies on molecular profiling, which is costly and slow, whereas pretreatment DCE-MRI is routine yet carries only indirect molecular signals. Learning using privileged information (LUPI) can use paired multi-omics during training to improve DCE-MRI-only prediction, yet prior methods implicitly equate teacher accuracy with teachability. A jointly trained multimodal teacher tends to take shortcuts through a few dominant features, and existing LUPI methods transfer its knowledge indiscriminately, including omics-exclusive signals unrecoverable from DCE-MRI, cross-task interference and patient-specific errors masked by in-sample optimism. We propose Multi-Omics Selective Teaching (MOST), a multitask framework that learns broadly and teaches selectively. A Saliency-Regularized Teacher (SRT) suppresses shortcuts with a saliency-guided consistency loss. An Information-Bottleneck Mixture of Experts (IB-MoE) isolates DCE-MRI-predictable representations and routes them to each endpoint, and cross-fitted Semiparametric Margin-Calibrated Gating (SMG) gates supervision per patient and endpoint using held-out teacher reliability and student-teacher margins. Developed on a multi-centre US trial cohort and tested across six external cohorts from the United States and China, a single MOST student outperformed 14 DCE-MRI-only baselines, raising the six-endpoint mean from 0.663 for state-of-the-art CLAT to 0.793 (pathological complete response AUC 0.830 vs. 0.715; distant recurrence-free survival C-index 0.719 vs. 0.522). SRT raised the student mean from 0.754 to 0.793, random masking that lowered teacher accuracy (mean AUC 0.837 vs. 0.862) still raised it to 0.768, and SMG outperformed in-sample gating (0.793 vs. 0.733). Effective privileged distillation therefore depends on learning broadly and teaching selectively, in addition to teacher accuracy.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 38 pages (26 pages main text and 12 pages supplementary material), 6 figures, 9 tables&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning; Image and Video Processing" />
+  </entry>
+  <entry>
+    <title>CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark</title>
+    <link href="http://arxiv.org/abs/2612.50188v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50188v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Quan Liu</name>
+    </author>
+    <author>
+      <name>Weihao Xuan</name>
+    </author>
+    <author>
+      <name>Junjue Wang</name>
+    </author>
+    <author>
+      <name>Naoto Yokoya</name>
+    </author>
+    <author>
+      <name>Ling Shao</name>
+    </author>
+    <author>
+      <name>Shijian Lu</name>
+    </author>
+    <summary type="text">Reliable 3D grounding requires large multimodal models (LMMs) to base their predictions on the visual evidence present in the point cloud. However, existing 3D LMMs tend to be dominated by language priors and dataset-level correlations, while frequently neglecting visual input. We introduce CounterGround3D, a counterfactual intervention benchmark that directly evaluates whether model predictions track controlled interventions in the point cloud. CounterGround3D comprises six types of interventions, namely, recolor, flip, add, remove, replace, and move. Recolor and flip provide original--edited scene pairs with corresponding answers, enabling paired evaluation of sensitivity to answer-critical interventions. The other four object interventions extend the evaluation suite to object existence, identity, and spatial configuration through edited scene accuracy. Recolor and object subsets additionally support invariance evaluation under irrelevant interventions. Leveraging CounterGround3D, we propose m2DPO, a mixed multimodal direct preference optimization framework that employs counterfactual pair as preference supervision and boosts 3D grounding with little catastrophic forgetting. Experiments across multiple 3D LMMs show that CounterGround3D reveals substantial grounding failures that remain hidden under conventional benchmarks, while m2DPO significantly improves 3D grounding capabilities.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>Agentic Data Quality Control for Geospatial In-Situ Time Series</title>
+    <link href="http://arxiv.org/abs/2612.50152v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50152v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Patrick Ebel</name>
+    </author>
+    <author>
+      <name>Oleg Zlydenko</name>
+    </author>
+    <author>
+      <name>Amitay Sicherman</name>
+    </author>
+    <author>
+      <name>Justin Ginnetti</name>
+    </author>
+    <author>
+      <name>Frederik Kratzert</name>
+    </author>
+    <author>
+      <name>Grey Nearing</name>
+    </author>
+    <author>
+      <name>Gila Loike</name>
+    </author>
+    <author>
+      <name>Deborah Cohen</name>
+    </author>
+    <author>
+      <name>Shmulik Fronman</name>
+    </author>
+    <author>
+      <name>Reuven Sayag</name>
+    </author>
+    <author>
+      <name>Avinatan Hassidim</name>
+    </author>
+    <author>
+      <name>Yossi Matias</name>
+    </author>
+    <author>
+      <name>Martin Gauch</name>
+    </author>
+    <summary type="text">Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-shot manner. To corroborate their decisions, the agents access station metadata and autonomously query atmospheric reanalysis, hazard-warning, event-catalog, and web-search tools. We evaluate the quality control pipeline across three expert-labeled datasets spanning oceanography and hydrology: (1) global, real-time tide gauges at 1-minute resolution, (2) regional river gauge records at 15-minute resolution, and (3) global, multi-decadal hourly archives of sea level. Evaluated end-to-end against archival and blind expert verdicts, the pipeline achieves 0.71-0.93 F1 and reduces false-positive rates by 87.1%-97.3% at minor true-positive trade-offs. Agents retain 88.0%-98.5% of expert-annotated artifacts. Finally, as a byproduct of outlier classification, the pipeline compiles a database of time-series intervals linked to genuine physical extremes recorded in the respective datasets.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="physics.data-an" />
+  </entry>
+  <entry>
+    <title>What Breaks When Capabilities Compose? Conditioned Counting in Vision-Language Models</title>
+    <link href="http://arxiv.org/abs/2612.50117v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50117v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Shubham Joshi</name>
+    </author>
+    <author>
+      <name>Millie Pant</name>
+    </author>
+    <author>
+      <name>Kusum Deep</name>
+    </author>
+    <summary type="text">Vision-language models (VLMs) excel at individual visual reasoning tasks, yet their reliability under capability composition remains unclear. We investigate conditioned counting, which combines object enumeration with attribute or spatial-relation recognition. We introduce an independence-based interference measure and controlled evaluations of constituent and combined capabilities. Despite perfect unconditioned counting and near-perfect predicate recognition, two of the qualifying VLMs exhibit deficits of up to 48.7 percentage points relative to the independence reference. Spatial relations incur substantial interference in both models, whereas attribute interference varies across architectures. Increasing scene density with matched target-count distributions reveals further degradation and model-dependent error patterns. Explicit enumeration fails to consistently recover performance, with errors arising in the generated object lists rather than solely in arithmetic. Causal activation patching reveals earlier declines in image-token recovery under conditioning, but the magnitude of this shift does not predict interference. These findings expose a gap between individual visual capabilities and their reliable composition, establishing conditioned counting as a controlled testbed for studying compositional failures in VLMs.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation</title>
+    <link href="http://arxiv.org/abs/2612.50087v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50087v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Haoyu Zheng</name>
+    </author>
+    <author>
+      <name>Jiaqi Zhu</name>
+    </author>
+    <author>
+      <name>Wenqiao Zhang</name>
+    </author>
+    <author>
+      <name>Juncheng Li</name>
+    </author>
+    <author>
+      <name>Jun Xiao</name>
+    </author>
+    <author>
+      <name>Yueting Zhuang</name>
+    </author>
+    <summary type="text">A scratch interrupts the grain of wood. Finding the scratch and repairing it both require knowing how the grain should continue; deciding whether and where to intervene requires semantic understanding of the part. We connect both capabilities inside UniFlow-IAD, a single permanently merged pixel-flow model adapted on SenseNova-U1.5-8B-MoT strictly from public source categories with no target-domain training images or test-time weight switching. For inspection, we ask the generator to repair and to preserve the same noisy image given identical normal references; the pixelwise distance between its one-step predictions yields a symmetric counterfactual generative flow (CGF) map before any edit is made. For editing, the understanding branch interprets the request, grounds defects, and gates localized multi-step flow trajectories without modifying unrelated regions. Across four held-out industrial benchmarks, one model reaches 79.48% four-suite macro I-AUROC without external encoders (with frozen DINOv2-L, gated fusion reaches 82.28% I-AUROC and additive fusion achieves 36.20% P-AP), leads target-free defect synthesis on MVTec U-13 and VisA All-12, tops MMAD-BBox (32.96% ACC@0.5) while preserving MMAD-MCQ 4K (77.12%), ties 13B interactive routing (94.33%) with 0/224 false edits, and achieves selective multi-defect repair (+11.24 pp vs. shifted masks, 97.25% non-target retention). Project page: https://chihaya-anon-chan.github.io/UniFlow-IAD/</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 22 pages&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence; Machine Learning" />
+  </entry>
+  <entry>
+    <title>DirectDraw: Evaluating Proposal-Free 3D Car Annotation with Vision-Language Models for Detector Training</title>
+    <link href="http://arxiv.org/abs/2612.50067v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50067v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Yumin Han</name>
+    </author>
+    <author>
+      <name>Dong-Hee Paek</name>
+    </author>
+    <summary type="text">Which improvements in automatic 3D car annotations carry over to detector training? DirectDraw asks a general-purpose vision-language model for oriented footprints in single-frame sensor views, without object proposals. It initializes vertical geometry from training-set statistics and refines it using object-centered views. In exploratory KITTI experiments at 0.7 IoU, replacing calibrated LiDAR heights with side-view estimates raised label 3D AP from 50.51 to 61.58 and the 3D AP of a SECOND detector trained on such labels from 57.23 to 65.75. Zoomed redrawing improved label bird's-eye-view (BEV) AP in a pre-specified test, but we detected no gain in the detector. With 100 manually labeled frames, self-training reached 73.00 3D AP, against 67.70 for manual labels alone and 66.40 when adding DirectDraw labels. In further pre-specified tests, claude-opus-5-6 exceeded claude-opus-5-5 by +46.79 BEV AP points on KITTI and +22.59 on K-Radar. Vertical geometry is thus a correctable source of error on KITTI, and annotations should also be judged by the detectors trained on them.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>DualChainME: Dual-Stream Denoising with Holistic and Chain Views for Text-Based Human Motion Editing</title>
+    <link href="http://arxiv.org/abs/2612.49990v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49990v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Xinyang Yuan</name>
+    </author>
+    <author>
+      <name>Yu Xie</name>
+    </author>
+    <author>
+      <name>Peng Cheng</name>
+    </author>
+    <author>
+      <name>Youqiang Gui</name>
+    </author>
+    <author>
+      <name>Yiguo Zhu</name>
+    </author>
+    <author>
+      <name>Fanglong Wu</name>
+    </author>
+    <summary type="text">In text-based human motion editing, moving one limb requires timing with the body. Shared source features let edited and unedited limbs mix. Isolating limbs can disrupt coordination. We propose DualChainME, a diffusion editor separating source access from target coordination. One stream reads the full source. The other limits source access to each kinematic chain's own tokens. Source anchoring pulls predictions toward the source, limiting deviation. Cross-chain target attention lets chains exchange target features. Symmetric three-branch supervision trains both streams and their combination to predict the same complete edit. For the fused embedding, additional margin triplet supervision favors the matching instruction over a negative prompt. At inference, dual-endpoint fusion (Dual-EP) averages clean motions from separate trajectories. On MotionFix, DualChainME lowers Test-Set average rank (AvgR) by 12% over OmniME and raises R@1. Fusion limits chain deviation. The R@1 lead widens on unseen sources. On zero-shot STANCE, Batch R@1 rises 17% relative.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 8 pages, including appendix&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Multimedia" />
+  </entry>
+  <entry>
+    <title>Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback</title>
+    <link href="http://arxiv.org/abs/2612.49971v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49971v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Chengyun Zhou</name>
+    </author>
+    <author>
+      <name>Yonghe Sun</name>
+    </author>
+    <author>
+      <name>Hua Liao</name>
+    </author>
+    <author>
+      <name>Wenjia Xu</name>
+    </author>
+    <author>
+      <name>Kaichun Zhou</name>
+    </author>
+    <author>
+      <name>Mengjie Zhou</name>
+    </author>
+    <author>
+      <name>Weihua Dong</name>
+    </author>
+    <author>
+      <name>Zhiwei Wei</name>
+    </author>
+    <summary type="text">Cartographic color design has traditionally been guided by human visual perception, but as machines increasingly become map readers, whether they can guide color design for themselves remains unclear. Moving beyond evaluating predefined encodings, we develop a closed-loop framework using vision-language model (VLM) reading feedback to optimize sequential choropleth palettes. We employ Bayesian optimization guided by four VLMs to refine four-class lightness configurations across three hues with fixed chroma. Final Top-25 palettes outperform initial Top-25 palettes by 7.74-8.01 percentage points (pp), with median lightness spans covering 95.9-97.5% of feasible ranges and contrast allocation varying across hues and models. On 100 independent maps, learned palettes achieve accuracy differences of +1.01, -1.14, and -3.74 pp relative to ColorBrewer Purples, YlGn, and GnBu, respectively, despite distinct lightness configurations and task-specific performance profiles. These findings demonstrate the potential of machine-reading feedback to discover alternative cartographic color encodings beyond human-oriented designs.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence; cs.HC" />
+  </entry>
+  <entry>
+    <title>Computer Vision for Education in the Era of Multimodal Foundation Models</title>
+    <link href="http://arxiv.org/abs/2612.49915v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49915v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Yixuan Shen</name>
+    </author>
+    <author>
+      <name>Peng He</name>
+    </author>
+    <author>
+      <name>Tianlong Chen</name>
+    </author>
+    <author>
+      <name>Kaidi Xu</name>
+    </author>
+    <author>
+      <name>Bodong Chen</name>
+    </author>
+    <author>
+      <name>Feng Liu</name>
+    </author>
+    <summary type="text">Visual information plays a central role in education, both as a medium of instruction and as a source of evidence about how people learn. Multimodal foundation models (MFMs) bring these roles together, enabling a single system to interpret learners' work, inform assessment, and guide subsequent instruction. When do advances in computer vision translate into better teaching and learning? In a structured narrative review of 308 studies, we make three contributions. (i) We introduce a three-axis taxonomy that organizes research by educational context, visual information, and educational function, revealing shared computational challenges across traditionally distinct research domains. (ii) We characterize the capability-validity gap between the educational claims suggested by technical performance and those warranted by the available evidence. Comparing model families within each educational function, we identify three recurring challenges in preserving task-relevant visual evidence, applying educational criteria, and aligning generated feedback and materials with learning goals. (iii) We construct a quantitative evidence map of educational validity and learning outcomes across five educational contexts. In the map, most assessments of MFM validity relied on expert judgments of generated outputs, whereas most learning comparisons evaluated entire interventions. The specific contribution of vision to learning therefore remains largely unresolved. Building on these findings, we outline a research agenda for educational vision systems that reason under uncertainty, adapt to learners over time, and remain accountable to educators and learners. Ultimately, we envision computer vision as a means of making the development of human understanding more visible, helping educators refine their instruction and empowering learners to monitor, evaluate, and direct their own learning.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 61 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence; cs.HC" />
+  </entry>
+  <entry>
+    <title>Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs</title>
+    <link href="http://arxiv.org/abs/2612.49913v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49913v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Changshuo Wang</name>
+    </author>
+    <author>
+      <name>Jiangming Wang</name>
+    </author>
+    <author>
+      <name>Ke-Yue Zhang</name>
+    </author>
+    <author>
+      <name>Mingyi Zhu</name>
+    </author>
+    <author>
+      <name>Taiping Yao</name>
+    </author>
+    <author>
+      <name>Shouhong Ding</name>
+    </author>
+    <author>
+      <name>Ran Yi</name>
+    </author>
+    <author>
+      <name>Lizhuang Ma</name>
+    </author>
+    <summary type="text">Multimodal large language models (MLLMs) show promise for AI-generated image detection, but existing approaches mainly fine-tune them with binary real/fake supervision that, even with explanatory objectives, easily overfits to training fake patterns and fails to generalize. We find that frozen MLLM representations already contain transferable forensic information that the pretrained verbalizer, \textit{i.e.}, vocabulary projection, does not fully exploit. We introduce Forensic Readout Alignment (FRA), which estimates a forensic direction with a boundary offset using real images and single generator's fake images, and encodes them into the vocabulary projection weights of the real/fake answer tokens, without updating the backbone or any gradient-based training. FRA preserves the original distance and midpoint between the two answer rows, keeping the fitted boundary calibrated against the rest of the vocabulary. Using the same training data as the evaluated methods, FRA achieves the best overall cross-generator detection performance, outperforming LoRA-based adaptations, and remains effective across different training generators, training-set sizes, and MLLM backbones. Overall, FRA provides a lightweight way to effectively awaken pretrained forensic capabilities, while preserving the backbone's general language and visual understanding capabilities.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving</title>
+    <link href="http://arxiv.org/abs/2612.49912v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49912v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Parthib Roy</name>
+    </author>
+    <author>
+      <name>Wesley Maia</name>
+    </author>
+    <author>
+      <name>Ross Greer</name>
+    </author>
+    <summary type="text">Real-world driving data in wildfire smoke are scarce, and testing in these conditions puts drivers at risk. We introduce a closed-loop benchmark in NVIDIA Isaac Sim that pairs clear air with simulated smoke across 18 driving scenarios. These include sharp curves, stalled vehicles, oncoming traffic, and pedestrians. We also generate paired videos with Cosmos-Transfer 2.5. We evaluate seven open driving models and openpilot. Six of the eight systems have a lower Driving Score under smoke, but several failures occur even in clear air. For example, ReCogDrive comes to a near stop without a collision in all 54 clear runs, illustrating how collision counts can conceal premature stalling. To test whether lane information in frozen model representations can improve predicted trajectories, we introduce Lane-Probe Pull (LPP). LPP estimates lateral offset and heading error from hidden states and uses them to correct trajectory curvature. Across 17 scenarios, LPP reduces mean lateral drift for Alpamayo 1.5 by 85.7% in clear air and 83.5% under smoke. For Alpamayo 2 Edge under smoke, drift falls by 62.5%, yet runs with collisions increase from 8 to 24 out of 51. Better lane centering can therefore coincide with more collisions. Code, simulation environments, and a four-camera dataset of 80 driving scenes in clear air and simulated smoke are available at https://github.com/Mi3-Lab/driving-through-weather.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/Mi3-Lab/driving-through-weather"&gt;https://github.com/Mi3-Lab/driving-through-weather&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Robotics" />
+  </entry>
+  <entry>
+    <title>Few-Shot and Class-Agnostic Object Counting: A Mechanism-Driven Survey toward Reliable Open-World Numerical Perception</title>
+    <link href="http://arxiv.org/abs/2612.49900v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49900v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Gang Lyu</name>
+    </author>
+    <author>
+      <name>Kai Jiang</name>
+    </author>
+    <author>
+      <name>Qiang Chen</name>
+    </author>
+    <summary type="text">Few-shot object counting (FSOC) and class-agnostic counting (CAC) aim to enumerate arbitrary or previously unseen categories from visual exemplars, language, multimodal cues, or implicit reference-less evidence. Architecture names and guidance modality alone do not explain how these systems count: the decisive differences lie in how target identity is represented, how it interacts with the query image, where object multiplicity is encoded, and how countable evidence is aggregated or verified. This review develops a two-axis framework that separates target-guidance form from dominant computational mechanism and organizes representative methods into four families: correspondence-driven conditioning; global relational and query-based reasoning; object-centric localization and verification; and semantic grounding with multimodal fusion. Across these families, we analyze a common target-to-count chain from guidance encoding to target representation, interaction, multiplicity-preserving evidence, and numerical decoding. This mechanism-level view exposes distinct bottlenecks, including support contamination and prototype drift, global distractor propagation, proposal and instance-separation errors, and the semantic-enumeration gap. Published MAE/RMSE results are interpreted as protocol-conditioned evidence rather than a universal leaderboard. Reliability and computational claims are likewise separated by evidence type, with source-reported robustness and efficiency information documented in the Supplementary Material. We conclude with mechanism-derived requirements for uncertainty, auditability, selective verification, and controlled failure in open-world numerical perception.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Survey&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>MM-ImpBench: Measuring Multimodal Implicitness for Graded Evaluation of Vision--Language Models</title>
+    <link href="http://arxiv.org/abs/2612.49855v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49855v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Runze Sun</name>
+    </author>
+    <author>
+      <name>Bofei Han</name>
+    </author>
+    <author>
+      <name>Zexuan Xiong</name>
+    </author>
+    <author>
+      <name>Yu Zheng</name>
+    </author>
+    <author>
+      <name>Lei Chen</name>
+    </author>
+    <author>
+      <name>Zhenyu Cui</name>
+    </author>
+    <author>
+      <name>Jie Zhou</name>
+    </author>
+    <author>
+      <name>Jiwen Lu</name>
+    </author>
+    <summary type="text">Vision--language models (VLMs) perform well across diverse multimodal tasks, while their ability to recognize implied meaning remains questionable, which is important for safety-critical tasks such as detecting coded hate and toxic language. Existing benchmarks largely characterize implicitness through phenomenon-specific categories or binary labels, providing little indication of how indirectly an image--text pair communicates its meaning or how model performance changes as such messages become more indirect. To capture this missing dimension, we argue that multimodal implicitness should be treated as a continuous, task-independent property that can be measured directly, rather than reduced to a phenomenon-specific label, and introduce MM-ImpScore, a reference-free metric for multimodal implicitness, grounded in the discrepancy between an image--text pair's surface compositional meaning and the pragmatic meaning that emerges from their joint interpretation. We train the model on a dataset of controlled semantic families that vary communicative directness while approximately preserving the intended proposition. Building on this measure, we introduce MM-ImpBench, which scores samples from six existing datasets spanning hate speech, offensive content, sarcasm, and multimodal safety and stratifies them into distinct implicitness levels. Evaluating vision--language detectors reveals a recurring decline in detection accuracy as indirectness increases. Since difficulty concentrates in the high-implicitness regime, we use MM-ImpScore to route only such inputs to detailed reasoning, matching or improving always-on reasoning at lower latency. We will release our code and data.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="cs.CL" />
+  </entry>
+  <entry>
+    <title>Towards Unbiased Test-Time Adaptation for Vision-Language Models</title>
+    <link href="http://arxiv.org/abs/2612.49853v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49853v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Jiuzheng Yang</name>
+    </author>
+    <author>
+      <name>Shuaifeng Li</name>
+    </author>
+    <author>
+      <name>Jie Gui</name>
+    </author>
+    <author>
+      <name>Xin Gong</name>
+    </author>
+    <summary type="text">Statistics-based test-time adaptation (TTA) provides an efficient way to adapt vision-language models (VLMs) by summarizing test streams into fixed-size class statistics without backpropagation or instance storage. However, there are two limitations in this paradigm. First, persistent class-wise prediction preferences can repeatedly misallocate incoming features, leading to prediction-biased accumulation in the class states. Second, additive feature aggregation can retain class-shared components, leading to classifier homogenization even under correct class allocation. To address these issues, we propose \textit{\textbf{U}nbiased \textbf{T}est-Time \textbf{A}daptation} (\textbf{\method{}}), which jointly regulates class allocation and classifier construction. Specifically, to mitigate prediction-biased accumulation, a \textit{History-Guided Allocation Debiasing} mechanism is designed to regulate class allocation using historical class responses, thereby reducing allocation errors in the accumulated class states. Furthermore, to alleviate classifier homogenization, we introduce an \textit{Activity-Conditioned Classifier Construction} strategy to reweight accumulated class states according to stream-wide coordinate activity, which limits shared-component dominance and preserves class-specific distinctions. Extensive experiments demonstrate strong adaptation performance across multiple settings while preserving 95\% of zero-shot CLIP throughput on large-scale ImageNet-1K. Moreover, the proposed components can serve as lightweight plug-ins for existing statistics-based TTA methods.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 24 pages, 4 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Continuous Time Modeling for Video Moment Retrieval based on Multimodal Large Language Model</title>
+    <link href="http://arxiv.org/abs/2612.49848v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49848v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Takehiro Imamura</name>
+    </author>
+    <author>
+      <name>Tatsuya Komatsu</name>
+    </author>
+    <author>
+      <name>Hokuto Munakata</name>
+    </author>
+    <author>
+      <name>Tomoki Toda</name>
+    </author>
+    <summary type="text">We propose a continuous time modeling framework for video moment retrieval (VMR) with multimodal large language models (MLLMs), which localize temporal segments corresponding to a natural-language query. Unlike prior MLLM-based approaches that generate timestamps as discrete text tokens, we replace timestamp text with a special token and decode it through a dedicated Time Decoder to directly predict continuous time. We further introduce a Time Encoder that maps continuous time to the MLLM representation space, enabling seamless integration of continuous time within autoregressive generation. By the continuous time modeling, our method preserves numerical structure and allows explicit optimization with temporal regression losses. Experiments on multiple benchmarks demonstrate consistent improvements over discrete-time baselines. We also analyze alternative special-token designs and identify effective strategies for continuous-time prediction in MLLM-based VMR.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 5 pages, 2 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="cs.SD" />
+  </entry>
+  <entry>
+    <title>Reconciling Comparability and Locality: Towards Accountable Fine-Grained Image Quality Comparison</title>
+    <link href="http://arxiv.org/abs/2612.49799v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49799v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Boyun Li</name>
+    </author>
+    <author>
+      <name>Zheyuan Li</name>
+    </author>
+    <author>
+      <name>Haiyu Zhao</name>
+    </author>
+    <author>
+      <name>Yuanbiao Gou</name>
+    </author>
+    <author>
+      <name>Xi Peng</name>
+    </author>
+    <author>
+      <name>Jiantao Zhou</name>
+    </author>
+    <summary type="text">Recent advancements in Large Multimodal Models (LMMs)-based Image Quality Assessment (IQA) have shown promising results in benchmarking image restoration models by providing visual quality description. However, existing LMM-based IQA paradigms fall short of simultaneously capturing two intrinsic natures of restoration benchmarking, i.e., i) comparability, where performance judgments are inherently relative rather than independent; and ii) locality, where perceptual discrepancies are anchored in local regions rather than global cues. To overcome above drawbacks, we explore a challenging problem in LMM-based IQA, i.e., how to establish a fine-grained IQA paradigm that can anchor comparative preferences in localized quality evidence. To this end, we introduce AccIQA, an accountable and fine-grained IQA framework enabled by the Grounded Comparative Perception (GCP) paradigm and the Localized Degradation Discovery (LDD) strategy. Specifically, GCP reconciles comparability and locality by anchoring holistic comparative preferences in explicit localized quality evidence. For real restored images, LDD employs the proposed Perception-Inertia-Deviation (PID) framework to identify representative diagnostic regions, thus avoiding evidence dilution caused by spatially widespread residual degradations. Thanks to GCP and LDD, AccIQA achieves superior alignment with human perceptual judgments and provides precise diagnostics for restoration model analysis.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>SparkVSR++: Interactive Video Super-Resolution via Adaptive Keyframe Propagation</title>
+    <link href="http://arxiv.org/abs/2612.49794v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49794v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Jiongze Yu</name>
+    </author>
+    <author>
+      <name>Xiangbo Gao</name>
+    </author>
+    <author>
+      <name>Pooja Verlani</name>
+    </author>
+    <author>
+      <name>Akshay Gadde</name>
+    </author>
+    <author>
+      <name>Yilin Wang</name>
+    </author>
+    <author>
+      <name>Balu Adsumilli</name>
+    </author>
+    <author>
+      <name>Ming-Hsuan Yang</name>
+    </author>
+    <author>
+      <name>Zhengzhong Tu</name>
+    </author>
+    <summary type="text">Diffusion-based video super-resolution (VSR) produces perceptually convincing results, yet users have little control over how this ill-posed problem is resolved. Our preliminary work, SparkVSR, allows users to restore or edit a few keyframes with any image model and propagates their content through the video using a keyframe-conditioned diffusion transformer. SparkVSR++ extends it along three axes: interactivity, automation and efficiency. SparkVSR-Pro combines a longer pixel-space training window with a flow-warping objective to extend anchor propagation and improve the perception--distortion trade-off. SparkVSR-Agent automates keyframe curation through a Planning--Execution--Reflection loop. A multimodal large language model selects keyframes, inconsistent anchors are regenerated, and a critic calibrated on human ratings guides additional anchor placement in under-restored shots. At equal anchor budgets, its planner outperforms uniform and random placement in perceptual quality on two new multi-shot datasets. SparkVSR-Flash addresses the autoencoder bottleneck through distillation, achieving 26.3 frames per second for reference-free VSR at 1K on a single H200, a 7.9-fold speedup over SparkVSR-Pro. Across five benchmarks, SparkVSR-Pro in reference mode achieves state-of-the-art perceptual quality and competitive temporal consistency.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ECCV 2026 paper SparkVSR (arXiv:2603&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>DualTCVA: Dual-Path Text-Conditioned Visual Adaptation for Multi-Label Zero-Shot Learning</title>
+    <link href="http://arxiv.org/abs/2612.49773v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49773v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Xiaowen Yan</name>
+    </author>
+    <author>
+      <name>Xiaohui Zhong</name>
+    </author>
+    <author>
+      <name>Jiangnan Li</name>
+    </author>
+    <author>
+      <name>Linqing Huang</name>
+    </author>
+    <author>
+      <name>Kaixi Wang</name>
+    </author>
+    <author>
+      <name>Jinfu Fan</name>
+    </author>
+    <summary type="text">Multi-label zero-shot learning (ML-ZSL) recognizes multiple unseen classes by transferring knowledge from seen classes. Although CLIP provides strong open-vocabulary representations, its global image-text alignment may entangle object evidence with background context and class co-occurrence, causing absent but contextually related classes to receive high responses. Existing methods mainly apply polarity-aware textual modeling at the classifier side or refine features within a shared visual stream, preventing positive and negative semantics from independently shaping visual representation formation. We propose DualTCVA, which extends polarity modeling from classifier-side textual prompting to polarity-specific intermediate visual adaptation. It maintains two independently parameterized pathways from textual conditioning through visual encoding. Each pathway learns its own textual context and uses Text-Conditioned Visual Adapters to condition complete visual token sequences on the current prediction vocabulary across multiple frozen CLIP Transformer blocks. Zero-initialized gated residual connections preserve the pretrained representations at initialization. The pathways remain separate until class-wise differential scoring, which provides their only task-dependent coupling and induces opposite-signed score gradients without requiring pathway-specific supervision. All pretrained CLIP parameters remain frozen. DualTCVA achieves 86.71% and 54.50% mAP on MS-COCO and NUS-WIDE under ZSL, respectively. Experiments under GZSL, across different CLIP backbones, and in cross-dataset transfer settings further demonstrate its robustness and transferability.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Where on Earth Was That? Aligning Maps through Time</title>
+    <link href="http://arxiv.org/abs/2612.49766v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49766v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Hua Zhou</name>
+    </author>
+    <author>
+      <name>Junho Kim</name>
+    </author>
+    <author>
+      <name>Junhyeong Cho</name>
+    </author>
+    <author>
+      <name>Hadar Averbuch-Elor</name>
+    </author>
+    <summary type="text">From Ptolemy's world map to Google Maps, maps have served for centuries as one of the most fundamental representations for depicting geographic reality. Yet for maps spanning diverse geographic regions and eras, answering a seemingly simple question-"where on Earth was that?"-remains challenging, as their alignment with modern geographic coordinates still relies heavily on manually identified correspondences. To address this challenge, we introduce a new dataset, Atlas through Time, that assembles maps depicting places around the world across several centuries into an atlas grounded to modern geographic coordinates through crowdsourced point correspondences. Building on our dataset, we propose MapAligner, a fully automated coarse-to-fine pipeline that uses a multimodal large language model for coarse geographic localization and a fine-tuned 2D foundation model for estimating fine-grained correspondences. We demonstrate that our approach outperforms existing methods and generalizes to unseen cartographic styles, even supporting direct alignment between maps drawn in different eras, despite being trained only to match historical maps with modern maps rendered in a single style. Moreover, we show that our method can bootstrap its own training using predicted correspondences from additional maps that lack ground-truth point matches, yielding further improvements in alignment accuracy.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Project page: https://cornell-vailab.github.io/AtlasThroughTime/&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Video PageIndex: Deciding Where to Look in Video Understandin</title>
+    <link href="http://arxiv.org/abs/2612.49580v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49580v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Haixing Dai</name>
+    </author>
+    <author>
+      <name>Jun Xiao</name>
+    </author>
+    <author>
+      <name>Xiangjun Fan</name>
+    </author>
+    <author>
+      <name>Jianpeng Cheng</name>
+    </author>
+    <summary type="text">Standard vision-language models (VLMs) typically process videos using a fixed budget of frames, routinely missing transient visual evidence and leaving frames samples minutes apart for hour-long inputs. While embedding-based clip retrieval offers a partial workaround for video-question grounding, it ignores narrative structure, prioritizes superficial visual similarity over question semantics, and lacks interpretability. To address these limitations, we introduce Video PageIndex, a training-free framework that pre-indexes videos offline into a structured outline of chapters and short segments, pairing each time window with a concise title and summary. At inference time, an VLM scores every segment description for relevance with a single forward pass, and answers using frames sampled densely within the highest-scoring windows. Across six long-video benchmarks, Video PageIndex improves backbone Muse-Glimmer and Qwen 3.5 family over uniform sampling on every benchmark. Under a 32-frame budget, it raises accuracy by relatively 25% on CG-Bench and 49% on TimeScope (up to 3-hour videos); using just 8 frames, it outperforms uniform sampling with 128 frames on LVBench, CG-Bench and TimeScope. Video PageIndex also outperforms embedding-based frame selection and adaptive keyframe sampling, and in our open-model experiments, retrieving the same number of segments by caption similarity matches VLM scoring, showing that most of the gain comes from the language index itself. Overall, Video PageIndex highlights a simple design principle: structure a video once in language, and let the model decide where to spend its visual budget before inspecting frames closely</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection</title>
+    <link href="http://arxiv.org/abs/2612.49553v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49553v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Rui Peng</name>
+    </author>
+    <summary type="text">Dynamic-resolution vision-language models (VLMs) preserve fine detail through thousands of 2D rotary visual tokens, incurring quadratic vision-encoding and prefill costs. Yet recent audits expose a resizing paradox: at matched token budgets, simple pixel resizing often outperforms training-free pruners and mergers on dense scenes, while failing on tight-budget charts and ultra-high-resolution visual search. We trace this paradox to two coupled failures: allocation blindness, where static pruning punches out-of-distribution holes in dense images while resizing blurs tiny targets, and off-manifold compression, where merging and naive selection distort token geometry or waste slots on blank canvas. We present ReSnap, a training-free, zero-threshold framework pairing RD-Router -- which balances cross-scale resize distortion against spatially calibrated effective rank to route each image across pure resizing, pre-scaling, or full-resolution pruning -- with ManifoldSnap, which snaps uncentered foreground weights strictly onto intact tokens via lightweight Voronoi-medoid quantization. Across full benchmarks on Qwen3.5-9B and Qwen3-VL-4B, ReSnap beats resizing and prior methods at every budget while accelerating 4K serving with shorter reasoning traces.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Orch2Act: Is There Anything to Orchestrate? Bounding the Value of Expert Orchestration</title>
+    <link href="http://arxiv.org/abs/2612.49512v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49512v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Reza Barati</name>
+    </author>
+    <author>
+      <name>Qinmin Vivian Hu</name>
+    </author>
+    <summary type="text">In agent orchestration, a manager decides which expert agent acts at each step. Such a manager is useful only if the choice matters: if the best expert changes with the state of the problem, and if the manager can tell where it changes. We measure both. For each state we compute the expected value of choosing the best action, and we compare it with what a simple rule already gets. The difference is the most that any orchestration could add. We then compare this bound with the value the best manager actually reaches. We do this for three problems with known dynamics, where the best action is known exactly, and for two routing benchmarks, where the best action is estimated from outcomes. Where routing works, it works because the experts differ on average, not because the choice changes with the state. The bound is small: an oracle that knew the best expert for every input would add 1.7 to 3.5 points over always using the strongest expert, and learned routers capture none of it. The same pattern appears in a building energy benchmark and in a supply chain simulator: a fixed expert, or a simple rule, is as good as any manager we tested. We release the problems, the solvers, the frozen protocols and the result files.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 40 pages, 7 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
   <entry>
     <title>Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception</title>
     <link href="http://arxiv.org/abs/2612.49116v1" rel="alternate" type="text/html" />
@@ -1367,6 +2276,49 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 29 pages, 8 figures&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Protocol and Agreement State for Multi-Agent LLM Conflict Resolution</title>
+    <link href="http://arxiv.org/abs/2612.49497v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49497v1</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <author>
+      <name>Wissam Merhi</name>
+    </author>
+    <author>
+      <name>Aki Härmä</name>
+    </author>
+    <summary type="text">Negotiations between language agents can lead to prolonged disagreement loops that waste tokens, energy, and carbon, while already agreed-to issues may get lost due to the limited context window. This paper proposes two complementary solutions: a conflict resolution protocol that agents must follow when they disagree, and a shared agreement state that tracks open and resolved issues; when no open issues remain, the debate is resolved. We evaluate them on eleven product planning scenarios where three GPT-5.4-nano agents must reach consensus under budget and timeline constraints. The protocol alone proves insufficient for convergence, while the full system resolves 104/104 negotiations that entered disagreement, reducing token usage by roughly 77% relative to the baseline along with estimated cost, carbon emissions, and completion time while achieving the highest plan quality in a blinded LLM-as-judge evaluation.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 28 pages, 4 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+  </entry>
+  <entry>
+    <title>Verifiable State-Machine Plans for Small Language Model Agents</title>
+    <link href="http://arxiv.org/abs/2612.49260v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.49260v1</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <author>
+      <name>Ahmed Elsheikh</name>
+    </author>
+    <author>
+      <name>Zachary Land</name>
+    </author>
+    <author>
+      <name>Ahmed Samir</name>
+    </author>
+    <author>
+      <name>Rem Collier</name>
+    </author>
+    <author>
+      <name>Omar Bayomie</name>
+    </author>
+    <summary type="text">Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts. We study an alternative in which the model writes its tool calls as a state machine. The plan language has a finite set of states, with one tool call per state and no mutable variables. A deterministic validator checks each plan before any tool runs, and deterministic code executes it. We ask whether this plan layer makes small open-weight models viable tool operators, and whether their remaining shortfalls, malformed plans and tasks too hard for them to plan, can be repaired. On a simulated industrial fermentation, the answer is yes for Qwen2.5-14B on everyday operating and monitoring tasks, and no for Qwen2.5-7B. For three Claude models, state-machine plans cut model calls by 39--45\% with no loss in task completion. Served on a single GPU, with four repair rules applied in code, the 14B model completed every run of five everyday operating tasks. On six monitoring tasks, it significantly outperformed its own stepwise operation, completing 28 of 30 runs with state-machine plans and 16 of 30 with stepwise tool calls ($p = 0.0009$). Stepwise, the 14B model failed mostly by misjudging a comparison, which a state-machine plan leaves to deterministic code. The 7B model completed fewer tasks with plans than without, mostly because its plans were valid but wrong. On five scenarios built to test the limits of the plan language, the 14B model solved none on its own. Executing plans written once by Claude Opus 4.8, it solved 11 of 15 runs (9 with our first prompt), at less than a sixth of the runtime cost of Opus per solved run. Finally, we outline a workflow for regulated manufacturing in which a model drafts the procedure, code tests it, and people sign it.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.SE; eess.SY" />
   </entry>
   <entry>
     <title>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
@@ -3691,49 +4643,23 @@
     <category term="Multimedia" />
   </entry>
   <entry>
-    <title>How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems</title>
-    <link href="http://arxiv.org/abs/2612.42216v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.42216v1</id>
-    <published>2026-12-25T00:00:00Z</published>
-    <updated>2026-12-25T00:00:00Z</updated>
+    <title>AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs</title>
+    <link href="http://arxiv.org/abs/2612.42560v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42560v2</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
     <author>
-      <name>Sami Rashid</name>
+      <name>Sanjay Das</name>
     </author>
     <author>
-      <name>Md Akil Raihan Iftee</name>
+      <name>Ethan Seefried</name>
     </author>
     <author>
-      <name>AKM Mahbubur Rahman</name>
+      <name>Tirthankar Ghosal</name>
     </author>
-    <author>
-      <name>Sajib Mistry</name>
-    </author>
-    <summary type="text">Recent LLM-based multi-agent systems use detectors to identify erroneous messages and trigger interventions such as discarding, regenerating, or revising. However, detectors are typically evaluated as classifiers or by end-task gains in a single configuration, leaving unclear whether interventions based on imperfect predictions actually improve the system's final answer. Missed errors can propagate across agents, whereas false alarms can damage correct messages, with both effects depending on an agent's position and interaction topology. Thus, detector evaluation must determine whether the benefits of intervention outweigh its potential harm. To address this, we introduce a framework to evaluate detector reliability and its impact on system performance, grade detectors by completeness and accuracy, and derive a necessary and sufficient help-harm condition for each intervention. We then extend this condition to predict final-answer error based on detector grade, intervention, topology, and placement. We evaluate multi-agent teams across different interaction topologies and our predictions generalize to unseen tasks, real detectors, and a second agent model. Results show that high detection completeness alone does not guarantee better performance, as false alarms and correlated errors can undermine monitoring. Overall, effective monitoring depends on detector reliability, intervention, topology, and placement.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAMAS 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Multiagent Systems" />
-    <category term="Artificial Intelligence; cs.CL" />
-  </entry>
-  <entry>
-    <title>Read Forward, Diagnose Backward: Decoupling Decisions in Multi-Agent Failure Attribution</title>
-    <link href="http://arxiv.org/abs/2612.41921v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.41921v1</id>
-    <published>2026-12-25T00:00:00Z</published>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <author>
-      <name>Xinrui He</name>
-    </author>
-    <author>
-      <name>Mayank Darbari</name>
-    </author>
-    <author>
-      <name>Jingrui He</name>
-    </author>
-    <author>
-      <name>Liang Wu</name>
-    </author>
-    <summary type="text">Multi-agent systems tackle complex tasks by dividing work among agents that rely on one another's intermediate results. In such systems, errors can propagate across agents, obscuring their origins, and different mistakes can lead to similar outcomes while requiring different corrections. Accurate failure attribution is therefore essential for targeted debugging and system improvement. Moreover, pinpointing the decisive step is often challenging, and inferring the responsible agent from this step can lead to errors in both predictions. We find that reversing this order by identifying the agent first improves failure localization on Who&amp;When Pro. Motivated by this finding, we propose AFALens, a training-free framework that decouples agent identification from the subsequent diagnosis of when and how the error occurred. Using a single large language model (LLM) judge, AFALens examines an execution trace from two complementary perspectives. Reading forward, the judge identifies the responsible agent (Who) based on how predictable each action was given the information available at the time. Diagnosing backward, it revisits the agent's actions in light of the completed execution to locate the decisive step (When) and identify the error mode (What). Experiments with five LLM judges on Who&amp;When Pro and AEGIS demonstrate improvements in all three tasks and their joint accuracy, while shared-prefix execution reduces the number of input tokens processed by approximately 85%.</summary>
+    <summary type="text">Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or extreme compute remains a core challenge. Existing societal simulators force an unfavorable trade-off: LLM agent swarms drift toward polite consensus or alarmist persona echoes while requiring multi-GPU clusters, whereas classical differential equations average away local contact networks, income disparities, and tipping points. We present AInur, a dual-layer differentiable agent-based simulator built so agencies can rehearse high-stakes policies before communities bear the consequences. Rather than putting an LLM inside every citizen, AInur places AI where it excels: end-to-end differentiable learning inside a five-scale mechanistic simulator with user-configurable precision (float32 up to 10^6, 8-bit at 10^9, and 2-bit percolation up to 10 billion people on one workstation), paired with an isolated outer-loop LLM overseer behind a de-identification barrier that diagnoses missing mechanisms, parses anonymized policy text, and synthesizes equity-checked interventions. Across eight historical societies, AInur cuts holdout error by 30.4%-73.5% vs. 12 statistical and shock-matched ML baselines (18.5%-54.6% strictly shock-blind), tracks 2025 transit recovery within 0.98%, scores 62.27 Brier Index on ForecastBench via its macro/panel forecaster without LLM inference, and ranks #1 among non-pretrained models on the 33-task fev-bench societal suite. Composing cross-sector shocks reproduces compound disaster mortality (r=0.94-0.98) while exposing low-income equity traps, predicts 24-nation carbon-tax survival at 95.8%-100% vs. 70.8% for neutral-persona LLM swarms, lifts 13-world live LLM response from 34.6% to 92.3% (0% backfires), and solves a permuted 16-lever 20K-agent crisis at 100% safety (60% MED) vs. 0% for pure LLMs.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Multiagent Systems" />
+    <category term="Artificial Intelligence; cs.CY; cs.SI" />
   </entry>
 </feed>
